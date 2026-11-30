@@ -1,0 +1,45 @@
+import { useEffect, useState } from 'react'
+import sellerData from '../pilotData.json'
+import resourceCentreData from '../resourceCentreData.json'
+
+export const trackingPlanDatasets = [sellerData, resourceCentreData]
+export type TrackingDataset = (typeof trackingPlanDatasets)[number]
+
+const storageKey = 'telemetry-data-dictionary-active-plan'
+
+export function getPlanId(dataset: TrackingDataset) {
+  return dataset.plan['Plan ID and version']
+}
+
+export function getPlanName(dataset: TrackingDataset) {
+  const product = dataset.plan['Product and URL'].split('|')[0].trim()
+  if (/resource centre/i.test(product)) return 'Resource Centre'
+  if (/seller landing page/i.test(product)) return 'Seller Landing Page'
+  return product
+}
+
+export function getActivePlanData(): TrackingDataset {
+  if (typeof window === 'undefined') return sellerData
+  const id = window.localStorage.getItem(storageKey)
+  return trackingPlanDatasets.find(dataset => getPlanId(dataset) === id) || sellerData
+}
+
+export function selectTrackingPlan(id: string) {
+  if (typeof window === 'undefined') return
+  window.localStorage.setItem(storageKey, id)
+  window.dispatchEvent(new Event('tracking-plan-change'))
+}
+
+export function useActiveTrackingPlan() {
+  const [dataset, setDataset] = useState(getActivePlanData)
+  useEffect(() => {
+    const update = () => setDataset(getActivePlanData())
+    window.addEventListener('tracking-plan-change', update)
+    window.addEventListener('storage', update)
+    return () => {
+      window.removeEventListener('tracking-plan-change', update)
+      window.removeEventListener('storage', update)
+    }
+  }, [])
+  return dataset
+}

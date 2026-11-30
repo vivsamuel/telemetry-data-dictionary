@@ -1,7 +1,9 @@
-import data from '../pilotData.json'
+import { getActivePlanData, type TrackingDataset } from './planData'
 
-export type PilotEvent = (typeof data.events)[number]
-type Placement = (typeof data.placements)[number]
+export type PilotEvent = TrackingDataset['events'][number]
+type Placement = TrackingDataset['placements'][number]
+export type EventNameGroup = { key: string; events: PilotEvent[] }
+export type EventGroupRow = { event: PilotEvent; placement: Placement | null }
 
 const groupByEvent: Record<string, string> = {
   E02: '“Register Now” placements',
@@ -18,12 +20,28 @@ function expandIds(value: string): string[] {
   })
 }
 
-export function eventPlacements(event: PilotEvent): Placement[] {
+export function groupEventsByName(events: PilotEvent[]): EventNameGroup[] {
+  const groups = new Map<string, PilotEvent[]>()
+  for (const event of events) {
+    const key = event['Event key (proposed)'] || event.ID
+    groups.set(key, [...(groups.get(key) || []), event])
+  }
+  return [...groups].map(([key, groupedEvents]) => ({ key, events: groupedEvents }))
+}
+
+export function eventPlacements(event: PilotEvent, data: TrackingDataset = getActivePlanData()): Placement[] {
   const group = groupByEvent[event.ID]
-  if (group) return data.placements.filter(placement => placement['Placement group'] === group)
+  if (group) {
+    const groupedPlacements = data.placements.filter(placement => placement['Placement group'] === group)
+    if (groupedPlacements.length) return groupedPlacements
+  }
   const moduleIds = expandIds(event['Moduledtl in document'])
   if (moduleIds.length) return data.placements.filter(placement => placement['ID source'] === 'Moduledtl' && moduleIds.includes(placement.ID))
   const sid = event['sid in document']
+  if (sid) {
+    const placement = data.placements.find(item => item['ID source'] === 'sid' && item.ID.startsWith(`p${event.cp}.`) && item.ID.endsWith(`.l${sid}`))
+    if (placement) return [placement]
+  }
   if (!sid) return []
   const moduleId = sid.match(/\.m(\d+)\./)?.[1]
   const registeredModule = data.placements.find(placement => placement['ID source'] === 'Moduledtl' && placement.ID === moduleId)
@@ -37,9 +55,19 @@ export function eventPlacements(event: PilotEvent): Placement[] {
   }]
 }
 
+export function eventGroupRows(group: EventNameGroup, data: TrackingDataset = getActivePlanData()): EventGroupRow[] {
+  const rows: EventGroupRow[] = []
+  for (const event of group.events) {
+    const placements = eventPlacements(event, data)
+    if (placements.length) rows.push(...placements.map(placement => ({ event, placement })))
+    else rows.push({ event, placement: null })
+  }
+  return rows
+}
+
 export function placementColumns(placement: Placement | null) {
   if (!placement) return { placement: 'Not mapped', moduleId: '—', sid: '—' }
-  const sid = placement['ID source'] === 'sid' ? placement.ID : '—'
+  const sid = placement['ID source'] === 'sid' ? placement.ID.split('.l').at(-1) || placement.ID : '—'
   const moduleId = placement['ID source'] === 'Moduledtl' ? placement.ID : placement.ID.match(/\.m(\d+)\./)?.[1] || '—'
   return { placement: placement['Module name'], moduleId, sid }
 }
@@ -51,15 +79,15 @@ export function eventType(event: PilotEvent): 'Click' | 'Module Impression' | 'P
   return 'Page Impression'
 }
 
-export function eventPayload(event: PilotEvent) {
+export function eventPayload(event: PilotEvent, data: TrackingDataset = getActivePlanData()) {
   const [eventFamily, eventAction, actionKind] = event['Family / action / kind'].split(' / ')
   const properties = data.eventProperties.filter(property => property['Event ID'] === event.ID)
   const eventProperty: Record<string, string | string[] | null> = {}
-  const placements = eventPlacements(event)
+  const placements = eventPlacements(event, data)
   for (const property of properties) {
     const name = property.Property
     if (name === 'sid') {
-      const ids = placements.filter(placement => placement['ID source'] === 'sid').map(placement => placement.ID)
+      const ids = placements.filter(placement => placement['ID source'] === 'sid').map(placement => placement.ID.split('.l').at(-1) || placement.ID)
       eventProperty[name] = ids.length > 1 ? ids : ids[0] || event['sid in document'] || null
     }
     else if (name === 'Moduledtl') eventProperty[name] = expandIds(event['Moduledtl in document'])

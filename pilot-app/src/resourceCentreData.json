@@ -1,0 +1,4552 @@
+{
+  "sourceWorkbook": "resource-centre-tracking-plan.xlsx",
+  "plan": {
+    "Product and URL": "eBay Live Resource Centre | https://www.qa.ebay.com/ebaylive/studio/resources | Production",
+    "Business goal": "To understand engagement levels of the sellers",
+    "KPIs": "KPI_1: # of visits for each Resource center article; KPI_2: Clicks on the video module for any Resource center article; KPI_3: Time spent per article per session; KPI_4: Any clicks on the article pages",
+    "Plan ID and version": "Resource_centre_v01",
+    "Platforms": "Dweb/Mweb | Android | iOS",
+    "Owners": "Product: Jackie Tsui, Marco Chan | Analytics: Kartikaya Purohit, Vivek Samuel | Engineering: Derek Dorr",
+    "Telemetry Review": "Telemetry reviewer: Roopa Penmetsa",
+    "Source document": "resource-centre-tracking-plan_draft.docx",
+    "Status": "Draft"
+  },
+  "events": [
+    {
+      "ID": "E01",
+      "Event key (proposed)": "resource_centre_view",
+      "Trigger": "Page view: the “Resource Centre” or “Your guide to selling on eBay Live” Page",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683522",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E02",
+      "Event key (proposed)": "search_bar_click",
+      "Trigger": "Click: “search bar”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208656",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E03",
+      "Event key (proposed)": "filter_listing_click",
+      "Trigger": "Click: filter “Listing”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208651",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E04",
+      "Event key (proposed)": "filter_policies_click",
+      "Trigger": "Click: filter “Policies”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208651",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E05",
+      "Event key (proposed)": "filter_streaming_click",
+      "Trigger": "Click: filter “Streaming”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208651",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E06",
+      "Event key (proposed)": "filter_shipping_click",
+      "Trigger": "Click: filter “Shipping”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208651",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E07",
+      "Event key (proposed)": "section_expand",
+      "Trigger": "Click: “Get Started” to expand the section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208662",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E08",
+      "Event key (proposed)": "section_expand",
+      "Trigger": "Click: “Plan your show” to expand the section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208662",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E09",
+      "Event key (proposed)": "section_expand",
+      "Trigger": "Click: “Set up your space” to expand the section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208662",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E10",
+      "Event key (proposed)": "section_expand",
+      "Trigger": "Click: “Go Live” to expand the section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208662",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E11",
+      "Event key (proposed)": "section_expand",
+      "Trigger": "Click: “After your show” to expand the section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208662",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E12",
+      "Event key (proposed)": "section_expand",
+      "Trigger": "Click: “Grow your business” to expand the section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208662",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E13",
+      "Event key (proposed)": "understand_ebay_click",
+      "Trigger": "Click: “Understand eBay’s policies” under the “Get Started” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E14",
+      "Event key (proposed)": "setup_shipping_click",
+      "Trigger": "Click: “Setup Shipping policies” under the “Get Started” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E15",
+      "Event key (proposed)": "share_account_click",
+      "Trigger": "Click: “Share account access with your team members” under the “Get Started” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E16",
+      "Event key (proposed)": "discover_seller_click",
+      "Trigger": "Click: “Discover seller hub” under the “Get Started” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E17",
+      "Event key (proposed)": "customize_storefront_click",
+      "Trigger": "Click: “Customize your storefront” under the “Get Started” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E18",
+      "Event key (proposed)": "create_ebay_click",
+      "Trigger": "Click: “Create an eBay live event” under “Plan your show” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E19",
+      "Event key (proposed)": "use_auction_click",
+      "Trigger": "Click: “Use auction and Buy it Now listings” under “Plan your show” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E20",
+      "Event key (proposed)": "create_event_click",
+      "Trigger": "Click: “Create event listings with pre-filled information”tile under “Plan your show” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E21",
+      "Event key (proposed)": "add_listings_click",
+      "Trigger": "Click: “Add listings by item ID or URL” under “Plan your show” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E22",
+      "Event key (proposed)": "add_listings_click",
+      "Trigger": "Click: “Add listings from your eBay store” under “Plan your show” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E23",
+      "Event key (proposed)": "set_up_click",
+      "Trigger": "Click: “Set up listings template for eBay Live” under “Plan your show” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E24",
+      "Event key (proposed)": "use_listings_click",
+      "Trigger": "Click: “Use listings template to create listings in bulk” under “Plan your show” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E25",
+      "Event key (proposed)": "manage_how_click",
+      "Trigger": "Click: “Manage how listings are shown for your event” under “Plan your show” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E26",
+      "Event key (proposed)": "promote_event_click",
+      "Trigger": "Click: “Promote your event” under “Plan your show” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E27",
+      "Event key (proposed)": "send_store_click",
+      "Trigger": "Click: “Send a store newsletter to promote your event” under “Plan your show” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E28",
+      "Event key (proposed)": "set_up_click",
+      "Trigger": "Click: “Set up your streaming space” under “Set up your space” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E29",
+      "Event key (proposed)": "stream_phone_click",
+      "Trigger": "Click: “Stream with your phone” under “Set up your space” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E30",
+      "Event key (proposed)": "stream_obs_click",
+      "Trigger": "Click: “Stream with your OBS” under “Set up your space” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E31",
+      "Event key (proposed)": "multistream_ebay_click",
+      "Trigger": "Click: “Multistream your eBay live event” under “Set up your space” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E32",
+      "Event key (proposed)": "prepare_inventory_click",
+      "Trigger": "Click: “Prepare inventory for your event” under “Set up your space” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E33",
+      "Event key (proposed)": "practice_before_click",
+      "Trigger": "Click: “Practice before you go live” under “Set up your space” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E34",
+      "Event key (proposed)": "start_video_click",
+      "Trigger": "Click: “Start video stream and go live” under “Go Live” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E35",
+      "Event key (proposed)": "organize_manage_click",
+      "Trigger": "Click: “Organize and manage your item lineup” under “Go Live” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E36",
+      "Event key (proposed)": "engage_viewers_click",
+      "Trigger": "Click: “Engage with your viewers during your event” under “Go Live” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E37",
+      "Event key (proposed)": "create_flash_click",
+      "Trigger": "Click: “Create flash deals for your Buy it Now listings” under “Go Live” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E38",
+      "Event key (proposed)": "track_real_click",
+      "Trigger": "Click: “Track real time metrics during your event” under “Go Live” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E39",
+      "Event key (proposed)": "fulfill_orders_click",
+      "Trigger": "Click: “Fulfill orders after your eBay live event” under “After your show” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E40",
+      "Event key (proposed)": "review_video_click",
+      "Trigger": "Click: “Review video receipts” under “After your show” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E41",
+      "Event key (proposed)": "review_post_click",
+      "Trigger": "Click: “Review post-stream insights” under “After your show” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E42",
+      "Event key (proposed)": "first_month_click",
+      "Trigger": "Click: “First month guidance” under “Grow your business” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E43",
+      "Event key (proposed)": "second_month_click",
+      "Trigger": "Click: “Second month guidance” under “Grow your business” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E44",
+      "Event key (proposed)": "live_selling_click",
+      "Trigger": "Click: “Live selling best practices” under “Grow your business” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E45",
+      "Event key (proposed)": "sports_trading_click",
+      "Trigger": "Click: “Sports trading cards playbook” under “Grow your business” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E46",
+      "Event key (proposed)": "collectibles_playbook_click",
+      "Trigger": "Click: “Collectibles playbook” under “Grow your business” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E47",
+      "Event key (proposed)": "luxury_playbook_click",
+      "Trigger": "Click: “Luxury playbook” under “Grow your business” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E48",
+      "Event key (proposed)": "fashion_playbook_click",
+      "Trigger": "Click: “Fashion playbook” under “Grow your business” section",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683522",
+      "sid in document": "208658",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E49",
+      "Event key (proposed)": "understand_ebay_view",
+      "Trigger": "Page view: “Understand eBay’s policies” page (Get Started Section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E50",
+      "Event key (proposed)": "ebay_live_click",
+      "Trigger": "Click: “eBay live policy” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E51",
+      "Event key (proposed)": "general_ebay_click",
+      "Trigger": "Click: “General eBay conduct policies” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E52",
+      "Event key (proposed)": "agreement_click",
+      "Trigger": "Click: “User agreement” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E53",
+      "Event key (proposed)": "regulations_click",
+      "Trigger": "Click: “Regulations” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E54",
+      "Event key (proposed)": "understand_ebay_video_click",
+      "Trigger": "Click: the video link “Understand eBay live policy”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208653",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E55",
+      "Event key (proposed)": "article_feedback_click",
+      "Trigger": "Click: “like icon” to indicate if the user was benefited from the information Bottom of the page: Was this article helpful for you?",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208660",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E56",
+      "Event key (proposed)": "article_feedback_click",
+      "Trigger": "Click: “dislike icon” to indicate if the user was not benefited from the information Bottom of the page : Was this article helpful for you?",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208660",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E57",
+      "Event key (proposed)": "set_up_view",
+      "Trigger": "Page view: “Set up Shipping Policies” page (Get Started Section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E58",
+      "Event key (proposed)": "link_shipping_click",
+      "Trigger": "Click: the link “Shipping page” under the Step 1 of the guide",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E59",
+      "Event key (proposed)": "share_account_view",
+      "Trigger": "Page view: “Share account access with your team members” page (Get Started Section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E60",
+      "Event key (proposed)": "link_team_click",
+      "Trigger": "Click: the link “team Access” under overview",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E61",
+      "Event key (proposed)": "discover_seller_view",
+      "Trigger": "Page view: “Discover Seller Hub” page (Get Started Section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E62",
+      "Event key (proposed)": "link_seller_click",
+      "Trigger": "Click: the link “Seller Hub” on page (Step 1)",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E63",
+      "Event key (proposed)": "link_seller_click",
+      "Trigger": "Click: the link “Seller hub features” on page (step 5)",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E64",
+      "Event key (proposed)": "customize_storefront_view",
+      "Trigger": "Page view: “Customize your storefront” page (Get Started Section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E65",
+      "Event key (proposed)": "link_store_click",
+      "Trigger": "Click: the link “Store subscription” on page (Step 1)",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E66",
+      "Event key (proposed)": "create_ebay_view",
+      "Trigger": "Page view: “Create an eBay live event” page (“Plan your show” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E67",
+      "Event key (proposed)": "use_auction_view",
+      "Trigger": "Page view: “Use auction and Buy it Now listings” page (“Plan your show” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E68",
+      "Event key (proposed)": "create_event_view",
+      "Trigger": "Page view: “Create event listings with prefilled information” page (“Plan your show” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E69",
+      "Event key (proposed)": "link_use_click",
+      "Trigger": "Click: the link “Use listings template to create listings in bulk”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E70",
+      "Event key (proposed)": "link_set_click",
+      "Trigger": "Click: the link “Set up Shipping policies”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E71",
+      "Event key (proposed)": "add_listings_view",
+      "Trigger": "Page view: “Add listings by item ID or URL” page (“Plan your show” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E72",
+      "Event key (proposed)": "add_listings_video_click",
+      "Trigger": "Click: the video link “Add listings by item ID or URL” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208653",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E73",
+      "Event key (proposed)": "add_listings_view",
+      "Trigger": "Page view: “Add listings from your eBay store” page (Plan your show section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E74",
+      "Event key (proposed)": "add_listings_video_click",
+      "Trigger": "Click: the video link “Add listings from eBay store” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208653",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E75",
+      "Event key (proposed)": "set_up_view",
+      "Trigger": "Page view: “Set up listings template for eBay live” page (Plan your show section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E76",
+      "Event key (proposed)": "set_up_video_click",
+      "Trigger": "Click: the video link “Set up listings template for eBay live” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208653",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E77",
+      "Event key (proposed)": "use_listings_view",
+      "Trigger": "Page view: “Use listings template to create listings in bulk” page (Plan your show section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E78",
+      "Event key (proposed)": "use_listings_video_click",
+      "Trigger": "Click: the video link “Use listings template to create listings in bulk” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208653",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E79",
+      "Event key (proposed)": "link_create_click",
+      "Trigger": "Click: the link “Create event listings with prefilled information” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E80",
+      "Event key (proposed)": "set_up_video_click",
+      "Trigger": "Click: the video link “Set up listings template for eBay live” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E81",
+      "Event key (proposed)": "manage_how_view",
+      "Trigger": "Page view: “Manage how listings are shown for your event” page (Plan your show section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E82",
+      "Event key (proposed)": "promote_event_view",
+      "Trigger": "Page view: “Promote your event” page (Plan your show section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E83",
+      "Event key (proposed)": "set_up_view",
+      "Trigger": "Page view: “Set up your streaming space” page (Set up your Space section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E84",
+      "Event key (proposed)": "stream_phone_view",
+      "Trigger": "Page view: “Stream with your phone” page (Set up your Space section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E85",
+      "Event key (proposed)": "link_article_click",
+      "Trigger": "Click: the link “article on OBS” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E86",
+      "Event key (proposed)": "stream_obs_view",
+      "Trigger": "Page view: “Stream with OBS” page (Set up your Space section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E87",
+      "Event key (proposed)": "link_setting_click",
+      "Trigger": "Click: the link “Setting up your phone” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E88",
+      "Event key (proposed)": "link_obsproject_click",
+      "Trigger": "Click: the link “obsproject.com” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E89",
+      "Event key (proposed)": "link_guide_click",
+      "Trigger": "Click: the link “Guide from OBS” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E90",
+      "Event key (proposed)": "link_guide_click",
+      "Trigger": "Click: the link “the guide on sources” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E91",
+      "Event key (proposed)": "stream_phone_view",
+      "Trigger": "Page view: “Stream with your phone” page (Set up your Space section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E92",
+      "Event key (proposed)": "practice_before_view",
+      "Trigger": "Page view: “Practice before you go live” page (Set up your Space section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E93",
+      "Event key (proposed)": "practice_live_video_click",
+      "Trigger": "Click: the video link “Practice a live event” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208653",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E94",
+      "Event key (proposed)": "link_download_click",
+      "Trigger": "Click: the link “Download the eBay live checklist” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E95",
+      "Event key (proposed)": "start_video_view",
+      "Trigger": "Page view: “Start video stream and go live” page (“Go Live” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E96",
+      "Event key (proposed)": "start_video_video_click",
+      "Trigger": "Click: the video link “Start video stream and go live” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208653",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E97",
+      "Event key (proposed)": "organize_manage_view",
+      "Trigger": "Page view: “Organize and manage your item lineup” page (“Go Live” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E98",
+      "Event key (proposed)": "organize_manage_video_click",
+      "Trigger": "Click: the video link “Organize and manage your item lineup” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208653",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E99",
+      "Event key (proposed)": "engage_viewers_view",
+      "Trigger": "Page view: “Engage with viewers during your event” page (“Go Live” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E100",
+      "Event key (proposed)": "engage_viewers_video_click",
+      "Trigger": "Click: the video link “Engage with viewers” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208653",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E101",
+      "Event key (proposed)": "track_real_view",
+      "Trigger": "Page view: “Track real time metrics during your event” page (“Go Live” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E102",
+      "Event key (proposed)": "link_promote_click",
+      "Trigger": "Click: the link “Promote your event” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E103",
+      "Event key (proposed)": "link_review_click",
+      "Trigger": "Click: the link “Review post-stream insights” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E104",
+      "Event key (proposed)": "fulfill_orders_view",
+      "Trigger": "Page view: “Fulfill orders after your eBay live event” page (“After your show” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E105",
+      "Event key (proposed)": "link_buying_click",
+      "Trigger": "Click: the link “Buying, printing, and cancelling shipping labels” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E106",
+      "Event key (proposed)": "review_video_view",
+      "Trigger": "Page view: “Review video receipts” page (“After your show” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E107",
+      "Event key (proposed)": "review_post_view",
+      "Trigger": "Page view: “Review post-stream insights” page (“After your show” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E108",
+      "Event key (proposed)": "first_month_view",
+      "Trigger": "Page view: “First month guidance” page (“Grow your business” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E109",
+      "Event key (proposed)": "second_month_view",
+      "Trigger": "Page view: “Second month guidance” page (“Grow your business” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E110",
+      "Event key (proposed)": "live_selling_view",
+      "Trigger": "Page view: “Live selling best practices” page (“Grow your business” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E111",
+      "Event key (proposed)": "sports_trading_view",
+      "Trigger": "Page view: “Sports trading card playbook” page (“Grow your business” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E112",
+      "Event key (proposed)": "link_authenticity_click",
+      "Trigger": "Click: the link “Authenticity Guarantee” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E113",
+      "Event key (proposed)": "collectibles_playbook_view",
+      "Trigger": "Page view: “Collectibles playbook” page (“Grow your business” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E114",
+      "Event key (proposed)": "link_ebay_click",
+      "Trigger": "Click: the link “eBay live policies” on page",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4683523",
+      "sid in document": "208659",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; currentUrl; linkText; linkUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E115",
+      "Event key (proposed)": "luxury_playbook_view",
+      "Trigger": "Page view: “Luxury playbook” page (“Grow your business” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    },
+    {
+      "ID": "E116",
+      "Event key (proposed)": "fashion_playbook_view",
+      "Trigger": "Page view: “Fashion playbook” page (“Grow your business” section)",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4683523",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; currentUrl",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+    }
+  ],
+  "properties": [
+    {
+      "Property": "onboardingflow",
+      "Type and allowed values": "LIVE",
+      "Required and decision": "Type / requiredness to confirm",
+      "Review state": "Source draft"
+    },
+    {
+      "Property": "sid",
+      "Type and allowed values": "Seven distinct placement IDs; see Placement and module details",
+      "Required and decision": "String; requiredness varies by interaction",
+      "Review state": "Source draft"
+    },
+    {
+      "Property": "currentUrl",
+      "Type and allowed values": "<url> in samples",
+      "Required and decision": "Define capture rules and type",
+      "Review state": "Source draft"
+    },
+    {
+      "Property": "linkText",
+      "Type and allowed values": "Link or control label; source notes include missing/mismatched values",
+      "Required and decision": "Confirm canonical value and exceptions",
+      "Review state": "Source draft"
+    },
+    {
+      "Property": "linkUrl",
+      "Type and allowed values": "<url> in link samples",
+      "Required and decision": "Define capture rules and type",
+      "Review state": "Source draft"
+    }
+  ],
+  "eventProperties": [
+    {
+      "Event ID": "E01",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E12",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E12",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E12",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E12",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E13",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E13",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E13",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E13",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E14",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E14",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E14",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E14",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E15",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E15",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E15",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E15",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E16",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E16",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E16",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E16",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E17",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E17",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E17",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E17",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E18",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E18",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E18",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E18",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E19",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E19",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E19",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E19",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E20",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E20",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E20",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E20",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E20",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E21",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E21",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E21",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E21",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E22",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E22",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E22",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E22",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E22",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E23",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E23",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E23",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E23",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E23",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E24",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E24",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E24",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E24",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E24",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E25",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E25",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E25",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E25",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E25",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E26",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E26",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E26",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E26",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E26",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E27",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E27",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E27",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E27",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E27",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E28",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E28",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E28",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E28",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E28",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E29",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E29",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E29",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E29",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E29",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E30",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E30",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E30",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E30",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E30",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E31",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E31",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E31",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E31",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E31",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E32",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E32",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E32",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E32",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E32",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E33",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E33",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E33",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E33",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E33",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E34",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E34",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E34",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E34",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E34",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E35",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E35",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E35",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E35",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E35",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E36",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E36",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E36",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E36",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E36",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E37",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E37",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E37",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E37",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E37",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E38",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E38",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E38",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E38",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E38",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E39",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E39",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E39",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E39",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E39",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E40",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E40",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E40",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E40",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E40",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E41",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E41",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E41",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E41",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E41",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E42",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E42",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E42",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E42",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E42",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E43",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E43",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E43",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E43",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E43",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E44",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E44",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E44",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E44",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E44",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E45",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E45",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E45",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E45",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E45",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E46",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E46",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E46",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E46",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E46",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E47",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E47",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E47",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E47",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E47",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E48",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E48",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E48",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E48",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E48",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E49",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E49",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E50",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E50",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E50",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E50",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E50",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E51",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E51",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E51",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E51",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E51",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E52",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E52",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E52",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E52",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E52",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E53",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E53",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E53",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E53",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E53",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E54",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E54",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E54",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E54",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E54",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E55",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E55",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E55",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E55",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E56",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E56",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E56",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E56",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E57",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E57",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E58",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E58",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E58",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E58",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E58",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E59",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E59",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E60",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E60",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E60",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E60",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E60",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E61",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E61",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E62",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E62",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E62",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E62",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E62",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E63",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E63",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E63",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E63",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E63",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E64",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E64",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E65",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E65",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E65",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E65",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E65",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E66",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E66",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E67",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E67",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E68",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E68",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E69",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E69",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E69",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E69",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E69",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E70",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E70",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E70",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E70",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E70",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E71",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E71",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E72",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E72",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E72",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E73",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E73",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E74",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E74",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E74",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E75",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E75",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E76",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E76",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E76",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E77",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E77",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E78",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E78",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E78",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E79",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E79",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E79",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E79",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E79",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E80",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E80",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E80",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E80",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E80",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E81",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E81",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E82",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E82",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E83",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E83",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E84",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E84",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E85",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E85",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E85",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E85",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E85",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E86",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E86",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E87",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E87",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E87",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E87",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E87",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E88",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E88",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E88",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E88",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E88",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E89",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E89",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E89",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E89",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E89",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E90",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E90",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E90",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E90",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E90",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E91",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E91",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E92",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E92",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E93",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E93",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E93",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E94",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E94",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E94",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E94",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E94",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E95",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E95",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E96",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E96",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E96",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E97",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E97",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E98",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E98",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E98",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E99",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E99",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E100",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E100",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E100",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E101",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E101",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E102",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E102",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E102",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E102",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E102",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E103",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E103",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E103",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E103",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E103",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E104",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E104",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E105",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E105",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E105",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E105",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E105",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E106",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E106",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E107",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E107",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E108",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E108",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E109",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E109",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E110",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E110",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E111",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E111",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E112",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E112",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E112",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E112",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E112",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E113",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E113",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E114",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E114",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E114",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E114",
+      "Property": "linkText",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E114",
+      "Property": "linkUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E115",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E115",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E116",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    },
+    {
+      "Event ID": "E116",
+      "Property": "currentUrl",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Expanded from the source event properties list."
+    }
+  ],
+  "placements": [
+    {
+      "Placement group": "Search bar",
+      "ID source": "sid",
+      "ID": "p4683522.m183379.l208656",
+      "Module name": "Resource Centre",
+      "Audience or source note": "Placement label and module/link names are inferred in the Word draft.",
+      "Document entry": "Page 4683522 | Module 183379 | Link 208656 | 1 trigger row(s); Module: Resource Centre | Link: Search bar",
+      "Page ID": "4683522",
+      "Module ID": "183379",
+      "Link ID": "208656"
+    },
+    {
+      "Placement group": "Filters (Listing, Policies, Streaming, Shipping)",
+      "ID source": "sid",
+      "ID": "p4683522.m183379.l208651",
+      "Module name": "Resource Centre",
+      "Audience or source note": "Placement label and module/link names are inferred in the Word draft.",
+      "Document entry": "Page 4683522 | Module 183379 | Link 208651 | 4 trigger row(s); Module: Resource Centre | Link: Filters (Listing, Policies, Streaming, Shipping)",
+      "Page ID": "4683522",
+      "Module ID": "183379",
+      "Link ID": "208651"
+    },
+    {
+      "Placement group": "Section expand controls",
+      "ID source": "sid",
+      "ID": "p4683522.m183379.l208662",
+      "Module name": "Resource Centre",
+      "Audience or source note": "Placement label and module/link names are inferred in the Word draft.",
+      "Document entry": "Page 4683522 | Module 183379 | Link 208662 | 6 trigger row(s); Module: Resource Centre | Link: Section expand controls",
+      "Page ID": "4683522",
+      "Module ID": "183379",
+      "Link ID": "208662"
+    },
+    {
+      "Placement group": "Resource Centre article links",
+      "ID source": "sid",
+      "ID": "p4683522.m183379.l208658",
+      "Module name": "Resource Centre",
+      "Audience or source note": "Placement label and module/link names are inferred in the Word draft.",
+      "Document entry": "Page 4683522 | Module 183379 | Link 208658 | 36 trigger row(s); Module: Resource Centre | Link: Resource Centre article links",
+      "Page ID": "4683522",
+      "Module ID": "183379",
+      "Link ID": "208658"
+    },
+    {
+      "Placement group": "Content page links",
+      "ID source": "sid",
+      "ID": "p4683523.m183379.l208659",
+      "Module name": "Resource Centre",
+      "Audience or source note": "Placement label and module/link names are inferred in the Word draft.",
+      "Document entry": "Page 4683523 | Module 183379 | Link 208659 | 24 trigger row(s); Module: Resource Centre | Link: Content page links",
+      "Page ID": "4683523",
+      "Module ID": "183379",
+      "Link ID": "208659"
+    },
+    {
+      "Placement group": "Tutorial video links",
+      "ID source": "sid",
+      "ID": "p4683523.m183379.l208653",
+      "Module name": "Resource Centre",
+      "Audience or source note": "Placement label and module/link names are inferred in the Word draft.",
+      "Document entry": "Page 4683523 | Module 183379 | Link 208653 | 9 trigger row(s); Module: Resource Centre | Link: Tutorial video links",
+      "Page ID": "4683523",
+      "Module ID": "183379",
+      "Link ID": "208653"
+    },
+    {
+      "Placement group": "Article helpfulness (Like / Dislike)",
+      "ID source": "sid",
+      "ID": "p4683523.m183379.l208660",
+      "Module name": "Resource Centre",
+      "Audience or source note": "Placement label and module/link names are inferred in the Word draft.",
+      "Document entry": "Page 4683523 | Module 183379 | Link 208660 | 2 trigger row(s); Module: Resource Centre | Link: Article helpfulness (Like / Dislike)",
+      "Page ID": "4683523",
+      "Module ID": "183379",
+      "Link ID": "208660"
+    }
+  ],
+  "validation": [
+    {
+      "Field": "Event key and platform",
+      "Document entry": "Dweb | mWeb | Android | iOS",
+      "Review gap": "Confirm per event/platform where applicable."
+    },
+    {
+      "Field": "Implementation state",
+      "Document entry": "Implemented",
+      "Review gap": "Confirm per event/platform where applicable."
+    },
+    {
+      "Field": "Test environment and date",
+      "Document entry": "8/18/26",
+      "Review gap": "Confirm per event/platform where applicable."
+    },
+    {
+      "Field": "Validator and engineering POC",
+      "Document entry": "Source validation reviewer: Vivek Samuel | Engineering POC: Derek Dorr",
+      "Review gap": "Confirm per event/platform where applicable."
+    },
+    {
+      "Field": "Observed payload or trace",
+      "Document entry": "No trace or payload evidence attached in the proposal",
+      "Review gap": "No trace or payload evidence attached in the proposal."
+    },
+    {
+      "Field": "Expected versus observed result",
+      "Document entry": "[COMPLETE FIELD BY FIELD COMPARISON AND OUTCOME]",
+      "Review gap": "Confirm per event/platform where applicable."
+    },
+    {
+      "Field": "Validation state",
+      "Document entry": "Validated (source claim for all 116 rows); attach evidence before relying on it",
+      "Review gap": "Source claim; attach evidence before relying on it."
+    }
+  ],
+  "openQuestions": [
+    {
+      "Decision or gap": "Assign an event key and confirm CJS registration for every trigger",
+      "Owner": "Analytics and tracking platform",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Confirm business goal, KPIs, and measurement window",
+      "Owner": "Product and Analytics",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Confirm Webview Sample platform scope and audience",
+      "Owner": "Product and Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Confirm seven sid mappings to registered modules and links",
+      "Owner": "Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Assign Engineering POCs and implementation status",
+      "Owner": "Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Confirm types, allowed values, required flags, and event mappings",
+      "Owner": "Analytics and Product",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Resolve source notes about missing or mismatched linkText",
+      "Owner": "Analytics and Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Add trace evidence, year, environment, and expected-vs-observed result",
+      "Owner": "Engineering and validator",
+      "Document state": "Open",
+      "Next review action": "Add trace evidence and expected-versus-observed result."
+    },
+    {
+      "Decision or gap": "Confirm missing priorities for event rows 27 and 37",
+      "Owner": "Product and Analytics",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Confirm whether repeated “Stream with your phone” entries (rows 84 and 91) are distinct",
+      "Owner": "Product and Analytics",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Complete tracking governance review",
+      "Owner": "Product and governance",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Resolve source note N01 for row 54 (PDF p. 22): But the linkText shows “Watch Video” in event tracer Cc Derek Dorr",
+      "Owner": "Analytics and Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Resolve source note N02 for row 55 (PDF p. 22): However, there is no linkText on event tracer Derek Dorr",
+      "Owner": "Analytics and Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Resolve source note N03 for row 56 (PDF p. 22,23): However, there is no linkText on event tracer Derek Dorr",
+      "Owner": "Analytics and Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Resolve source note N04 for row 72 (PDF p. 28): There is no linkText here? Derek Dorr",
+      "Owner": "Analytics and Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Resolve source note N05 for row 74 (PDF p. 28,29): There is no linkText here? Derek Dorr",
+      "Owner": "Analytics and Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Resolve source note N06 for row 76 (PDF p. 29): There is no linkText here? Derek Dorr",
+      "Owner": "Analytics and Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Resolve source note N07 for row 78 (PDF p. 30): There is no linkText here? Derek Dorr",
+      "Owner": "Analytics and Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Resolve source note N08 for row 93 (PDF p. 36): There is no linkText here? Derek Dorr",
+      "Owner": "Analytics and Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Resolve source note N09 for row 96 (PDF p. 37): There is no linkText here? Derek Dorr",
+      "Owner": "Analytics and Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Resolve source note N10 for row 98 (PDF p. 37,38): There is no linkText here? Derek Dorr",
+      "Owner": "Analytics and Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    },
+    {
+      "Decision or gap": "Resolve source note N11 for row 100 (PDF p. 38): There is no linkText here? Derek Dorr",
+      "Owner": "Analytics and Engineering",
+      "Document state": "Done",
+      "Next review action": "Retained from the Word draft."
+    }
+  ]
+}
