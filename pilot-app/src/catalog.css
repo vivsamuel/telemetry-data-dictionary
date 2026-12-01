@@ -31,3 +31,9 @@
 .plans-page .plan-overview .mini-table{width:100%;table-layout:fixed}
 .plans-page .plan-overview .mini-table th,.plans-page .plan-overview .mini-table td{overflow-wrap:anywhere}
 @media(max-width:700px){.plans-page .plan-overview{grid-template-columns:minmax(0,1fr)}}
+
+/* Constrain Overview table cell text to the Property card width. */
+.plans-page .plan-overview .mini-table{display:table;width:100%;max-width:100%;table-layout:fixed}
+.plans-page .plan-overview .mini-table th,.plans-page .plan-overview .mini-table td{white-space:normal!important;overflow-wrap:anywhere!important;word-break:break-word;min-width:0}
+.plans-page .plan-overview .mini-card:nth-child(4) .mini-table th:first-child,.plans-page .plan-overview .mini-card:nth-child(4) .mini-table td:first-child{width:38%}
+.plans-page .plan-overview .mini-card:nth-child(4) .mini-table th:last-child,.plans-page .plan-overview .mini-card:nth-child(4) .mini-table td:last-child{width:62%}
