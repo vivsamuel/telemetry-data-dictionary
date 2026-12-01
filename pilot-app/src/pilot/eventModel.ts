@@ -39,16 +39,17 @@ export function eventPlacements(event: PilotEvent, data: TrackingDataset = getAc
   if (moduleIds.length) return data.placements.filter(placement => placement['ID source'] === 'Moduledtl' && moduleIds.includes(placement.ID))
   const sid = event['sid in document']
   if (sid) {
-    const placement = data.placements.find(item => item['ID source'] === 'sid' && item.ID.startsWith(`p${event.cp}.`) && item.ID.endsWith(`.l${sid}`))
+    const placement = data.placements.find(item => item['ID source'] === 'sid' && (item.ID === sid || item.ID.startsWith(`p${event.cp}.`) && item.ID.endsWith(`.l${sid}`)))
     if (placement) return [placement]
   }
   if (!sid) return []
   const moduleId = sid.match(/\.m(\d+)\./)?.[1]
   const registeredModule = data.placements.find(placement => placement['ID source'] === 'Moduledtl' && placement.ID === moduleId)
+  const fullSid = /^p\d+\.m\d+\.l\d+$/.test(sid) ? sid : moduleId ? `p${event.cp}.m${moduleId}.l${sid}` : sid
   return [{
     'Placement group': 'Event row sid',
     'ID source': 'sid',
-    ID: sid,
+    ID: fullSid,
     'Module name': registeredModule?.['Module name'] || 'Module name not recorded',
     'Audience or source note': 'sid from event row; module name matched by module ID',
     'Document entry': sid,
@@ -67,7 +68,7 @@ export function eventGroupRows(group: EventNameGroup, data: TrackingDataset = ge
 
 export function placementColumns(placement: Placement | null) {
   if (!placement) return { placement: 'Not mapped', moduleId: '—', sid: '—' }
-  const sid = placement['ID source'] === 'sid' ? placement.ID.split('.l').at(-1) || placement.ID : '—'
+  const sid = placement['ID source'] === 'sid' ? placement.ID : '—'
   const moduleId = placement['ID source'] === 'Moduledtl' ? placement.ID : placement.ID.match(/\.m(\d+)\./)?.[1] || '—'
   return { placement: placement['Module name'], moduleId, sid }
 }
@@ -87,7 +88,7 @@ export function eventPayload(event: PilotEvent, data: TrackingDataset = getActiv
   for (const property of properties) {
     const name = property.Property
     if (name === 'sid') {
-      const ids = placements.filter(placement => placement['ID source'] === 'sid').map(placement => placement.ID.split('.l').at(-1) || placement.ID)
+      const ids = placements.filter(placement => placement['ID source'] === 'sid').map(placement => placement.ID)
       eventProperty[name] = ids.length > 1 ? ids : ids[0] || event['sid in document'] || null
     }
     else if (name === 'Moduledtl') eventProperty[name] = expandIds(event['Moduledtl in document'])
@@ -98,7 +99,7 @@ export function eventPayload(event: PilotEvent, data: TrackingDataset = getActiv
   if (event['sid in document'] && !Object.hasOwn(eventProperty, 'sid')) {
     const ids = placements
       .filter(placement => placement['ID source'] === 'sid')
-      .map(placement => placement.ID.split('.l').at(-1) || placement.ID)
+      .map(placement => placement.ID)
     eventProperty.sid = ids.length > 1 ? ids : ids[0] || event['sid in document']
   }
   return {
