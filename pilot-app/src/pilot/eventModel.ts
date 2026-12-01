@@ -31,7 +31,6 @@ export function groupEventsByName(events: PilotEvent[]): EventNameGroup[] {
 
 export function eventPlacements(event: PilotEvent, data: TrackingDataset = getActivePlanData()): Placement[] {
   const sid = event['sid in document']
-  if (sid && data.events.filter(other => other['sid in document'] === sid).length > 1) return []
   const group = groupByEvent[event.ID]
   if (group) {
     const groupedPlacements = data.placements.filter(placement => placement['Placement group'] === group)
@@ -60,7 +59,6 @@ export function eventPlacements(event: PilotEvent, data: TrackingDataset = getAc
 export function eventSidDisplay(event: PilotEvent, data: TrackingDataset = getActivePlanData()): string {
   const sid = event['sid in document']
   if (!sid) return '—'
-  if (data.events.filter(other => other['sid in document'] === sid).length > 1) return 'Needs unique event SID'
   const placement = eventPlacements(event, data).find(item => item['ID source'] === 'sid')
   return placement?.ID || sid
 }
@@ -97,9 +95,8 @@ export function eventPayload(event: PilotEvent, data: TrackingDataset = getActiv
   for (const property of properties) {
     const name = property.Property
     if (name === 'sid') {
-      const sharedSid = event['sid in document'] && data.events.filter(other => other['sid in document'] === event['sid in document']).length > 1
       const ids = placements.filter(placement => placement['ID source'] === 'sid').map(placement => placement.ID)
-      eventProperty[name] = sharedSid ? null : ids.length > 1 ? ids : ids[0] || event['sid in document'] || null
+      eventProperty[name] = ids.length > 1 ? ids : ids[0] || event['sid in document'] || null
     }
     else if (name === 'Moduledtl') eventProperty[name] = expandIds(event['Moduledtl in document'])
     else eventProperty[name] = null
@@ -107,11 +104,10 @@ export function eventPayload(event: PilotEvent, data: TrackingDataset = getActiv
   // Some click rows carry a SID in the source workbook without listing `sid`
   // under “Properties to specify”. Keep that source identifier in the payload.
   if (event['sid in document'] && !Object.hasOwn(eventProperty, 'sid')) {
-    const sharedSid = data.events.filter(other => other['sid in document'] === event['sid in document']).length > 1
     const ids = placements
       .filter(placement => placement['ID source'] === 'sid')
       .map(placement => placement.ID)
-    eventProperty.sid = sharedSid ? null : ids.length > 1 ? ids : ids[0] || event['sid in document']
+    eventProperty.sid = ids.length > 1 ? ids : ids[0] || event['sid in document']
   }
   return {
     eventFamily,
