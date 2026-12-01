@@ -99,7 +99,7 @@ export function eventPayload(event: PilotEvent, data: TrackingDataset = getActiv
       eventProperty[name] = ids.length > 1 ? ids : ids[0] || event['sid in document'] || null
     }
     else if (name === 'Moduledtl') eventProperty[name] = expandIds(event['Moduledtl in document'])
-    else eventProperty[name] = null
+    else eventProperty[name] = (property as typeof property & { 'PDF sample value'?: string })['PDF sample value'] || null
   }
   // Some click rows carry a SID in the source workbook without listing `sid`
   // under “Properties to specify”. Keep that source identifier in the payload.

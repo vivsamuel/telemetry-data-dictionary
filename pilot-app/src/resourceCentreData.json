@@ -52,7 +52,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Listing"
     },
     {
       "ID": "E04",
@@ -66,7 +68,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Policies"
     },
     {
       "ID": "E05",
@@ -80,7 +84,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Streaming"
     },
     {
       "ID": "E06",
@@ -94,7 +100,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Shipping"
     },
     {
       "ID": "E07",
@@ -108,7 +116,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "1. Get Started"
     },
     {
       "ID": "E08",
@@ -122,7 +132,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "2. Plan your show"
     },
     {
       "ID": "E09",
@@ -136,7 +148,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "3. Set up your space"
     },
     {
       "ID": "E10",
@@ -150,7 +164,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "4. Go Live"
     },
     {
       "ID": "E11",
@@ -164,7 +180,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "5. After your show"
     },
     {
       "ID": "E12",
@@ -178,7 +196,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "6. Grow your business"
     },
     {
       "ID": "E13",
@@ -192,7 +212,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Understand eBay’s policies"
     },
     {
       "ID": "E14",
@@ -206,7 +228,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Setup shipping policies"
     },
     {
       "ID": "E15",
@@ -220,7 +244,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Share account access with your team members"
     },
     {
       "ID": "E16",
@@ -234,7 +260,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Discover seller hub"
     },
     {
       "ID": "E17",
@@ -248,7 +276,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Customize your storefront"
     },
     {
       "ID": "E18",
@@ -262,7 +292,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Create an eBay live event"
     },
     {
       "ID": "E19",
@@ -276,7 +308,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Use auction and Buy it Now listings"
     },
     {
       "ID": "E20",
@@ -290,7 +324,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Create event listings with pre-filled information"
     },
     {
       "ID": "E21",
@@ -304,7 +340,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Add listings by item ID or URL"
     },
     {
       "ID": "E22",
@@ -318,7 +356,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Add listings from your eBay store"
     },
     {
       "ID": "E23",
@@ -332,7 +372,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Set up listings template for eBay Live"
     },
     {
       "ID": "E24",
@@ -346,7 +388,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Use listings template to create listings in bulk"
     },
     {
       "ID": "E25",
@@ -360,7 +404,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Manage how listings are shown for your event"
     },
     {
       "ID": "E26",
@@ -374,7 +420,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Promote your event"
     },
     {
       "ID": "E27",
@@ -388,7 +436,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Send a store newsletter to promote your event"
     },
     {
       "ID": "E28",
@@ -402,7 +452,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Set up your streaming space"
     },
     {
       "ID": "E29",
@@ -416,7 +468,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Stream with your phone"
     },
     {
       "ID": "E30",
@@ -430,7 +484,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Stream with your OBS"
     },
     {
       "ID": "E31",
@@ -444,7 +500,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Multistream your eBay live event"
     },
     {
       "ID": "E32",
@@ -458,7 +516,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Prepare inventory for your event"
     },
     {
       "ID": "E33",
@@ -472,7 +532,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Practice before you go live"
     },
     {
       "ID": "E34",
@@ -486,7 +548,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Start video stream and go live"
     },
     {
       "ID": "E35",
@@ -500,7 +564,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Organize and manage your item lineup"
     },
     {
       "ID": "E36",
@@ -514,7 +580,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Engage with your viewers during your event"
     },
     {
       "ID": "E37",
@@ -528,7 +596,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Create flash deals for your Buy it Now listings"
     },
     {
       "ID": "E38",
@@ -542,7 +612,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Track real time metrics during your event"
     },
     {
       "ID": "E39",
@@ -556,7 +628,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Fulfill orders after your eBay live event"
     },
     {
       "ID": "E40",
@@ -570,7 +644,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Review video receipts"
     },
     {
       "ID": "E41",
@@ -584,7 +660,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Review post-stream insights"
     },
     {
       "ID": "E42",
@@ -598,7 +676,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "First month guidance"
     },
     {
       "ID": "E43",
@@ -612,7 +692,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Second month guidance"
     },
     {
       "ID": "E44",
@@ -626,7 +708,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Live selling best practices"
     },
     {
       "ID": "E45",
@@ -640,7 +724,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Sports trading cards playbook"
     },
     {
       "ID": "E46",
@@ -654,7 +740,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Collectibles playbook"
     },
     {
       "ID": "E47",
@@ -668,7 +756,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Luxury playbook"
     },
     {
       "ID": "E48",
@@ -682,7 +772,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Fashion playbook"
     },
     {
       "ID": "E49",
@@ -696,7 +788,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E50",
@@ -710,7 +803,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "eBay live policy"
     },
     {
       "ID": "E51",
@@ -724,7 +819,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "General eBay conduct policies"
     },
     {
       "ID": "E52",
@@ -738,7 +835,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "User agreement"
     },
     {
       "ID": "E53",
@@ -752,7 +851,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Regulations"
     },
     {
       "ID": "E54",
@@ -766,7 +867,10 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Understand eBay Live policy",
+      "PDF linkText note": "Proposal label is “Understand eBay Live policy”; PDF tracer notes show “Watch Video”."
     },
     {
       "ID": "E55",
@@ -780,7 +884,10 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Yes",
+      "PDF linkText note": "Proposed linkText is “Yes”/“No”; PDF tracer notes do not show linkText."
     },
     {
       "ID": "E56",
@@ -794,7 +901,10 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "No",
+      "PDF linkText note": "Proposed linkText is “Yes”/“No”; PDF tracer notes do not show linkText."
     },
     {
       "ID": "E57",
@@ -808,7 +918,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E58",
@@ -822,7 +933,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Shipping Page"
     },
     {
       "ID": "E59",
@@ -836,7 +949,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E60",
@@ -850,7 +964,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "team access"
     },
     {
       "ID": "E61",
@@ -864,7 +980,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E62",
@@ -878,7 +995,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Seller Hub"
     },
     {
       "ID": "E63",
@@ -892,7 +1011,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Seller hub features"
     },
     {
       "ID": "E64",
@@ -906,7 +1027,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E65",
@@ -920,7 +1042,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Store subscription"
     },
     {
       "ID": "E66",
@@ -934,7 +1058,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E67",
@@ -948,7 +1073,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E68",
@@ -962,7 +1088,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E69",
@@ -976,7 +1103,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Use listings template to create listings in bulk"
     },
     {
       "ID": "E70",
@@ -990,7 +1119,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Set up Shipping policies"
     },
     {
       "ID": "E71",
@@ -1004,7 +1135,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E72",
@@ -1018,7 +1150,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E73",
@@ -1032,7 +1165,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E74",
@@ -1046,7 +1180,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E75",
@@ -1060,7 +1195,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E76",
@@ -1074,7 +1210,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E77",
@@ -1088,7 +1225,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E78",
@@ -1102,7 +1240,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E79",
@@ -1116,7 +1255,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Create event listings with prefilled information"
     },
     {
       "ID": "E80",
@@ -1130,7 +1271,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Set up listings template for eBay live"
     },
     {
       "ID": "E81",
@@ -1144,7 +1287,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E82",
@@ -1158,7 +1302,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E83",
@@ -1172,7 +1317,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E84",
@@ -1186,7 +1332,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E85",
@@ -1200,7 +1347,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "article on OBS"
     },
     {
       "ID": "E86",
@@ -1214,7 +1363,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E87",
@@ -1228,7 +1378,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Setting up your phone"
     },
     {
       "ID": "E88",
@@ -1242,7 +1394,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "obsproject.com"
     },
     {
       "ID": "E89",
@@ -1256,7 +1410,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Guide from OBS"
     },
     {
       "ID": "E90",
@@ -1270,7 +1426,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "the guide on sources"
     },
     {
       "ID": "E91",
@@ -1284,7 +1442,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E92",
@@ -1298,7 +1457,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E93",
@@ -1312,7 +1472,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E94",
@@ -1326,7 +1487,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Download the eBay live checklist"
     },
     {
       "ID": "E95",
@@ -1340,7 +1503,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E96",
@@ -1354,7 +1518,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E97",
@@ -1368,7 +1533,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E98",
@@ -1382,7 +1548,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E99",
@@ -1396,7 +1563,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E100",
@@ -1410,7 +1578,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E101",
@@ -1424,7 +1593,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E102",
@@ -1438,7 +1608,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "promote your event"
     },
     {
       "ID": "E103",
@@ -1452,7 +1624,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "review post-stream insights"
     },
     {
       "ID": "E104",
@@ -1466,7 +1640,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E105",
@@ -1480,7 +1655,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "Buying, printing, and cancelling shipping labels"
     },
     {
       "ID": "E106",
@@ -1494,7 +1671,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E107",
@@ -1508,7 +1686,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E108",
@@ -1522,7 +1701,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E109",
@@ -1536,7 +1716,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E110",
@@ -1550,7 +1731,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E111",
@@ -1564,7 +1746,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E112",
@@ -1578,7 +1761,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "authenticity guarantee"
     },
     {
       "ID": "E113",
@@ -1592,7 +1777,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E114",
@@ -1606,7 +1792,9 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>",
+      "PDF linkText sample": "eBay live policies"
     },
     {
       "ID": "E115",
@@ -1620,7 +1808,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     },
     {
       "ID": "E116",
@@ -1634,7 +1823,8 @@
       "Validation claim": "Validated",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached."
+      "Review note": "The Word draft marks this event Validated; observed payload or trace evidence is not attached.",
+      "PDF currentUrl sample": "<url>"
     }
   ],
   "properties": [
@@ -1652,14 +1842,14 @@
     },
     {
       "Property": "currentUrl",
-      "Type and allowed values": "<url> in samples",
-      "Required and decision": "Define capture rules and type",
+      "Type and allowed values": "URL of page at event time; PDF uses <url> as a placeholder, with no concrete URL supplied.",
+      "Required and decision": "Capture the concrete current page URL at runtime; confirm exact capture rules.",
       "Review state": "Source draft"
     },
     {
       "Property": "linkText",
-      "Type and allowed values": "Link or control label; source notes include missing/mismatched values",
-      "Required and decision": "Confirm canonical value and exceptions",
+      "Type and allowed values": "Visible link or control label; PDF provides event-specific sample values where listed.",
+      "Required and decision": "Use the PDF proposal label; confirm observed values for source-note exceptions.",
       "Review state": "Source draft"
     },
     {
@@ -1704,13 +1894,15 @@
       "Event ID": "E03",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E03",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Listing"
     },
     {
       "Event ID": "E04",
@@ -1728,13 +1920,15 @@
       "Event ID": "E04",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E04",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Policies"
     },
     {
       "Event ID": "E05",
@@ -1752,13 +1946,15 @@
       "Event ID": "E05",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E05",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Streaming"
     },
     {
       "Event ID": "E06",
@@ -1776,13 +1972,15 @@
       "Event ID": "E06",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E06",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Shipping"
     },
     {
       "Event ID": "E07",
@@ -1800,13 +1998,15 @@
       "Event ID": "E07",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E07",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "1. Get Started"
     },
     {
       "Event ID": "E08",
@@ -1824,13 +2024,15 @@
       "Event ID": "E08",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E08",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "2. Plan your show"
     },
     {
       "Event ID": "E09",
@@ -1848,13 +2050,15 @@
       "Event ID": "E09",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E09",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "3. Set up your space"
     },
     {
       "Event ID": "E10",
@@ -1872,13 +2076,15 @@
       "Event ID": "E10",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E10",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "4. Go Live"
     },
     {
       "Event ID": "E11",
@@ -1896,13 +2102,15 @@
       "Event ID": "E11",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E11",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "5. After your show"
     },
     {
       "Event ID": "E12",
@@ -1920,13 +2128,15 @@
       "Event ID": "E12",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E12",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "6. Grow your business"
     },
     {
       "Event ID": "E13",
@@ -1938,13 +2148,15 @@
       "Event ID": "E13",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E13",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Understand eBay’s policies"
     },
     {
       "Event ID": "E13",
@@ -1962,13 +2174,15 @@
       "Event ID": "E14",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E14",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Setup shipping policies"
     },
     {
       "Event ID": "E14",
@@ -1986,13 +2200,15 @@
       "Event ID": "E15",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E15",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Share account access with your team members"
     },
     {
       "Event ID": "E15",
@@ -2010,13 +2226,15 @@
       "Event ID": "E16",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E16",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Discover seller hub"
     },
     {
       "Event ID": "E16",
@@ -2034,13 +2252,15 @@
       "Event ID": "E17",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E17",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Customize your storefront"
     },
     {
       "Event ID": "E17",
@@ -2058,13 +2278,15 @@
       "Event ID": "E18",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E18",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Create an eBay live event"
     },
     {
       "Event ID": "E18",
@@ -2082,13 +2304,15 @@
       "Event ID": "E19",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E19",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Use auction and Buy it Now listings"
     },
     {
       "Event ID": "E19",
@@ -2112,13 +2336,15 @@
       "Event ID": "E20",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E20",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Create event listings with pre-filled information"
     },
     {
       "Event ID": "E20",
@@ -2136,13 +2362,15 @@
       "Event ID": "E21",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E21",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Add listings by item ID or URL"
     },
     {
       "Event ID": "E21",
@@ -2166,13 +2394,15 @@
       "Event ID": "E22",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E22",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Add listings from your eBay store"
     },
     {
       "Event ID": "E22",
@@ -2196,13 +2426,15 @@
       "Event ID": "E23",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E23",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Set up listings template for eBay Live"
     },
     {
       "Event ID": "E23",
@@ -2226,13 +2458,15 @@
       "Event ID": "E24",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E24",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Use listings template to create listings in bulk"
     },
     {
       "Event ID": "E24",
@@ -2256,13 +2490,15 @@
       "Event ID": "E25",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E25",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Manage how listings are shown for your event"
     },
     {
       "Event ID": "E25",
@@ -2286,13 +2522,15 @@
       "Event ID": "E26",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E26",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Promote your event"
     },
     {
       "Event ID": "E26",
@@ -2316,13 +2554,15 @@
       "Event ID": "E27",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E27",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Send a store newsletter to promote your event"
     },
     {
       "Event ID": "E27",
@@ -2346,13 +2586,15 @@
       "Event ID": "E28",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E28",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Set up your streaming space"
     },
     {
       "Event ID": "E28",
@@ -2376,13 +2618,15 @@
       "Event ID": "E29",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E29",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Stream with your phone"
     },
     {
       "Event ID": "E29",
@@ -2406,13 +2650,15 @@
       "Event ID": "E30",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E30",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Stream with your OBS"
     },
     {
       "Event ID": "E30",
@@ -2436,13 +2682,15 @@
       "Event ID": "E31",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E31",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Multistream your eBay live event"
     },
     {
       "Event ID": "E31",
@@ -2466,13 +2714,15 @@
       "Event ID": "E32",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E32",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Prepare inventory for your event"
     },
     {
       "Event ID": "E32",
@@ -2496,13 +2746,15 @@
       "Event ID": "E33",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E33",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Practice before you go live"
     },
     {
       "Event ID": "E33",
@@ -2526,13 +2778,15 @@
       "Event ID": "E34",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E34",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Start video stream and go live"
     },
     {
       "Event ID": "E34",
@@ -2556,13 +2810,15 @@
       "Event ID": "E35",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E35",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Organize and manage your item lineup"
     },
     {
       "Event ID": "E35",
@@ -2586,13 +2842,15 @@
       "Event ID": "E36",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E36",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Engage with your viewers during your event"
     },
     {
       "Event ID": "E36",
@@ -2616,13 +2874,15 @@
       "Event ID": "E37",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E37",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Create flash deals for your Buy it Now listings"
     },
     {
       "Event ID": "E37",
@@ -2646,13 +2906,15 @@
       "Event ID": "E38",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E38",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Track real time metrics during your event"
     },
     {
       "Event ID": "E38",
@@ -2676,13 +2938,15 @@
       "Event ID": "E39",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E39",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Fulfill orders after your eBay live event"
     },
     {
       "Event ID": "E39",
@@ -2706,13 +2970,15 @@
       "Event ID": "E40",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E40",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Review video receipts"
     },
     {
       "Event ID": "E40",
@@ -2736,13 +3002,15 @@
       "Event ID": "E41",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E41",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Review post-stream insights"
     },
     {
       "Event ID": "E41",
@@ -2766,13 +3034,15 @@
       "Event ID": "E42",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E42",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "First month guidance"
     },
     {
       "Event ID": "E42",
@@ -2796,13 +3066,15 @@
       "Event ID": "E43",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E43",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Second month guidance"
     },
     {
       "Event ID": "E43",
@@ -2826,13 +3098,15 @@
       "Event ID": "E44",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E44",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Live selling best practices"
     },
     {
       "Event ID": "E44",
@@ -2856,13 +3130,15 @@
       "Event ID": "E45",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E45",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Sports trading cards playbook"
     },
     {
       "Event ID": "E45",
@@ -2886,13 +3162,15 @@
       "Event ID": "E46",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E46",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Collectibles playbook"
     },
     {
       "Event ID": "E46",
@@ -2916,13 +3194,15 @@
       "Event ID": "E47",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E47",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Luxury playbook"
     },
     {
       "Event ID": "E47",
@@ -2946,13 +3226,15 @@
       "Event ID": "E48",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E48",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Fashion playbook"
     },
     {
       "Event ID": "E48",
@@ -2970,7 +3252,8 @@
       "Event ID": "E49",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E50",
@@ -2988,13 +3271,15 @@
       "Event ID": "E50",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E50",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "eBay live policy"
     },
     {
       "Event ID": "E50",
@@ -3018,13 +3303,15 @@
       "Event ID": "E51",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E51",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "General eBay conduct policies"
     },
     {
       "Event ID": "E51",
@@ -3048,13 +3335,15 @@
       "Event ID": "E52",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E52",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "User agreement"
     },
     {
       "Event ID": "E52",
@@ -3078,13 +3367,15 @@
       "Event ID": "E53",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E53",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Regulations"
     },
     {
       "Event ID": "E53",
@@ -3108,13 +3399,15 @@
       "Event ID": "E54",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E54",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal says “Understand eBay Live policy”; tracer note says “Watch Video”.",
+      "PDF sample value": "Understand eBay Live policy"
     },
     {
       "Event ID": "E54",
@@ -3138,13 +3431,15 @@
       "Event ID": "E55",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E55",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal says “Yes”; tracer notes do not show linkText.",
+      "PDF sample value": "Yes"
     },
     {
       "Event ID": "E56",
@@ -3162,13 +3457,15 @@
       "Event ID": "E56",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E56",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal says “No”; tracer notes do not show linkText.",
+      "PDF sample value": "No"
     },
     {
       "Event ID": "E57",
@@ -3180,7 +3477,8 @@
       "Event ID": "E57",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E58",
@@ -3198,13 +3496,15 @@
       "Event ID": "E58",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E58",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Shipping Page"
     },
     {
       "Event ID": "E58",
@@ -3222,7 +3522,8 @@
       "Event ID": "E59",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E60",
@@ -3240,13 +3541,15 @@
       "Event ID": "E60",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E60",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "team access"
     },
     {
       "Event ID": "E60",
@@ -3264,7 +3567,8 @@
       "Event ID": "E61",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E62",
@@ -3282,13 +3586,15 @@
       "Event ID": "E62",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E62",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Seller Hub"
     },
     {
       "Event ID": "E62",
@@ -3312,13 +3618,15 @@
       "Event ID": "E63",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E63",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Seller hub features"
     },
     {
       "Event ID": "E63",
@@ -3336,7 +3644,8 @@
       "Event ID": "E64",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E65",
@@ -3354,13 +3663,15 @@
       "Event ID": "E65",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E65",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Store subscription"
     },
     {
       "Event ID": "E65",
@@ -3378,7 +3689,8 @@
       "Event ID": "E66",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E67",
@@ -3390,7 +3702,8 @@
       "Event ID": "E67",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E68",
@@ -3402,7 +3715,8 @@
       "Event ID": "E68",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E69",
@@ -3420,13 +3734,15 @@
       "Event ID": "E69",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E69",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Use listings template to create listings in bulk"
     },
     {
       "Event ID": "E69",
@@ -3450,13 +3766,15 @@
       "Event ID": "E70",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E70",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Set up Shipping policies"
     },
     {
       "Event ID": "E70",
@@ -3474,7 +3792,8 @@
       "Event ID": "E71",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E72",
@@ -3492,7 +3811,8 @@
       "Event ID": "E72",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E73",
@@ -3504,7 +3824,8 @@
       "Event ID": "E73",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E74",
@@ -3522,7 +3843,8 @@
       "Event ID": "E74",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E75",
@@ -3534,7 +3856,8 @@
       "Event ID": "E75",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E76",
@@ -3552,7 +3875,8 @@
       "Event ID": "E76",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E77",
@@ -3564,7 +3888,8 @@
       "Event ID": "E77",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E78",
@@ -3582,7 +3907,8 @@
       "Event ID": "E78",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E79",
@@ -3600,13 +3926,15 @@
       "Event ID": "E79",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E79",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Create event listings with prefilled information"
     },
     {
       "Event ID": "E79",
@@ -3630,13 +3958,15 @@
       "Event ID": "E80",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E80",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Set up listings template for eBay live"
     },
     {
       "Event ID": "E80",
@@ -3654,7 +3984,8 @@
       "Event ID": "E81",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E82",
@@ -3666,7 +3997,8 @@
       "Event ID": "E82",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E83",
@@ -3678,7 +4010,8 @@
       "Event ID": "E83",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E84",
@@ -3690,7 +4023,8 @@
       "Event ID": "E84",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E85",
@@ -3708,13 +4042,15 @@
       "Event ID": "E85",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E85",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "article on OBS"
     },
     {
       "Event ID": "E85",
@@ -3732,7 +4068,8 @@
       "Event ID": "E86",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E87",
@@ -3750,13 +4087,15 @@
       "Event ID": "E87",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E87",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Setting up your phone"
     },
     {
       "Event ID": "E87",
@@ -3780,13 +4119,15 @@
       "Event ID": "E88",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E88",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "obsproject.com"
     },
     {
       "Event ID": "E88",
@@ -3810,13 +4151,15 @@
       "Event ID": "E89",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E89",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Guide from OBS"
     },
     {
       "Event ID": "E89",
@@ -3840,13 +4183,15 @@
       "Event ID": "E90",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E90",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "the guide on sources"
     },
     {
       "Event ID": "E90",
@@ -3864,7 +4209,8 @@
       "Event ID": "E91",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E92",
@@ -3876,7 +4222,8 @@
       "Event ID": "E92",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E93",
@@ -3894,7 +4241,8 @@
       "Event ID": "E93",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E94",
@@ -3912,13 +4260,15 @@
       "Event ID": "E94",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E94",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Download the eBay live checklist"
     },
     {
       "Event ID": "E94",
@@ -3936,7 +4286,8 @@
       "Event ID": "E95",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E96",
@@ -3954,7 +4305,8 @@
       "Event ID": "E96",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E97",
@@ -3966,7 +4318,8 @@
       "Event ID": "E97",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E98",
@@ -3984,7 +4337,8 @@
       "Event ID": "E98",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E99",
@@ -3996,7 +4350,8 @@
       "Event ID": "E99",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E100",
@@ -4014,7 +4369,8 @@
       "Event ID": "E100",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E101",
@@ -4026,7 +4382,8 @@
       "Event ID": "E101",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E102",
@@ -4044,13 +4401,15 @@
       "Event ID": "E102",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E102",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "promote your event"
     },
     {
       "Event ID": "E102",
@@ -4074,13 +4433,15 @@
       "Event ID": "E103",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E103",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "review post-stream insights"
     },
     {
       "Event ID": "E103",
@@ -4098,7 +4459,8 @@
       "Event ID": "E104",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E105",
@@ -4116,13 +4478,15 @@
       "Event ID": "E105",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E105",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "Buying, printing, and cancelling shipping labels"
     },
     {
       "Event ID": "E105",
@@ -4140,7 +4504,8 @@
       "Event ID": "E106",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E107",
@@ -4152,7 +4517,8 @@
       "Event ID": "E107",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E108",
@@ -4164,7 +4530,8 @@
       "Event ID": "E108",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E109",
@@ -4176,7 +4543,8 @@
       "Event ID": "E109",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E110",
@@ -4188,7 +4556,8 @@
       "Event ID": "E110",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E111",
@@ -4200,7 +4569,8 @@
       "Event ID": "E111",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E112",
@@ -4218,13 +4588,15 @@
       "Event ID": "E112",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E112",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "authenticity guarantee"
     },
     {
       "Event ID": "E112",
@@ -4242,7 +4614,8 @@
       "Event ID": "E113",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E114",
@@ -4260,13 +4633,15 @@
       "Event ID": "E114",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E114",
       "Property": "linkText",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF proposal linkText value.",
+      "PDF sample value": "eBay live policies"
     },
     {
       "Event ID": "E114",
@@ -4284,7 +4659,8 @@
       "Event ID": "E115",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     },
     {
       "Event ID": "E116",
@@ -4296,7 +4672,8 @@
       "Event ID": "E116",
       "Property": "currentUrl",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Expanded from the source event properties list."
+      "Review note": "PDF sample is the <url> placeholder; no concrete URL is supplied.",
+      "PDF sample value": "<url>"
     }
   ],
   "placements": [
