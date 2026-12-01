@@ -93,6 +93,14 @@ export function eventPayload(event: PilotEvent, data: TrackingDataset = getActiv
     else if (name === 'Moduledtl') eventProperty[name] = expandIds(event['Moduledtl in document'])
     else eventProperty[name] = null
   }
+  // Some click rows carry a SID in the source workbook without listing `sid`
+  // under “Properties to specify”. Keep that source identifier in the payload.
+  if (event['sid in document'] && !Object.hasOwn(eventProperty, 'sid')) {
+    const ids = placements
+      .filter(placement => placement['ID source'] === 'sid')
+      .map(placement => placement.ID.split('.l').at(-1) || placement.ID)
+    eventProperty.sid = ids.length > 1 ? ids : ids[0] || event['sid in document']
+  }
   return {
     eventFamily,
     ...(actionKind ? { eventAction, actionKind } : { eventAction }),
