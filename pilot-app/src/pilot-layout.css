@@ -60,7 +60,7 @@
 .pilot-home .area-list button>span:nth-last-child(2){margin-right:0}
 .pilot-home .area-list button>.area-cta{font-size:12px;color:#0755d9;font-weight:700;white-space:nowrap;background:#e1edff;border-radius:18px;padding:7px 10px}
 .pilot-home .area-list button.area-selected{border-color:#0755d9;background:#e9f2ff}
-.pilot-home .area-details-card{overflow:hidden}
+.pilot-home .area-details-card{height:auto!important;min-height:257px;overflow:visible}
 .pilot-home .area-details h3{font-size:17px;margin:5px 0 8px;color:#0c1b3e}
 .pilot-home .area-details p,.pilot-home .area-details-empty{font-size:14px;line-height:1.45;color:#40516f}
 .pilot-home .area-details-empty{margin-top:30px;max-width:340px}
