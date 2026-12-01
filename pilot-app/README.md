@@ -6,7 +6,7 @@
 - Keep home page event type controls as local filters of the event list; “View all” clears them.
 - Build each event's JSON specification from its workbook classification, page ID, placement, and event property rows. Use `null` for values the source does not supply, and distinguish the specification from an observed trace.
 - Map page impressions to their listed `Moduledtl` IDs, click events to their listed `sid` or named placement group, and resolve module names through the registered module ID. Keep separate rows when an event has multiple placements.
-- Show the event lifecycle as Proposed, Reviewed, Implemented, Validated. Keep a dated change history only when source dates exist; otherwise show “Not recorded”. The current stage owners are Vivek Samuel, Roopa Penmetsa, Priyanka Gala, and Vivek Samuel respectively.
+- Show the event lifecycle as Proposed, Reviewed, Implemented, Validated. Keep a dated change history only when source dates exist; otherwise show “Not recorded”. The stage owners are Vivek Samuel (Proposed), Roopa Penmetsa (Reviewed), the selected plan’s engineering POC (Implemented: Priyanka Gala for Seller Landing Page; Derek Dorr for Resource Centre), and Vivek Samuel (Validated).
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
