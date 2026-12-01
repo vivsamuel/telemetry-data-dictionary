@@ -84,11 +84,11 @@
 .pilot-home .event-filter-bar small{font-size:11px;margin-left:5px;color:inherit}
 @media(max-width:700px){.pilot-home .area-details dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-/* Home page: quick links occupy the hero artwork space; browse cards form an even pair. */
-.pilot-home .hero{height:228px;min-height:228px}
-.pilot-home .hero-content{width:60%}
+/* Home page: use a two-column hero so Quick Links sits close to search content. */
+.pilot-home .hero{height:228px;min-height:228px;display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,26%);align-items:center;column-gap:24px}
+.pilot-home .hero-content{width:100%;min-width:0}
 .pilot-home .hero-art{display:none}
-.pilot-home .hero-quick-card{position:absolute;z-index:2;right:3%;top:50%;transform:translateY(-50%);width:min(360px,32%);height:auto!important;min-height:0;padding:13px 18px!important;border-radius:12px;background:#fff;border:1px solid #d9e2ef;color:#091638;box-shadow:0 8px 22px #061a3b38}
+.pilot-home .hero-quick-card{position:static;z-index:2;transform:none;width:auto;max-width:none;min-width:0;box-sizing:border-box;height:auto!important;min-height:0;padding:13px 18px!important;border-radius:12px;background:#fff;border:1px solid #d9e2ef;color:#091638;box-shadow:0 8px 22px #061a3b38}
 .pilot-home .hero-quick-card h2{font-size:16px;margin:0 0 8px}
 .pilot-home .hero-quick-card button{height:38px;min-height:38px;gap:12px;padding:0 8px;font-size:12px}
 .pilot-home .hero-quick-card button span{font-size:20px}
@@ -98,14 +98,13 @@
 .pilot-home .area-list{display:flex;flex-direction:column;gap:10px}
 .pilot-home .area-list button{flex:1;min-height:70px}
 @media(max-width:1050px){
- .pilot-home .hero{height:auto;min-height:275px}
- .pilot-home .hero-content{width:calc(100% - 320px)}
- .pilot-home .hero-quick-card{right:16px;width:285px}
+ .pilot-home .hero{height:auto;min-height:275px;grid-template-columns:minmax(0,1fr) 285px;column-gap:16px}
+ .pilot-home .hero-content{width:100%}
 }
 @media(max-width:700px){
- .pilot-home .hero{min-height:0}
+ .pilot-home .hero{min-height:0;grid-template-columns:minmax(0,1fr);row-gap:14px}
  .pilot-home .hero-content{width:100%}
- .pilot-home .hero-quick-card{position:static;transform:none;width:100%;margin-top:16px}
+ .pilot-home .hero-quick-card{width:100%;margin-top:0}
  .pilot-home .browse{grid-template-columns:minmax(0,1fr)}
 }
 
