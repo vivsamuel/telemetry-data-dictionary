@@ -109,3 +109,23 @@
  .pilot-home .browse{grid-template-columns:minmax(0,1fr)}
 }
 
+
+/* Searchable product area filter in the home browse card. */
+.pilot-home .area-card{position:relative}
+.pilot-home .area-card-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.pilot-home .area-card-heading h2{margin:0;flex:1;min-width:0}
+.pilot-home .area-filter-control{position:relative;display:flex;align-items:center;gap:8px;width:245px;flex:none}
+.pilot-home .area-filter-control>label{font-size:12px;font-weight:700;color:#344461;white-space:nowrap}
+.pilot-home .area-filter-input{height:34px;display:flex;align-items:center;gap:6px;min-width:0;flex:1;border:1px solid #cbd7e7;border-radius:8px;padding:0 9px;background:#fff;color:#64738e}
+.pilot-home .area-filter-input:focus-within{border-color:#0757f7;box-shadow:0 0 0 2px #0757f71a}
+.pilot-home .area-filter-input>span{font-size:20px;line-height:1}
+.pilot-home .area-filter-input input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:#102044;font-size:12px}
+.pilot-home .area-filter-input input::placeholder{color:#75839b}
+.pilot-home .area-filter-options{position:absolute;z-index:25;top:calc(100% + 6px);right:0;width:100%;margin:0;padding:5px;list-style:none;border:1px solid #d1dced;border-radius:9px;background:#fff;box-shadow:0 8px 22px #0a234224}
+.pilot-home .area-filter-options li{margin:0;padding:0}
+.pilot-home .area-filter-options button{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 9px;border:0;border-radius:6px;background:#fff;text-align:left;color:#12234a;font-size:12px;cursor:pointer}
+.pilot-home .area-filter-options button:hover,.pilot-home .area-filter-options button.active{background:#edf4ff;color:#0755d9}
+.pilot-home .area-filter-options button span{color:#60718c;white-space:nowrap;font-size:11px}
+.pilot-home .area-filter-empty,.pilot-home .area-list-empty{padding:9px;color:#687791;font-size:12px}
+@media(max-width:1050px){.pilot-home .area-card-heading{align-items:flex-start;flex-wrap:wrap}.pilot-home .area-filter-control{width:100%}}
+@media(max-width:700px){.pilot-home .area-card-heading{flex-direction:column;align-items:stretch}.pilot-home .area-filter-control{width:100%}}
