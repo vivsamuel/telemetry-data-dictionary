@@ -1,0 +1,521 @@
+{
+  "sourceWorkbook": "pre-stream-item-card-tracking-plan.xlsx",
+  "plan": {
+    "Product and URL": "eBay Live Pre-stream Item Card | URL not recorded | Android, iOS, dWeb/mWeb/Webview proposed",
+    "Business goal": "Measure engagement with the pre-stream item cards and network test actions.",
+    "KPIs": "Not recorded in source proposal",
+    "Plan ID and version": "Ebaylive_pre_stream_item_card_v0.1",
+    "Platforms": "dWeb | mWeb | Android | iOS Webview",
+    "Owners": "Product: Akash Miharia | Analytics: Namita Sharma, Anirudha Patil, Vivek Samuel | Engineering: Brian Ganninger, Pritesh Vadhiya, Jacob Davis Cherussery | Program: Adrian Rose",
+    "Telemetry Review": "Not recorded",
+    "Source document": "Pre-stream Item Card_Tracking Proposal.docx",
+    "Status": "In Review"
+  },
+  "events": [
+    {
+      "ID": "E01",
+      "Event key (proposed)": "pre_stream_event_starts_in_module_impression",
+      "Trigger": "Module impression: “Event starts in”",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "4680549",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 187481",
+      "Properties in document": "eventId; mi",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Android validated as of 9 Dec 2026; iOS needs eventAction VIEW with module impression ID."
+    },
+    {
+      "ID": "E02",
+      "Event key (proposed)": "pre_stream_share_event_click",
+      "Trigger": "Click: “Share event”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4680549",
+      "sid in document": "p4680549.m187481.l204531",
+      "Moduledtl in document": "",
+      "Properties in document": "eventId; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as of 9 Dec 2026 for Android and iOS."
+    },
+    {
+      "ID": "E03",
+      "Event key (proposed)": "pre_stream_add_to_calendar_click",
+      "Trigger": "Click: “Add to calendar”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4680549",
+      "sid in document": "p4680549.m187481.l204532",
+      "Moduledtl in document": "",
+      "Properties in document": "eventId; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as of 9 Dec 2026 for Android and iOS."
+    },
+    {
+      "ID": "E04",
+      "Event key (proposed)": "pre_stream_test_connection_click",
+      "Trigger": "Click: “Test connection”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4680549",
+      "sid in document": "p4680549.m187481.l212948",
+      "Moduledtl in document": "",
+      "Properties in document": "eventId; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as of 9 Dec 2026 for Android; iOS bug remains."
+    },
+    {
+      "ID": "E05",
+      "Event key (proposed)": "pre_stream_start_video_click",
+      "Trigger": "Click: red button to stream the video",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4680549",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "eventId; sid",
+      "Validation claim": "Instrumentation already exists per source; engineering to confirm",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Existing instrumentation needs engineering confirmation."
+    },
+    {
+      "ID": "E06",
+      "Event key (proposed)": "pre_stream_test_connection_module_impression",
+      "Trigger": "Module impression: “Test connection”",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "4680549",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 187419",
+      "Properties in document": "eventId; mi",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as of 9 Dec 2026 for Android and iOS."
+    },
+    {
+      "ID": "E07",
+      "Event key (proposed)": "pre_stream_stop_test_click",
+      "Trigger": "Click: “Stop test”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4680549",
+      "sid in document": "p4680549.m187419.l212953",
+      "Moduledtl in document": "",
+      "Properties in document": "eventId; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as of 9 Dec 2026 for Android and iOS."
+    },
+    {
+      "ID": "E08",
+      "Event key (proposed)": "pre_stream_dismiss_test_click",
+      "Trigger": "Click: dismiss button",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4680549",
+      "sid in document": "p4680549.m187419.l212954",
+      "Moduledtl in document": "",
+      "Properties in document": "eventId; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as of 9 Dec 2026 for Android; iOS bug remains."
+    },
+    {
+      "ID": "E09",
+      "Event key (proposed)": "pre_stream_restart_test_click",
+      "Trigger": "Click: “Restart test”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4680549",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "eventId; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source has no platform, priority, engineering POC, CJS name, validation status, or sid."
+    },
+    {
+      "ID": "E10",
+      "Event key (proposed)": "pre_stream_test_again_click",
+      "Trigger": "Click: “Test again”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4680549",
+      "sid in document": "p4680549.m187419.l212955",
+      "Moduledtl in document": "",
+      "Properties in document": "eventId; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as of 9 Dec 2026 for Android and iOS."
+    },
+    {
+      "ID": "E11",
+      "Event key (proposed)": "pre_stream_download_report_click",
+      "Trigger": "Click: “Download report”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4680549",
+      "sid in document": "p4680549.m187419.l212956",
+      "Moduledtl in document": "",
+      "Properties in document": "eventId; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as of 9 Dec 2026 for Android and iOS."
+    },
+    {
+      "ID": "E12",
+      "Event key (proposed)": "pre_stream_try_again_click",
+      "Trigger": "Click: “Try again”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4680549",
+      "sid in document": "p4680549.m187419.l212991",
+      "Moduledtl in document": "",
+      "Properties in document": "eventId; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as of 9 Dec 2026 for Android and iOS."
+    }
+  ],
+  "properties": [
+    {
+      "Property": "eventId",
+      "Type and allowed values": "Not specified; sample is blank",
+      "Required and decision": "Present in source payload examples; confirm values and requiredness",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "mi",
+      "Type and allowed values": "Registered module ID (string)",
+      "Required and decision": "Required for module impression; supplied values 187481 and 187419",
+      "Review state": "Registration and module-name mapping pending"
+    },
+    {
+      "Property": "sid",
+      "Type and allowed values": "String: registered placement identifier",
+      "Required and decision": "Required on click events; exact SIDs absent for red button and Restart test",
+      "Review state": "Review required"
+    }
+  ],
+  "eventProperties": [
+    {
+      "Event ID": "E01",
+      "Property": "eventId",
+      "Required state": "To confirm",
+      "Review note": "Property appears in sample with blank value; confirm semantics and allowed values."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source proposal marks mi mandatory for module impressions."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "eventId",
+      "Required state": "To confirm",
+      "Review note": "Property appears in sample with blank value; confirm semantics and allowed values."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Placement value in source row."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "eventId",
+      "Required state": "To confirm",
+      "Review note": "Property appears in sample with blank value; confirm semantics and allowed values."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Placement value in source row."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "eventId",
+      "Required state": "To confirm",
+      "Review note": "Property appears in sample with blank value; confirm semantics and allowed values."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Placement value in source row."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "eventId",
+      "Required state": "To confirm",
+      "Review note": "Property appears in sample with blank value; confirm semantics and allowed values."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Property appears in sample with blank value; confirm semantics and allowed values."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "eventId",
+      "Required state": "To confirm",
+      "Review note": "Property appears in sample with blank value; confirm semantics and allowed values."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source proposal marks mi mandatory for module impressions."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "eventId",
+      "Required state": "To confirm",
+      "Review note": "Property appears in sample with blank value; confirm semantics and allowed values."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Placement value in source row."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "eventId",
+      "Required state": "To confirm",
+      "Review note": "Property appears in sample with blank value; confirm semantics and allowed values."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Placement value in source row."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "eventId",
+      "Required state": "To confirm",
+      "Review note": "Property appears in sample with blank value; confirm semantics and allowed values."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Property appears in sample with blank value; confirm semantics and allowed values."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "eventId",
+      "Required state": "To confirm",
+      "Review note": "Property appears in sample with blank value; confirm semantics and allowed values."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Placement value in source row."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "eventId",
+      "Required state": "To confirm",
+      "Review note": "Property appears in sample with blank value; confirm semantics and allowed values."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Placement value in source row."
+    },
+    {
+      "Event ID": "E12",
+      "Property": "eventId",
+      "Required state": "To confirm",
+      "Review note": "Property appears in sample with blank value; confirm semantics and allowed values."
+    },
+    {
+      "Event ID": "E12",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Placement value in source row."
+    }
+  ],
+  "placements": [
+    {
+      "Placement group": "Event starts in",
+      "ID source": "mi",
+      "ID": "187481",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module ID provided in source proposal; verify registration in Braavos",
+      "Document entry": "mi: 187481"
+    },
+    {
+      "Placement group": "Test connection",
+      "ID source": "mi",
+      "ID": "187419",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module ID provided in source proposal; verify registration in Braavos",
+      "Document entry": "mi: 187419"
+    },
+    {
+      "Placement group": "Click: “Share event”",
+      "ID source": "sid",
+      "ID": "p4680549.m187481.l204531",
+      "Module name": "Event starts in",
+      "Audience or source note": "Platform: Android and iOS not specified per placement",
+      "Document entry": "p4680549.m187481.l204531"
+    },
+    {
+      "Placement group": "Click: “Add to calendar”",
+      "ID source": "sid",
+      "ID": "p4680549.m187481.l204532",
+      "Module name": "Event starts in",
+      "Audience or source note": "Platform: Android and iOS not specified per placement",
+      "Document entry": "p4680549.m187481.l204532"
+    },
+    {
+      "Placement group": "Click: “Test connection”",
+      "ID source": "sid",
+      "ID": "p4680549.m187481.l212948",
+      "Module name": "Event starts in",
+      "Audience or source note": "Platform: Android and iOS not specified per placement",
+      "Document entry": "p4680549.m187481.l212948"
+    },
+    {
+      "Placement group": "Click: “Stop test”",
+      "ID source": "sid",
+      "ID": "p4680549.m187419.l212953",
+      "Module name": "Test connection",
+      "Audience or source note": "Platform: Android and iOS not specified per placement",
+      "Document entry": "p4680549.m187419.l212953"
+    },
+    {
+      "Placement group": "Click: dismiss button",
+      "ID source": "sid",
+      "ID": "p4680549.m187419.l212954",
+      "Module name": "Test connection",
+      "Audience or source note": "Platform: Android and iOS not specified per placement",
+      "Document entry": "p4680549.m187419.l212954"
+    },
+    {
+      "Placement group": "Click: “Test again”",
+      "ID source": "sid",
+      "ID": "p4680549.m187419.l212955",
+      "Module name": "Test connection",
+      "Audience or source note": "Platform: Android and iOS not specified per placement",
+      "Document entry": "p4680549.m187419.l212955"
+    },
+    {
+      "Placement group": "Click: “Download report”",
+      "ID source": "sid",
+      "ID": "p4680549.m187419.l212956",
+      "Module name": "Test connection",
+      "Audience or source note": "Platform: Android and iOS not specified per placement",
+      "Document entry": "p4680549.m187419.l212956"
+    },
+    {
+      "Placement group": "Click: “Try again”",
+      "ID source": "sid",
+      "ID": "p4680549.m187419.l212991",
+      "Module name": "Test connection",
+      "Audience or source note": "Platform: Android and iOS not specified per placement",
+      "Document entry": "p4680549.m187419.l212991"
+    }
+  ],
+  "validation": [
+    {
+      "Field": "Test date",
+      "Document entry": "9 Dec 2026 (stated in notes)",
+      "Review gap": "Record test environment and exact per-platform test date."
+    },
+    {
+      "Field": "Validator and engineering POC",
+      "Document entry": "Engineering POC listed: Brian Ganninger, Pritesh Vadhiya, Jacob Davis Cherussery",
+      "Review gap": "Individual owner assignment and validator not separated."
+    },
+    {
+      "Field": "Observed payload or trace",
+      "Document entry": "Not attached",
+      "Review gap": "Observed payload evidence is not included."
+    },
+    {
+      "Field": "Expected versus observed result",
+      "Document entry": "Platform outcomes summarized in proposal",
+      "Review gap": "Attach field-by-field comparison for each event and platform."
+    },
+    {
+      "Field": "Validation state",
+      "Document entry": "Per-event Android/iOS claims retained in Events",
+      "Review gap": "Claims need evidence and platform-specific owner follow-up."
+    }
+  ],
+  "openQuestions": [
+    {
+      "Decision or gap": "Assign page ID, confirm cp 4680549, and register module IDs 187481 and 187419",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "Capture registration and page ID evidence."
+    },
+    {
+      "Decision or gap": "Confirm proposed event keys and CJS registrations",
+      "Owner": "Analytics and tracking platform",
+      "Document state": "Open",
+      "Next review action": "CJS name column is blank in source."
+    },
+    {
+      "Decision or gap": "Confirm eventId values, type, and requiredness",
+      "Owner": "Product and analytics",
+      "Document state": "Open",
+      "Next review action": "Sample value is empty in all provided event payloads."
+    },
+    {
+      "Decision or gap": "Supply exact sid for red button and Restart test",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "No sid supplied in proposal."
+    },
+    {
+      "Decision or gap": "Fix iOS VIEW event for Event starts in module impression",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "Source says eventAction is incorrect on iOS."
+    },
+    {
+      "Decision or gap": "Resolve iOS bug for Test connection and dismiss actions",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "Source records an iOS bug."
+    },
+    {
+      "Decision or gap": "Confirm existing red button instrumentation",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "Source says instrumentation exists; confirmation requested."
+    },
+    {
+      "Decision or gap": "Attach observed payloads and platform validation evidence",
+      "Owner": "Engineering and validator",
+      "Document state": "Open",
+      "Next review action": "Validation claims are not accompanied by observed traces."
+    },
+    {
+      "Decision or gap": "Confirm priorities and approve tracking plan",
+      "Owner": "Product and analytics",
+      "Document state": "Open",
+      "Next review action": "Priority p0 shown for most but not all event rows."
+    },
+    {
+      "Decision or gap": "Complete tracking platform governance review",
+      "Owner": "Product and governance",
+      "Document state": "Open",
+      "Next review action": "Required action item in source proposal."
+    }
+  ]
+}

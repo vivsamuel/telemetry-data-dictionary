@@ -13,6 +13,7 @@ const groupByEvent: Record<string, string> = {
 
 function expandIds(value: string): string[] {
   return value.split(',').flatMap(part => {
+    part = part.trim().replace(/^mi:\s*/i, '')
     const match = part.trim().match(/^(\d+)[–-](\d+)$/)
     if (!match) return part.trim() ? [part.trim()] : []
     const first = Number(match[1]), last = Number(match[2])
@@ -37,7 +38,10 @@ export function eventPlacements(event: PilotEvent, data: TrackingDataset = getAc
     if (groupedPlacements.length) return groupedPlacements
   }
   const moduleIds = expandIds(event['Moduledtl in document'])
-  if (moduleIds.length) return data.placements.filter(placement => placement['ID source'] === 'Moduledtl' && moduleIds.includes(placement.ID))
+  if (moduleIds.length) {
+    const source = event['Family / action / kind'].includes('/ VIEW') ? 'mi' : 'Moduledtl'
+    return data.placements.filter(placement => placement['ID source'] === source && moduleIds.includes(placement.ID))
+  }
   if (sid) {
     const placement = data.placements.find(item => item['ID source'] === 'sid' && (item.ID === sid || item.ID.startsWith(`p${event.cp}.`) && item.ID.endsWith(`.l${sid}`)))
     if (placement) return [placement]
@@ -76,14 +80,14 @@ export function eventGroupRows(group: EventNameGroup, data: TrackingDataset = ge
 export function placementColumns(placement: Placement | null) {
   if (!placement) return { placement: 'Not mapped', moduleId: '—', sid: '—' }
   const sid = placement['ID source'] === 'sid' ? placement.ID : '—'
-  const moduleId = placement['ID source'] === 'Moduledtl' ? placement.ID : placement.ID.match(/\.m(\d+)\./)?.[1] || '—'
+  const moduleId = placement['ID source'] === 'Moduledtl' || placement['ID source'] === 'mi' ? placement.ID : placement.ID.match(/\.m(\d+)\./)?.[1] || '—'
   return { placement: placement['Module name'], moduleId, sid }
 }
 
 export function eventType(event: PilotEvent): 'Click' | 'Module Impression' | 'Page Impression' {
   const classification = event['Family / action / kind'].toUpperCase()
   if (classification.includes('CLICK') || classification.includes('EXPAND-COLLAPSE')) return 'Click'
-  if (classification.includes('MODULE_IMP')) return 'Module Impression'
+  if (classification.includes('MODULE_IMP') || classification.includes('/ VIEW')) return 'Module Impression'
   return 'Page Impression'
 }
 
@@ -98,6 +102,7 @@ export function eventPayload(event: PilotEvent, data: TrackingDataset = getActiv
       const ids = placements.filter(placement => placement['ID source'] === 'sid').map(placement => placement.ID)
       eventProperty[name] = ids.length > 1 ? ids : ids[0] || event['sid in document'] || null
     }
+    else if (name === 'mi') eventProperty[name] = placements.filter(placement => placement['ID source'] === 'mi').map(placement => placement.ID)[0] || null
     else if (name === 'Moduledtl') eventProperty[name] = expandIds(event['Moduledtl in document'])
     else eventProperty[name] = (property as typeof property & { 'PDF sample value'?: string })['PDF sample value'] || null
   }

@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
 import sellerData from '../pilotData.json'
 import resourceCentreData from '../resourceCentreData.json'
+import preStreamItemCardData from '../preStreamItemCardData.json'
 
-export const trackingPlanDatasets = [sellerData, resourceCentreData]
+export const trackingPlanDatasets = [sellerData, resourceCentreData, preStreamItemCardData]
 export type TrackingDataset = (typeof trackingPlanDatasets)[number]
 
 const storageKey = 'telemetry-data-dictionary-active-plan'
@@ -14,6 +15,7 @@ export function getPlanId(dataset: TrackingDataset) {
 export function getPlanName(dataset: TrackingDataset) {
   const product = dataset.plan['Product and URL'].split('|')[0].trim()
   if (/resource centre/i.test(product)) return 'Resource Centre'
+  if (/pre-stream item card/i.test(product)) return 'Pre-stream Item Card'
   if (/seller landing page/i.test(product)) return 'Seller Landing Page'
   return product
 }
