@@ -1,0 +1,293 @@
+{
+  "sourceWorkbook": "bidding-tier-changes-tracking-plan.xlsx",
+  "plan": {
+    "Product and URL": "eBay Live Bidding Tier UX Changes | URL not recorded",
+    "Business goal": "Not recorded in source proposal",
+    "KPIs": "Not recorded in source proposal",
+    "Plan ID and version": "Ebaylive_bidding_tier_changes_v0.1",
+    "Platforms": "Web | mWeb | Webview",
+    "Owners": "Product: Jyoti Motwani | Analytics: Poornima Vinod, Kartikaya Purohit, Vivek Samuel | Engineering: Aaron Wang | Program: Not recorded",
+    "Telemetry Review": "Not recorded",
+    "Source document": "Bidding Tier Changes_Tracking Proposal.docx",
+    "Status": "In Review"
+  },
+  "events": [
+    {
+      "ID": "E01",
+      "Event key (proposed)": "bidding_tier_setup_module_impression",
+      "Trigger": "Module impression: “Let’s get you set up for bid”",
+      "Family / action / kind": "Not recorded / VIEW",
+      "cp": "4236454",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 183500",
+      "Properties in document": "ctaDisplayed; mi",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Oleksii Tomin. CJS name not recorded. Validated on 27 Jul for desktop and 10 Jul by Vivek Samuel and Oleksii Tomin; year not recorded."
+    },
+    {
+      "ID": "E02",
+      "Event key (proposed)": "bidding_tier_get_started_click",
+      "Trigger": "Click: “Get started”",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "p4236454.m183500.l207548",
+      "Moduledtl in document": "",
+      "Properties in document": "sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Oleksii Tomin. CJS name not recorded. Validated on 27 Jul for desktop and 10 Jul for Android; year not recorded."
+    },
+    {
+      "ID": "E03",
+      "Event key (proposed)": "bidding_tier_dismiss_setup_click",
+      "Trigger": "Click outside to dismiss the module",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "p4236454.m183500.l207549",
+      "Moduledtl in document": "",
+      "Properties in document": "sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Oleksii Tomin. CJS name not recorded. Validation dates 27 Jul and 10 Jul; year/platform detail not fully specified."
+    },
+    {
+      "ID": "E04",
+      "Event key (proposed)": "bidding_tier_ineligible_item_module_impression",
+      "Trigger": "Module impression: item card for bidding when payment or FPA details are missing",
+      "Family / action / kind": "Not recorded / VIEW",
+      "cp": "4236454",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 183519",
+      "Properties in document": "itemCard; mi",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Oleksii Tomin. CJS name not recorded. Validated on 27 Jul for desktop and 10 Jul by Vivek Samuel and Oleksii Tomin; year not recorded."
+    },
+    {
+      "ID": "E05",
+      "Event key (proposed)": "bidding_tier_ineligible_to_bid_click",
+      "Trigger": "Click: “Ineligible to bid” CTA",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "sidForbidden; sidVerificationNeeded",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Oleksii Tomin. CJS name not recorded. Note asks how to verify sidForbidden; sidVerificationNeeded was validated for desktop on 27 Jul. Dates year not recorded."
+    }
+  ],
+  "properties": [
+    {
+      "Property": "ctaDisplayed",
+      "Type and allowed values": "Type not specified; source sample: Get_started",
+      "Required and decision": "Confirm allowed values and requirement.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "mi",
+      "Type and allowed values": "Registered module ID (string)",
+      "Required and decision": "Required for module impressions; IDs provided as 183500 and 183519. Confirm Braavos registrations.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "sid",
+      "Type and allowed values": "String: registered placement identifier",
+      "Required and decision": "Required for click events; source gives a placement ID.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "itemCard",
+      "Type and allowed values": "Type not specified; source sample: Pokemon_TCG_Sword…",
+      "Required and decision": "Confirm full values, type, and requirement.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "sidForbidden",
+      "Type and allowed values": "String: registered placement identifier",
+      "Required and decision": "Source supplies p4236454.m183519.l207550; verification is questioned in the source note.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "sidVerificationNeeded",
+      "Type and allowed values": "String: registered placement identifier",
+      "Required and decision": "Source supplies p4236454.m183519.l207690; confirm implementation and exact key.",
+      "Review state": "Review required"
+    }
+  ],
+  "eventProperties": [
+    {
+      "Event ID": "E01",
+      "Property": "ctaDisplayed",
+      "Required state": "To confirm",
+      "Review note": "Confirm allowed values and requirement. Sample value: Get_started.",
+      "Source sample value": "Get_started"
+    },
+    {
+      "Event ID": "E01",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Required for module impressions; IDs provided as 183500 and 183519. Confirm Braavos registrations. Sample value: 183500, 183519.",
+      "Source sample value": "183500"
+    },
+    {
+      "Event ID": "E02",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Required for click events; source gives a placement ID. Sample value: p4236454.m183500.l207548; p4236454.m183500.l207549.",
+      "Source sample value": "p4236454.m183500.l207548"
+    },
+    {
+      "Event ID": "E03",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Required for click events; source gives a placement ID. Sample value: p4236454.m183500.l207548; p4236454.m183500.l207549.",
+      "Source sample value": "p4236454.m183500.l207549"
+    },
+    {
+      "Event ID": "E04",
+      "Property": "itemCard",
+      "Required state": "To confirm",
+      "Review note": "Confirm full values, type, and requirement. Sample value: Pokemon_TCG_Sword….",
+      "Source sample value": "Pokemon_TCG_Sword…"
+    },
+    {
+      "Event ID": "E04",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Required for module impressions; IDs provided as 183500 and 183519. Confirm Braavos registrations. Sample value: 183500, 183519.",
+      "Source sample value": "183519"
+    },
+    {
+      "Event ID": "E05",
+      "Property": "sidForbidden",
+      "Required state": "Required",
+      "Review note": "Source supplies p4236454.m183519.l207550; verification is questioned in the source note. Sample value: p4236454.m183519.l207550.",
+      "Source sample value": "p4236454.m183519.l207550"
+    },
+    {
+      "Event ID": "E05",
+      "Property": "sidVerificationNeeded",
+      "Required state": "Required",
+      "Review note": "Source supplies p4236454.m183519.l207690; confirm implementation and exact key. Sample value: p4236454.m183519.l207690.",
+      "Source sample value": "p4236454.m183519.l207690"
+    }
+  ],
+  "placements": [
+    {
+      "Placement group": "Module impression: “Let’s get you set up for bid”",
+      "ID source": "mi",
+      "ID": "183500",
+      "Module name": "Not recorded",
+      "Audience or source note": "Confirm module registration/name in Braavos.",
+      "Document entry": "mi: 183500"
+    },
+    {
+      "Placement group": "Click: “Get started”",
+      "ID source": "sid",
+      "ID": "p4236454.m183500.l207548",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name not recorded; source provides placement SID.",
+      "Document entry": "p4236454.m183500.l207548"
+    },
+    {
+      "Placement group": "Click outside to dismiss the module",
+      "ID source": "sid",
+      "ID": "p4236454.m183500.l207549",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name not recorded; source provides placement SID.",
+      "Document entry": "p4236454.m183500.l207549"
+    },
+    {
+      "Placement group": "Module impression: item card for bidding when payment or FPA details are missing",
+      "ID source": "mi",
+      "ID": "183519",
+      "Module name": "Not recorded",
+      "Audience or source note": "Confirm module registration/name in Braavos.",
+      "Document entry": "mi: 183519"
+    }
+  ],
+  "validation": [
+    {
+      "Field": "Validation dates",
+      "Document entry": "10 Jul and 27 Jul; year not recorded.",
+      "Review gap": "Confirm year and specific environment/platform for each event."
+    },
+    {
+      "Field": "Observed payload or trace",
+      "Document entry": "Not attached",
+      "Review gap": "Attach observed payloads; validation claims are not independently auditable."
+    },
+    {
+      "Field": "Engineering POC",
+      "Document entry": "Oleksii Tomin appears on event rows; Aaron Wang listed in engineering owners.",
+      "Review gap": "Confirm accountable engineering owner and reconcile plan owner with event POC."
+    },
+    {
+      "Field": "Expected versus observed result",
+      "Document entry": "Not recorded",
+      "Review gap": "Record field-by-field result for each event and platform."
+    },
+    {
+      "Field": "Validation state",
+      "Document entry": "All five rows marked Validated in source",
+      "Review gap": "Evidence remains pending in this catalog."
+    }
+  ],
+  "openQuestions": [
+    {
+      "Decision or gap": "Confirm proposed event keys and CJS registrations",
+      "Owner": "Analytics and tracking platform",
+      "Document state": "Open",
+      "Next review action": "CJS Name column is blank."
+    },
+    {
+      "Decision or gap": "Confirm module IDs 183500 and 183519 are registered in Braavos",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "Source states mi must map to a registered module."
+    },
+    {
+      "Decision or gap": "Verify sidForbidden p4236454.m183519.l207550",
+      "Owner": "Engineering and analytics",
+      "Document state": "Open",
+      "Next review action": "Source explicitly asks how to verify this SID."
+    },
+    {
+      "Decision or gap": "Confirm page ID 4236454 and product URL",
+      "Owner": "Engineering and product",
+      "Document state": "Open",
+      "Next review action": "Page ID is supplied; URL is not."
+    },
+    {
+      "Decision or gap": "Confirm property definitions and allowed values",
+      "Owner": "Product and analytics",
+      "Document state": "Open",
+      "Next review action": "ctaDisplayed and itemCard examples are partial; identifiers need definition."
+    },
+    {
+      "Decision or gap": "Attach observed traces and confirm validation year/platform",
+      "Owner": "Engineering and validator",
+      "Document state": "Open",
+      "Next review action": "Validation dates omit the year and trace evidence is not attached."
+    },
+    {
+      "Decision or gap": "Reconcile Engineering owner with event engineering POC",
+      "Owner": "Product and engineering",
+      "Document state": "Open",
+      "Next review action": "Plan lists Aaron Wang; event POC lists Oleksii Tomin."
+    },
+    {
+      "Decision or gap": "Complete governance review and approve plan",
+      "Owner": "Product, analytics, governance",
+      "Document state": "Open",
+      "Next review action": "Required action items in source proposal."
+    }
+  ]
+}
