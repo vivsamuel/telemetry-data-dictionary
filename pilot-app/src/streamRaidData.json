@@ -1,0 +1,730 @@
+{
+  "sourceWorkbook": "stream-raid-tracking-plan.xlsx",
+  "plan": {
+    "Product and URL": "eBay Live Stream Raid | URL not recorded",
+    "Business goal": "Not recorded in source proposal",
+    "KPIs": "Not recorded in source proposal",
+    "Plan ID and version": "Ebaylive_stream_raid_v0.1",
+    "Platforms": "dWeb | mWeb | Android | iOS Webview",
+    "Owners": "Product: Amy Dyckman | Analytics: Sarvesh Pathak, Vivek Samuel | Engineering: Brian Ganninger, Abhishek Bais, Pritesh Vadhiya | Program: Not recorded",
+    "Telemetry Review": "Not recorded",
+    "Source document": "Stream Raid_Tracking Proposal.docx",
+    "Status": "In Review"
+  },
+  "events": [
+    {
+      "ID": "E01",
+      "Event key (proposed)": "stream_raid_start_raid_click",
+      "Trigger": "Click: “Start raid”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4613028.m185300.l206995",
+      "Moduledtl in document": "",
+      "Properties in document": "sellerId; eventId; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as on 9/29 by Vivek Samuel"
+    },
+    {
+      "ID": "E02",
+      "Event key (proposed)": "stream_raid_select_event_module_impression",
+      "Trigger": "Module impression: “Select an event to raid”",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 185300",
+      "Properties in document": "sellerId; Count; eventId; mi",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as on 9/29 by Vivek Samuel"
+    },
+    {
+      "ID": "E03",
+      "Event key (proposed)": "stream_raid_event_selection_click",
+      "Trigger": "Click: one of the events (example: “runwayreclaimed”)",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4613028.m185300.l210648",
+      "Moduledtl in document": "",
+      "Properties in document": "sellerId; position; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as on 9/29 by Vivek Samuel"
+    },
+    {
+      "ID": "E04",
+      "Event key (proposed)": "stream_raid_continue_click",
+      "Trigger": "Click: “Continue”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4613028.m185300.l210030",
+      "Moduledtl in document": "",
+      "Properties in document": "sellerId; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as on 9/29 by Vivek Samuel"
+    },
+    {
+      "ID": "E05",
+      "Event key (proposed)": "stream_raid_raid_now_module_impression",
+      "Trigger": "Module impression: “Raid now and end your event”",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 185599",
+      "Properties in document": "sellerId; receivingSellerId; raidEventId; mi",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as on 9/29 by Vivek Samuel"
+    },
+    {
+      "ID": "E06",
+      "Event key (proposed)": "stream_raid_raid_now_click",
+      "Trigger": "Click: “Raid now”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p3726040.m185599.l210071",
+      "Moduledtl in document": "",
+      "Properties in document": "sellerId; receivingSellerId; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as on 9/29 by Vivek Samuel"
+    },
+    {
+      "ID": "E07",
+      "Event key (proposed)": "stream_raid_cancel_click",
+      "Trigger": "Click: “Cancel”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4613028.m185599.l210031",
+      "Moduledtl in document": "",
+      "Properties in document": "sellerId; receivingSellerId; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as on 9/29 by Vivek Samuel"
+    },
+    {
+      "ID": "E08",
+      "Event key (proposed)": "stream_raid_chat_raided_link_page_view",
+      "Trigger": "Page impression: raided link in chat section",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 185919",
+      "Properties in document": "mi; sellerId; receivingSellerId; raidEventId",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as on 9/29 by Vivek Samuel"
+    },
+    {
+      "ID": "E09",
+      "Event key (proposed)": "stream_raid_event_not_found_snackbar_impression",
+      "Trigger": "Module impression: “Event not found. Please find a different event to raid”",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 185799",
+      "Properties in document": "sellerId; receivingSellerId; raidEventId; mi",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as on 9/29 by Vivek Samuel"
+    },
+    {
+      "ID": "E10",
+      "Event key (proposed)": "stream_raid_dismiss_event_not_found_click",
+      "Trigger": "Click: “Dismiss” on the snackbar",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4613028.m185799.l210677",
+      "Moduledtl in document": "",
+      "Properties in document": "sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as on 9/29 by Vivek Samuel"
+    },
+    {
+      "ID": "E11",
+      "Event key (proposed)": "stream_raid_viewer_count_snackbar_impression",
+      "Trigger": "Module impression: top-of-stream snackbar “username raided you with xx viewers”",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "sellerId; receivingSellerId; raidEventId; mi",
+      "Validation claim": "Not in MVP",
+      "Engineering state": "Not in MVP",
+      "Evidence state": "Evidence pending",
+      "Review note": "Not in MVP"
+    },
+    {
+      "ID": "E12",
+      "Event key (proposed)": "stream_raid_received_raid_module_impression",
+      "Trigger": "Module impression: “Raid now and end your event” (receiver flow)",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 185219",
+      "Properties in document": "senderEventId; receiverEventId / raidEventId; userId; mi",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as on 9/29 by Vivek Samuel"
+    },
+    {
+      "ID": "E13",
+      "Event key (proposed)": "stream_raid_received_raid_dismiss_click",
+      "Trigger": "Click: “x” to dismiss the module",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4236454.m185219.l209931",
+      "Moduledtl in document": "",
+      "Properties in document": "senderEventId; receiverEventId / raidEventId; didraid; userId; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Validated as on 9/29 by Vivek Samuel"
+    }
+  ],
+  "properties": [
+    {
+      "Property": "sellerId",
+      "Type and allowed values": "Type not specified; source examples are blank strings",
+      "Required and decision": "Confirm definition, allowed values, privacy classification, and requirement.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "eventId",
+      "Type and allowed values": "Type not specified; source examples are blank strings",
+      "Required and decision": "Confirm definition, allowed values, and requiredness.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "sid",
+      "Type and allowed values": "String: registered placement identifier",
+      "Required and decision": "Required on applicable click events; confirm exact IDs are registered.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "mi",
+      "Type and allowed values": "Registered module ID (string)",
+      "Required and decision": "Required for module impression; values are blank for the viewer snackbar row.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "Count",
+      "Type and allowed values": "Type not specified; source example is blank",
+      "Required and decision": "Confirm meaning, type, and requiredness.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "position",
+      "Type and allowed values": "Type not specified; source example is blank",
+      "Required and decision": "Confirm whether integer and define position basis.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "receivingSellerId",
+      "Type and allowed values": "Type not specified; source examples are blank strings",
+      "Required and decision": "Confirm definition and privacy classification.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "raidEventId",
+      "Type and allowed values": "Type not specified; source examples are blank strings",
+      "Required and decision": "Confirm definition, allowed values, and relationship to receiver event ID.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "senderEventId",
+      "Type and allowed values": "Type not specified; source examples are blank strings",
+      "Required and decision": "Confirm definition and allowed values.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "receiverEventId / raidEventId",
+      "Type and allowed values": "Source key is ambiguous: “receiverEventId / raidEventId”",
+      "Required and decision": "Confirm which exact payload key is intended.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "userId",
+      "Type and allowed values": "Type not specified; source examples are blank strings",
+      "Required and decision": "Confirm definition and privacy classification.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "didraid",
+      "Type and allowed values": "Boolean (source comment)",
+      "Required and decision": "Confirm event semantics and allowed boolean values.",
+      "Review state": "Review required"
+    }
+  ],
+  "eventProperties": [
+    {
+      "Event ID": "E01",
+      "Property": "sellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, privacy classification, and requirement."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "eventId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, and requiredness."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Required on applicable click events; confirm exact IDs are registered."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "sellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, privacy classification, and requirement."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "Count",
+      "Required state": "To confirm",
+      "Review note": "Confirm meaning, type, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "eventId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source states mi is mandatory for view events and must map to a module registered in Braavos."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "sellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, privacy classification, and requirement."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "position",
+      "Required state": "To confirm",
+      "Review note": "Confirm whether integer and define position basis."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Required on applicable click events; confirm exact IDs are registered."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "sellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, privacy classification, and requirement."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Required on applicable click events; confirm exact IDs are registered."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "sellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, privacy classification, and requirement."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "receivingSellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition and privacy classification."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "raidEventId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, and relationship to receiver event ID."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source states mi is mandatory for view events and must map to a module registered in Braavos."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "sellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, privacy classification, and requirement."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "receivingSellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition and privacy classification."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Required on applicable click events; confirm exact IDs are registered."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "sellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, privacy classification, and requirement."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "receivingSellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition and privacy classification."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Required on applicable click events; confirm exact IDs are registered."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source states mi is mandatory for view events and must map to a module registered in Braavos."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "sellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, privacy classification, and requirement."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "receivingSellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition and privacy classification."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "raidEventId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, and relationship to receiver event ID."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "sellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, privacy classification, and requirement."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "receivingSellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition and privacy classification."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "raidEventId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, and relationship to receiver event ID."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source states mi is mandatory for view events and must map to a module registered in Braavos."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Required on applicable click events; confirm exact IDs are registered."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "sellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, privacy classification, and requirement."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "receivingSellerId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition and privacy classification."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "raidEventId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition, allowed values, and relationship to receiver event ID."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source states mi is mandatory for view events and must map to a module registered in Braavos."
+    },
+    {
+      "Event ID": "E12",
+      "Property": "senderEventId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition and allowed values."
+    },
+    {
+      "Event ID": "E12",
+      "Property": "receiverEventId / raidEventId",
+      "Required state": "To confirm",
+      "Review note": "Confirm which exact payload key is intended."
+    },
+    {
+      "Event ID": "E12",
+      "Property": "userId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition and privacy classification."
+    },
+    {
+      "Event ID": "E12",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source states mi is mandatory for view events and must map to a module registered in Braavos."
+    },
+    {
+      "Event ID": "E13",
+      "Property": "senderEventId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition and allowed values."
+    },
+    {
+      "Event ID": "E13",
+      "Property": "receiverEventId / raidEventId",
+      "Required state": "To confirm",
+      "Review note": "Confirm which exact payload key is intended."
+    },
+    {
+      "Event ID": "E13",
+      "Property": "didraid",
+      "Required state": "To confirm",
+      "Review note": "Confirm event semantics and allowed boolean values."
+    },
+    {
+      "Event ID": "E13",
+      "Property": "userId",
+      "Required state": "To confirm",
+      "Review note": "Confirm definition and privacy classification."
+    },
+    {
+      "Event ID": "E13",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Required on applicable click events; confirm exact IDs are registered."
+    }
+  ],
+  "placements": [
+    {
+      "Placement group": "Click: “Start raid”",
+      "ID source": "sid",
+      "ID": "p4613028.m185300.l206995",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name not recorded; validate link registration",
+      "Document entry": "p4613028.m185300.l206995"
+    },
+    {
+      "Placement group": "Module impression: “Select an event to raid”",
+      "ID source": "mi",
+      "ID": "185300",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module identifier supplied; verify Braavos registration and module name",
+      "Document entry": "mi: 185300"
+    },
+    {
+      "Placement group": "Click: one of the events (example: “runwayreclaimed”)",
+      "ID source": "sid",
+      "ID": "p4613028.m185300.l210648",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name not recorded; validate link registration",
+      "Document entry": "p4613028.m185300.l210648"
+    },
+    {
+      "Placement group": "Click: “Continue”",
+      "ID source": "sid",
+      "ID": "p4613028.m185300.l210030",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name not recorded; validate link registration",
+      "Document entry": "p4613028.m185300.l210030"
+    },
+    {
+      "Placement group": "Module impression: “Raid now and end your event”",
+      "ID source": "mi",
+      "ID": "185599",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module identifier supplied; verify Braavos registration and module name",
+      "Document entry": "mi: 185599"
+    },
+    {
+      "Placement group": "Click: “Raid now”",
+      "ID source": "sid",
+      "ID": "p3726040.m185599.l210071",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name not recorded; validate link registration",
+      "Document entry": "p3726040.m185599.l210071"
+    },
+    {
+      "Placement group": "Click: “Cancel”",
+      "ID source": "sid",
+      "ID": "p4613028.m185599.l210031",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name not recorded; validate link registration",
+      "Document entry": "p4613028.m185599.l210031"
+    },
+    {
+      "Placement group": "Page impression: raided link in chat section",
+      "ID source": "mi",
+      "ID": "185919",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module identifier supplied; verify Braavos registration and module name",
+      "Document entry": "mi: 185919"
+    },
+    {
+      "Placement group": "Module impression: “Event not found. Please find a different event to raid”",
+      "ID source": "mi",
+      "ID": "185799",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module identifier supplied; verify Braavos registration and module name",
+      "Document entry": "mi: 185799"
+    },
+    {
+      "Placement group": "Click: “Dismiss” on the snackbar",
+      "ID source": "sid",
+      "ID": "p4613028.m185799.l210677",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name not recorded; validate link registration",
+      "Document entry": "p4613028.m185799.l210677"
+    },
+    {
+      "Placement group": "Module impression: “Raid now and end your event” (receiver flow)",
+      "ID source": "mi",
+      "ID": "185219",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module identifier supplied; verify Braavos registration and module name",
+      "Document entry": "mi: 185219"
+    },
+    {
+      "Placement group": "Click: “x” to dismiss the module",
+      "ID source": "sid",
+      "ID": "p4236454.m185219.l209931",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name not recorded; validate link registration",
+      "Document entry": "p4236454.m185219.l209931"
+    }
+  ],
+  "validation": [
+    {
+      "Field": "Validation date",
+      "Document entry": "“Validated as on 9/29” (year not recorded)",
+      "Review gap": "Confirm year and record per-event environment and date."
+    },
+    {
+      "Field": "Validator",
+      "Document entry": "Vivek Samuel listed in validation notes",
+      "Review gap": "Confirm whether validator is the same across all platforms."
+    },
+    {
+      "Field": "Engineering POC",
+      "Document entry": "Abhishek Bais for most rows; Brian Ganninger, Pritesh Vadhiya, Abhishek Bais for receiver-flow rows",
+      "Review gap": "Assign a platform-specific owner where applicable."
+    },
+    {
+      "Field": "Observed payload or trace",
+      "Document entry": "Not attached",
+      "Review gap": "Attach observed payloads; validation claims cannot be audited from proposal alone."
+    },
+    {
+      "Field": "Expected versus observed result",
+      "Document entry": "Not recorded",
+      "Review gap": "Add field-by-field comparison and outcome."
+    },
+    {
+      "Field": "Validation state",
+      "Document entry": "Per-event claims retained in Events",
+      "Review gap": "Evidence and exact test date remain outstanding."
+    }
+  ],
+  "openQuestions": [
+    {
+      "Decision or gap": "Confirm page IDs/cp and product URL for all flows",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "Populate page IDs and flow URL from approved source."
+    },
+    {
+      "Decision or gap": "Confirm event keys and CJS registrations",
+      "Owner": "Analytics and tracking platform",
+      "Document state": "Open",
+      "Next review action": "CJS Name column is blank in source proposal."
+    },
+    {
+      "Decision or gap": "Confirm eventId, sellerId, receivingSellerId, userId definitions and privacy",
+      "Owner": "Product and analytics",
+      "Document state": "Open",
+      "Next review action": "Source examples are blank; privacy classification not given."
+    },
+    {
+      "Decision or gap": "Resolve receiverEventId / raidEventId exact property key",
+      "Owner": "Analytics",
+      "Document state": "Open",
+      "Next review action": "Source contains an either/or property label."
+    },
+    {
+      "Decision or gap": "Supply mi for top-of-stream viewer snackbar event",
+      "Owner": "Engineering",
+      "Document state": "Not in MVP",
+      "Next review action": "Source says event is not in MVP and mi is blank."
+    },
+    {
+      "Decision or gap": "Confirm mi module names and Braavos registrations",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "Source requires mi mapping to registered modules."
+    },
+    {
+      "Decision or gap": "Confirm priority and engineering owner per event/platform",
+      "Owner": "Product and engineering",
+      "Document state": "Open",
+      "Next review action": "Most rows are p0; some priority and owner cells are blank."
+    },
+    {
+      "Decision or gap": "Attach observed payloads and validation evidence",
+      "Owner": "Engineering and validator",
+      "Document state": "Open",
+      "Next review action": "Source states validation dates but no trace is attached."
+    },
+    {
+      "Decision or gap": "Confirm validation year and platform coverage",
+      "Owner": "Analytics and engineering",
+      "Document state": "Open",
+      "Next review action": "Source says 9/29 without year or per-platform scope."
+    },
+    {
+      "Decision or gap": "Complete product, analytics, and governance review",
+      "Owner": "Product, analytics, governance",
+      "Document state": "Open",
+      "Next review action": "Required action items in source proposal."
+    }
+  ]
+}

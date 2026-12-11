@@ -39,7 +39,8 @@ export function eventPlacements(event: PilotEvent, data: TrackingDataset = getAc
   }
   const moduleIds = expandIds(event['Moduledtl in document'])
   if (moduleIds.length) {
-    const source = event['Family / action / kind'].includes('/ VIEW') ? 'mi' : 'Moduledtl'
+    const hasMi = data.eventProperties.some(property => property['Event ID'] === event.ID && property.Property === 'mi')
+    const source = hasMi ? 'mi' : 'Moduledtl'
     return data.placements.filter(placement => placement['ID source'] === source && moduleIds.includes(placement.ID))
   }
   if (sid) {
