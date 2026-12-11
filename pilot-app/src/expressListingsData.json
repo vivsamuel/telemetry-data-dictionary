@@ -1,0 +1,1387 @@
+{
+  "sourceWorkbook": "express-listings-tracking-plan.xlsx",
+  "plan": {
+    "Product and URL": "eBay Live Express Listings | URL not recorded",
+    "Business goal": "Not recorded in source proposal",
+    "KPIs": "Not recorded in source proposal",
+    "Plan ID and version": "Ebaylive_express_listings_v0.1",
+    "Platforms": "Webview (proposal column); platform coverage by row not fully specified",
+    "Owners": "Product: Kimaya Rane | Analytics: Namita Sharma, Sarvesh Pathak, Roger Yu, Kartikaya Purohit | Engineering: Bill Min, Sattar Mohammed | Program: Madhuri Aggarwal",
+    "Telemetry Review": "Not recorded",
+    "Source document": "eBay Live Express Listings Tracking Proposal.docx",
+    "Status": "In Review"
+  },
+  "events": [
+    {
+      "ID": "E01",
+      "Event key (proposed)": "express_lands_on_the_live_studio_page",
+      "Trigger": "When user lands on the “Live Studio” Page",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4613028",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
+    },
+    {
+      "ID": "E02",
+      "Event key (proposed)": "express_clicks_on_events_from_the_side_menu_bar",
+      "Trigger": "When user clicks on “Events” from the side menu bar",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4680263",
+      "sid in document": "p4681902.m182219.l205209",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
+    },
+    {
+      "ID": "E03",
+      "Event key (proposed)": "express_clicks_on_home_from_the_side_menu_bar",
+      "Trigger": "When user clicks on “Home” from the side menu bar",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4681902.m182219.l205208",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
+    },
+    {
+      "ID": "E04",
+      "Event key (proposed)": "express_clicks_on_insights_from_the_side_menu_bar",
+      "Trigger": "When user clicks on “Insights” from the side menu bar",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4681902.m182219.l205210",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
+    },
+    {
+      "ID": "E05",
+      "Event key (proposed)": "express_clicks_on_shipments_from_the_side_menu_bar",
+      "Trigger": "When user clicks on “Shipments” from the side menu bar",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4681902.m182219.l207228",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
+    },
+    {
+      "ID": "E06",
+      "Event key (proposed)": "express_clicks_on_sellers_hub_from_the_side_menu_bar",
+      "Trigger": "When user clicks on “Sellers Hub” from the side menu bar",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4681902.m182219.l207089",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
+    },
+    {
+      "ID": "E07",
+      "Event key (proposed)": "express_clicks_on_resource_centre_from_the_side_menu_bar",
+      "Trigger": "When user clicks on “Resource centre” from the side menu bar",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4681902.m182219.l207281",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; Sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
+    },
+    {
+      "ID": "E08",
+      "Event key (proposed)": "express_clicks_on_live_seller_support_from_the_side_menu_bar",
+      "Trigger": "When user clicks on “Live Seller Support” from the side menu bar",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4681902.m182219.l205215",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
+    },
+    {
+      "ID": "E09",
+      "Event key (proposed)": "express_clicks_on_settings_and_policies_from_the_side_menu_bar",
+      "Trigger": "When user clicks on “Settings and Policies” from the side menu bar",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4681902.m182219.l207288",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; Sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
+    },
+    {
+      "ID": "E10",
+      "Event key (proposed)": "express_clicks_on_event_information_within_events",
+      "Trigger": "When user clicks on “Event Information” within Events",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m183281.l206992",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P1. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated 7/7 by Vivek Samuel missing \"eventProperty\": { \"onboardingflow\": LIVE"
+    },
+    {
+      "ID": "E11",
+      "Event key (proposed)": "express_clicks_on_listings_within_events",
+      "Trigger": "When user clicks on “Listings” within Events",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m183281.l206991",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; Sid; itemID; listID; Format; Status",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated 7/7 by Vivek Samuel missing eventProperty\": { \"onboardingflow\": LIVE"
+    },
+    {
+      "ID": "E12",
+      "Event key (proposed)": "express_clicks_on_share_event_with_events",
+      "Trigger": "When user clicks on “Share event” with Events",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m183281.l206993",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated 7/7 by Vivek Samuel missing \"eventProperty\": { \"onboardingflow\": LIVE"
+    },
+    {
+      "ID": "E13",
+      "Event key (proposed)": "express_clicks_on_stream_manager_within_events",
+      "Trigger": "When user clicks on “Stream Manager” within Events",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m183281.l206994",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated 7/7 by Vivek Samuel missing \"eventProperty\": { \"onboardingflow\": LIVE"
+    },
+    {
+      "ID": "E14",
+      "Event key (proposed)": "express_clicks_on_filter_buying_format_within_listings",
+      "Trigger": "When user clicks on filter “Buying Format” within Listings",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m173118.l8462",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; Sid; filterName",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P1. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 7/7: However, the link IDs for all the three filters - buying format, sold and available are the same! This should be different, know? Cc: Derek DorrKartikaya Purohit"
+    },
+    {
+      "ID": "E15",
+      "Event key (proposed)": "express_clicks_on_filter_sold_within_listings",
+      "Trigger": "When user clicks on filter “Sold” within Listings",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m173118.l8462",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; filterName",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P1. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 7/7. However, the link IDs for both the filters - buying format and sold are the same! This should be different, know? missing \"eventProperty\": { filterName: \"SOLD\" \"onboardingflow\": LIVE Cc: Kartikaya PurohitDerek Dorr"
+    },
+    {
+      "ID": "E16",
+      "Event key (proposed)": "express_clicks_on_filter_available_within_listings",
+      "Trigger": "When user clicks on filter “Available” within Listings",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m173118.l8462",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid; filterName",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P1. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 7/7. However, the link IDs are the same for all the three filters - buying format, sold & available. Can you please check if this is ok. missing \"eventProperty\": { filterName: \"AVAILABLE\" \"onboardingflow\": LIVE Cc: Derek DorrKartikaya Purohit"
+    },
+    {
+      "ID": "E17",
+      "Event key (proposed)": "express_clicks_on_create_listings_within_listings",
+      "Trigger": "When user clicks on “Create Listings” within “Listings”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m176279.l207386",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
+    },
+    {
+      "ID": "E18",
+      "Event key (proposed)": "express_clicks_on_import_listings_within_listings",
+      "Trigger": "When User clicks on “Import Listings” within Listings",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m176279.l207388",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
+    },
+    {
+      "ID": "E19",
+      "Event key (proposed)": "express_has_a_module_impression_of_create_listings_for_your_event",
+      "Trigger": "When user has a module impression of “Create Listings for your event”",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "4613028",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 2548",
+      "Properties in document": "mi",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
+    },
+    {
+      "ID": "E20",
+      "Event key (proposed)": "express_clicks_on_edit_button_within_the_create_listings_for_your_event_subp",
+      "Trigger": "When user clicks on “Edit button” within the “Create listings for your event subpage”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m183399.l207369",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P1. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
+    },
+    {
+      "ID": "E21",
+      "Event key (proposed)": "express_clicks_on_shipping_policy_within_the_create_listings_for_your_event_",
+      "Trigger": "When user clicks on “Shipping Policy” within the “Create listings for your event subpage”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m183399.l207390",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
+    },
+    {
+      "ID": "E22",
+      "Event key (proposed)": "express_clicks_on_category_within_the_create_listings_for_your_event_subpage",
+      "Trigger": "When user clicks on “Category” within the “Create listings for your event subpage”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m183399.l207370",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
+    },
+    {
+      "ID": "E23",
+      "Event key (proposed)": "express_clicks_on_create_xx_listings_within_create_listings_for_your_event_s",
+      "Trigger": "When user clicks on “Create xx listings” within “Create listings for your event subpage”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m183399.l207371",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
+    },
+    {
+      "ID": "E24",
+      "Event key (proposed)": "express_clicks_on_x_to_dismiss_the_module",
+      "Trigger": "When user clicks on “x” to dismiss the module",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m183399.l9480",
+      "Moduledtl in document": "",
+      "Properties in document": "Onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
+    },
+    {
+      "ID": "E25",
+      "Event key (proposed)": "express_lands_on_prismatic_evolutions_pokemon_pack_rips",
+      "Trigger": "When the user lands on “Prismatic Evolutions POKEMON Pack Rips!”",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; itemID; listID; format; Status",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 7/14 by Vivek Samuel Validated on 7/7: Tracking for this event is not found in event tracer Staging has a new screen as shown in the second screenshot Cc: Derek DorrKartikaya Purohit"
+    },
+    {
+      "ID": "E26",
+      "Event key (proposed)": "express_clicks_on_edit_icon_under_the_action_column",
+      "Trigger": "When user clicks on “edit icon” under the action column",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4613028.m183399.l206989",
+      "Moduledtl in document": "",
+      "Properties in document": "Onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 7/14 Not found in Staging Cc: Derek DorrKartikaya Purohit"
+    },
+    {
+      "ID": "E27",
+      "Event key (proposed)": "express_clicks_on_overflow_button_three_vertical_dots_under_the_action_colum",
+      "Trigger": "When user clicks on “Overflow button” (Three vertical dots) under the action column",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m183281.l206990",
+      "Moduledtl in document": "",
+      "Properties in document": "Onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P1. Engineering POC: Po Wei Tsao. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
+    },
+    {
+      "ID": "E28",
+      "Event key (proposed)": "express_has_a_module_impression_of_import_listings_this_is_for_existing_busi",
+      "Trigger": "When user has a module impression of “Import listings”. This is for existing business policy sellers",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "4613028",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 2548",
+      "Properties in document": "mi",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Bill Min. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
+    },
+    {
+      "ID": "E29",
+      "Event key (proposed)": "express_clicks_on_from_template",
+      "Trigger": "When User clicks on “From Template”",
+      "Family / action / kind": "LIVECOMM / ACTN / FIELD_INPUT",
+      "cp": "4613028",
+      "sid in document": "p4613028.m173118.l196291",
+      "Moduledtl in document": "",
+      "Properties in document": "sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Bill Min. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
+    },
+    {
+      "ID": "E30",
+      "Event key (proposed)": "express_clicks_on_from_store",
+      "Trigger": "When User clicks on “From Store”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m173118.l196290",
+      "Moduledtl in document": "",
+      "Properties in document": "sid; inputKind",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Bill Min. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
+    },
+    {
+      "ID": "E31",
+      "Event key (proposed)": "express_clicks_on_item_id_url",
+      "Trigger": "When User clicks on “Item ID/URL”",
+      "Family / action / kind": "LIVECOMM / ACTN / FIELD_INPUT",
+      "cp": "4613028",
+      "sid in document": "p4613028.m173118.l196289",
+      "Moduledtl in document": "",
+      "Properties in document": "sid; inputKind; fieldName; fieldType",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0. Engineering POC: Bill Min. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
+    },
+    {
+      "ID": "E32",
+      "Event key (proposed)": "express_clicks_on_add_listings",
+      "Trigger": "When User clicks on “Add listings”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m173118.l196296",
+      "Moduledtl in document": "",
+      "Properties in document": "sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: Not recorded. Engineering POC: Bill Min. CJS name: Not recorded. Validated on 7/8 by Vivek Samuel"
+    },
+    {
+      "ID": "E33",
+      "Event key (proposed)": "express_clicks_on_x_to_dismiss_the_module",
+      "Trigger": "When User clicks on “x” to dismiss the module",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P2. Engineering POC: Bill Min. CJS name: Not recorded. Validated on 7/15 by Vivek Samuel Raise a JIRA ticket and assign this to Bill Min Validated on 7/7: Tracking for this event wasn’t found in event tracer Cc: Bill MinDerek DorrKartikaya Purohit SID is malformed in the source sample and was not parsed as a complete SID; verify value."
+    }
+  ],
+  "properties": [
+    {
+      "Property": "onboardingflow",
+      "Type and allowed values": "Type not specified; source sample(s): LIVE “sid”: p4681902.m182219.l205209; LIVE “sid”: p4681902.m182219.l205208; LIVE “sid”: p4681902.m182219.l205210; LIVE “sid”: p4681902.m182219.l207228; LIVE “sid”: p4681902.m182219.l207089; LIVE “Sid”: p4681902.m182219.l207281; LIVE “sid” : p4681902.m182219.l205215; LIVE “Sid”: p4681902.m182219.l207288",
+      "Required and decision": "Confirm type and requiredness from source review.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "sid",
+      "Type and allowed values": "String: registered placement identifier",
+      "Required and decision": "Confirm type and requiredness from source review.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "Sid",
+      "Type and allowed values": "String: registered placement identifier",
+      "Required and decision": "Confirm type and requiredness from source review.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "itemID",
+      "Type and allowed values": "Type not specified; source sample(s): {}. listID: {; {} listID: {} format: {Auction / Buy it Now} Status: {Reserved for live / Active / Sold / etc.} \"onboardingflow\": LIVE",
+      "Required and decision": "Confirm type and requiredness from source review.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "listID",
+      "Type and allowed values": "Type not specified; source sample(s): {; {} format: {Auction / Buy it Now} Status: {Reserved for live / Active / Sold / etc.} \"onboardingflow\": LIVE",
+      "Required and decision": "Confirm type and requiredness from source review.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "Format",
+      "Type and allowed values": "Type not specified; source sample(s): {} Status: {} \"onboardingflow\": LIVE \"Sid\": p4613028.m183281.l206991",
+      "Required and decision": "Confirm type and requiredness from source review.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "Status",
+      "Type and allowed values": "Type not specified; source sample(s): {} \"onboardingflow\": LIVE \"Sid\": p4613028.m183281.l206991; {Reserved for live / Active / Sold / etc.} \"onboardingflow\": LIVE",
+      "Required and decision": "Confirm type and requiredness from source review.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "filterName",
+      "Type and allowed values": "Type not specified; source sample(s): BUY_NOW” \"onboardingflow\": LIVE \"Sid\": p4613028.m173118.l8462; SOLD\" \"onboardingflow\": LIVE \"sid\": p4613028.m173118.l8462; AVAILABLE\" \"onboardingflow\": LIVE \"sid\": p4613028.m173118.l8462",
+      "Required and decision": "Confirm type and requiredness from source review.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "mi",
+      "Type and allowed values": "Registered module ID (string)",
+      "Required and decision": "Confirm type and requiredness from source review.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "Onboardingflow",
+      "Type and allowed values": "Type not specified; source sample(s): LIVE \"sid\": p4613028.m183399.l9480; CREATE LISTINGS FOR YOUR EVENT \"sid\": \"p4613028.m183399.l206989\"; CREATE LISTINGS FOR YOUR EVENT \"sid\": p4613028.m183281.l206990",
+      "Required and decision": "Confirm type and requiredness from source review.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "format",
+      "Type and allowed values": "Type not specified; source sample(s): {Auction / Buy it Now} Status: {Reserved for live / Active / Sold / etc.} \"onboardingflow\": LIVE",
+      "Required and decision": "Confirm type and requiredness from source review.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "inputKind",
+      "Type and allowed values": "Type not specified; source sample(s): MULTIPLE SELECTION” \"sid\": p4613028.m173118.l196290; Identifier” \"sid\": p4613028.m173118.l196289",
+      "Required and decision": "Confirm type and requiredness from source review.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "fieldName",
+      "Type and allowed values": "Type not specified; source sample(s): ProductUrl” “fieldType”: “Url” \"inputKind\": “Identifier” \"sid\": p4613028.m173118.l196289",
+      "Required and decision": "Confirm type and requiredness from source review.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "fieldType",
+      "Type and allowed values": "Type not specified; source sample(s): Url” \"inputKind\": “Identifier” \"sid\": p4613028.m173118.l196289",
+      "Required and decision": "Confirm type and requiredness from source review.",
+      "Review state": "Review required"
+    }
+  ],
+  "eventProperties": [
+    {
+      "Event ID": "E02",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE “sid”: p4681902.m182219.l205209",
+      "Source sample value": "LIVE “sid”: p4681902.m182219.l205209"
+    },
+    {
+      "Event ID": "E02",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4681902.m182219.l205209",
+      "Source sample value": "p4681902.m182219.l205209"
+    },
+    {
+      "Event ID": "E03",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE “sid”: p4681902.m182219.l205208",
+      "Source sample value": "LIVE “sid”: p4681902.m182219.l205208"
+    },
+    {
+      "Event ID": "E03",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4681902.m182219.l205208",
+      "Source sample value": "p4681902.m182219.l205208"
+    },
+    {
+      "Event ID": "E04",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE “sid”: p4681902.m182219.l205210",
+      "Source sample value": "LIVE “sid”: p4681902.m182219.l205210"
+    },
+    {
+      "Event ID": "E04",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4681902.m182219.l205210",
+      "Source sample value": "p4681902.m182219.l205210"
+    },
+    {
+      "Event ID": "E05",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE “sid”: p4681902.m182219.l207228",
+      "Source sample value": "LIVE “sid”: p4681902.m182219.l207228"
+    },
+    {
+      "Event ID": "E05",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4681902.m182219.l207228",
+      "Source sample value": "p4681902.m182219.l207228"
+    },
+    {
+      "Event ID": "E06",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE “sid”: p4681902.m182219.l207089",
+      "Source sample value": "LIVE “sid”: p4681902.m182219.l207089"
+    },
+    {
+      "Event ID": "E06",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4681902.m182219.l207089",
+      "Source sample value": "p4681902.m182219.l207089"
+    },
+    {
+      "Event ID": "E07",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE “Sid”: p4681902.m182219.l207281",
+      "Source sample value": "LIVE “Sid”: p4681902.m182219.l207281"
+    },
+    {
+      "Event ID": "E07",
+      "Property": "Sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4681902.m182219.l207281",
+      "Source sample value": "p4681902.m182219.l207281"
+    },
+    {
+      "Event ID": "E08",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE “sid” : p4681902.m182219.l205215",
+      "Source sample value": "LIVE “sid” : p4681902.m182219.l205215"
+    },
+    {
+      "Event ID": "E08",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4681902.m182219.l205215",
+      "Source sample value": "p4681902.m182219.l205215"
+    },
+    {
+      "Event ID": "E09",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE “Sid”: p4681902.m182219.l207288",
+      "Source sample value": "LIVE “Sid”: p4681902.m182219.l207288"
+    },
+    {
+      "Event ID": "E09",
+      "Property": "Sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4681902.m182219.l207288",
+      "Source sample value": "p4681902.m182219.l207288"
+    },
+    {
+      "Event ID": "E10",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE \"sid\": p4613028.m183281.l206992",
+      "Source sample value": "LIVE \"sid\": p4613028.m183281.l206992"
+    },
+    {
+      "Event ID": "E10",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m183281.l206992",
+      "Source sample value": "p4613028.m183281.l206992"
+    },
+    {
+      "Event ID": "E11",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE \"Sid\": p4613028.m183281.l206991",
+      "Source sample value": "LIVE \"Sid\": p4613028.m183281.l206991"
+    },
+    {
+      "Event ID": "E11",
+      "Property": "Sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m183281.l206991",
+      "Source sample value": "p4613028.m183281.l206991"
+    },
+    {
+      "Event ID": "E11",
+      "Property": "itemID",
+      "Required state": "To confirm",
+      "Review note": "Sample value: {}. listID: {",
+      "Source sample value": "{}. listID: {"
+    },
+    {
+      "Event ID": "E11",
+      "Property": "listID",
+      "Required state": "To confirm",
+      "Review note": "Sample value: {",
+      "Source sample value": "{"
+    },
+    {
+      "Event ID": "E11",
+      "Property": "Format",
+      "Required state": "To confirm",
+      "Review note": "Sample value: {} Status: {} \"onboardingflow\": LIVE \"Sid\": p4613028.m183281.l206991",
+      "Source sample value": "{} Status: {} \"onboardingflow\": LIVE \"Sid\": p4613028.m183281.l206991"
+    },
+    {
+      "Event ID": "E11",
+      "Property": "Status",
+      "Required state": "To confirm",
+      "Review note": "Sample value: {} \"onboardingflow\": LIVE \"Sid\": p4613028.m183281.l206991",
+      "Source sample value": "{} \"onboardingflow\": LIVE \"Sid\": p4613028.m183281.l206991"
+    },
+    {
+      "Event ID": "E12",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE \"sid\": p4613028.m183281.l206993",
+      "Source sample value": "LIVE \"sid\": p4613028.m183281.l206993"
+    },
+    {
+      "Event ID": "E12",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m183281.l206993",
+      "Source sample value": "p4613028.m183281.l206993"
+    },
+    {
+      "Event ID": "E13",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE \"sid\": p4613028.m183281.l206994",
+      "Source sample value": "LIVE \"sid\": p4613028.m183281.l206994"
+    },
+    {
+      "Event ID": "E13",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m183281.l206994",
+      "Source sample value": "p4613028.m183281.l206994"
+    },
+    {
+      "Event ID": "E14",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE \"Sid\": p4613028.m173118.l8462",
+      "Source sample value": "LIVE \"Sid\": p4613028.m173118.l8462"
+    },
+    {
+      "Event ID": "E14",
+      "Property": "Sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m173118.l8462",
+      "Source sample value": "p4613028.m173118.l8462"
+    },
+    {
+      "Event ID": "E14",
+      "Property": "filterName",
+      "Required state": "To confirm",
+      "Review note": "Sample value: BUY_NOW” \"onboardingflow\": LIVE \"Sid\": p4613028.m173118.l8462",
+      "Source sample value": "BUY_NOW” \"onboardingflow\": LIVE \"Sid\": p4613028.m173118.l8462"
+    },
+    {
+      "Event ID": "E15",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE \"sid\": p4613028.m173118.l8462",
+      "Source sample value": "LIVE \"sid\": p4613028.m173118.l8462"
+    },
+    {
+      "Event ID": "E15",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m173118.l8462",
+      "Source sample value": "p4613028.m173118.l8462"
+    },
+    {
+      "Event ID": "E15",
+      "Property": "filterName",
+      "Required state": "To confirm",
+      "Review note": "Sample value: SOLD\" \"onboardingflow\": LIVE \"sid\": p4613028.m173118.l8462",
+      "Source sample value": "SOLD\" \"onboardingflow\": LIVE \"sid\": p4613028.m173118.l8462"
+    },
+    {
+      "Event ID": "E16",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE \"sid\": p4613028.m173118.l8462",
+      "Source sample value": "LIVE \"sid\": p4613028.m173118.l8462"
+    },
+    {
+      "Event ID": "E16",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m173118.l8462",
+      "Source sample value": "p4613028.m173118.l8462"
+    },
+    {
+      "Event ID": "E16",
+      "Property": "filterName",
+      "Required state": "To confirm",
+      "Review note": "Sample value: AVAILABLE\" \"onboardingflow\": LIVE \"sid\": p4613028.m173118.l8462",
+      "Source sample value": "AVAILABLE\" \"onboardingflow\": LIVE \"sid\": p4613028.m173118.l8462"
+    },
+    {
+      "Event ID": "E17",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE \"sid\": p4613028.m176279.l207386",
+      "Source sample value": "LIVE \"sid\": p4613028.m176279.l207386"
+    },
+    {
+      "Event ID": "E17",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m176279.l207386",
+      "Source sample value": "p4613028.m176279.l207386"
+    },
+    {
+      "Event ID": "E18",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE \"sid\":p4613028.m176279.l207388",
+      "Source sample value": "LIVE \"sid\":p4613028.m176279.l207388"
+    },
+    {
+      "Event ID": "E18",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m176279.l207388",
+      "Source sample value": "p4613028.m176279.l207388"
+    },
+    {
+      "Event ID": "E19",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source value/type not specified; confirm.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E20",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE \"sid\": p4613028.m183399.l207369",
+      "Source sample value": "LIVE \"sid\": p4613028.m183399.l207369"
+    },
+    {
+      "Event ID": "E20",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m183399.l207369",
+      "Source sample value": "p4613028.m183399.l207369"
+    },
+    {
+      "Event ID": "E21",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE \"sid\": p4613028.m183399.l207390",
+      "Source sample value": "LIVE \"sid\": p4613028.m183399.l207390"
+    },
+    {
+      "Event ID": "E21",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m183399.l207390",
+      "Source sample value": "p4613028.m183399.l207390"
+    },
+    {
+      "Event ID": "E22",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE \"sid\": p4613028.m183399.l207370",
+      "Source sample value": "LIVE \"sid\": p4613028.m183399.l207370"
+    },
+    {
+      "Event ID": "E22",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m183399.l207370",
+      "Source sample value": "p4613028.m183399.l207370"
+    },
+    {
+      "Event ID": "E23",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE \"sid\": p4613028.m183399.l207371",
+      "Source sample value": "LIVE \"sid\": p4613028.m183399.l207371"
+    },
+    {
+      "Event ID": "E23",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m183399.l207371",
+      "Source sample value": "p4613028.m183399.l207371"
+    },
+    {
+      "Event ID": "E24",
+      "Property": "Onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE \"sid\": p4613028.m183399.l9480",
+      "Source sample value": "LIVE \"sid\": p4613028.m183399.l9480"
+    },
+    {
+      "Event ID": "E24",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m183399.l9480",
+      "Source sample value": "p4613028.m183399.l9480"
+    },
+    {
+      "Event ID": "E25",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E25",
+      "Property": "itemID",
+      "Required state": "To confirm",
+      "Review note": "Sample value: {} listID: {} format: {Auction / Buy it Now} Status: {Reserved for live / Active / Sold / etc.} \"onboardingflow\": LIVE",
+      "Source sample value": "{} listID: {} format: {Auction / Buy it Now} Status: {Reserved for live / Active / Sold / etc.} \"onboardingflow\": LIVE"
+    },
+    {
+      "Event ID": "E25",
+      "Property": "listID",
+      "Required state": "To confirm",
+      "Review note": "Sample value: {} format: {Auction / Buy it Now} Status: {Reserved for live / Active / Sold / etc.} \"onboardingflow\": LIVE",
+      "Source sample value": "{} format: {Auction / Buy it Now} Status: {Reserved for live / Active / Sold / etc.} \"onboardingflow\": LIVE"
+    },
+    {
+      "Event ID": "E25",
+      "Property": "format",
+      "Required state": "To confirm",
+      "Review note": "Sample value: {Auction / Buy it Now} Status: {Reserved for live / Active / Sold / etc.} \"onboardingflow\": LIVE",
+      "Source sample value": "{Auction / Buy it Now} Status: {Reserved for live / Active / Sold / etc.} \"onboardingflow\": LIVE"
+    },
+    {
+      "Event ID": "E25",
+      "Property": "Status",
+      "Required state": "To confirm",
+      "Review note": "Sample value: {Reserved for live / Active / Sold / etc.} \"onboardingflow\": LIVE",
+      "Source sample value": "{Reserved for live / Active / Sold / etc.} \"onboardingflow\": LIVE"
+    },
+    {
+      "Event ID": "E26",
+      "Property": "Onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: CREATE LISTINGS FOR YOUR EVENT \"sid\": \"p4613028.m183399.l206989\"",
+      "Source sample value": "CREATE LISTINGS FOR YOUR EVENT \"sid\": \"p4613028.m183399.l206989\""
+    },
+    {
+      "Event ID": "E26",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m183399.l206989\"",
+      "Source sample value": "p4613028.m183399.l206989\""
+    },
+    {
+      "Event ID": "E27",
+      "Property": "Onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Sample value: CREATE LISTINGS FOR YOUR EVENT \"sid\": p4613028.m183281.l206990",
+      "Source sample value": "CREATE LISTINGS FOR YOUR EVENT \"sid\": p4613028.m183281.l206990"
+    },
+    {
+      "Event ID": "E27",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m183281.l206990",
+      "Source sample value": "p4613028.m183281.l206990"
+    },
+    {
+      "Event ID": "E28",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source value/type not specified; confirm.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E29",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m173118.l196291",
+      "Source sample value": "p4613028.m173118.l196291"
+    },
+    {
+      "Event ID": "E30",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m173118.l196290",
+      "Source sample value": "p4613028.m173118.l196290"
+    },
+    {
+      "Event ID": "E30",
+      "Property": "inputKind",
+      "Required state": "To confirm",
+      "Review note": "Sample value: MULTIPLE SELECTION” \"sid\": p4613028.m173118.l196290",
+      "Source sample value": "MULTIPLE SELECTION” \"sid\": p4613028.m173118.l196290"
+    },
+    {
+      "Event ID": "E31",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m173118.l196289",
+      "Source sample value": "p4613028.m173118.l196289"
+    },
+    {
+      "Event ID": "E31",
+      "Property": "inputKind",
+      "Required state": "To confirm",
+      "Review note": "Sample value: Identifier” \"sid\": p4613028.m173118.l196289",
+      "Source sample value": "Identifier” \"sid\": p4613028.m173118.l196289"
+    },
+    {
+      "Event ID": "E31",
+      "Property": "fieldName",
+      "Required state": "To confirm",
+      "Review note": "Sample value: ProductUrl” “fieldType”: “Url” \"inputKind\": “Identifier” \"sid\": p4613028.m173118.l196289",
+      "Source sample value": "ProductUrl” “fieldType”: “Url” \"inputKind\": “Identifier” \"sid\": p4613028.m173118.l196289"
+    },
+    {
+      "Event ID": "E31",
+      "Property": "fieldType",
+      "Required state": "To confirm",
+      "Review note": "Sample value: Url” \"inputKind\": “Identifier” \"sid\": p4613028.m173118.l196289",
+      "Source sample value": "Url” \"inputKind\": “Identifier” \"sid\": p4613028.m173118.l196289"
+    },
+    {
+      "Event ID": "E32",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Sample value: p4613028.m173118.l196296",
+      "Source sample value": "p4613028.m173118.l196296"
+    }
+  ],
+  "placements": [
+    {
+      "Placement group": "When user clicks on “Events” from the side menu bar",
+      "ID source": "sid",
+      "ID": "p4681902.m182219.l205209",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4681902.m182219.l205209"
+    },
+    {
+      "Placement group": "When user clicks on “Home” from the side menu bar",
+      "ID source": "sid",
+      "ID": "p4681902.m182219.l205208",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4681902.m182219.l205208"
+    },
+    {
+      "Placement group": "When user clicks on “Insights” from the side menu bar",
+      "ID source": "sid",
+      "ID": "p4681902.m182219.l205210",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4681902.m182219.l205210"
+    },
+    {
+      "Placement group": "When user clicks on “Shipments” from the side menu bar",
+      "ID source": "sid",
+      "ID": "p4681902.m182219.l207228",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4681902.m182219.l207228"
+    },
+    {
+      "Placement group": "When user clicks on “Sellers Hub” from the side menu bar",
+      "ID source": "sid",
+      "ID": "p4681902.m182219.l207089",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4681902.m182219.l207089"
+    },
+    {
+      "Placement group": "When user clicks on “Resource centre” from the side menu bar",
+      "ID source": "sid",
+      "ID": "p4681902.m182219.l207281",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4681902.m182219.l207281"
+    },
+    {
+      "Placement group": "When user clicks on “Live Seller Support” from the side menu bar",
+      "ID source": "sid",
+      "ID": "p4681902.m182219.l205215",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4681902.m182219.l205215"
+    },
+    {
+      "Placement group": "When user clicks on “Settings and Policies” from the side menu bar",
+      "ID source": "sid",
+      "ID": "p4681902.m182219.l207288",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4681902.m182219.l207288"
+    },
+    {
+      "Placement group": "When user clicks on “Event Information” within Events",
+      "ID source": "sid",
+      "ID": "p4613028.m183281.l206992",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m183281.l206992"
+    },
+    {
+      "Placement group": "When user clicks on “Listings” within Events",
+      "ID source": "sid",
+      "ID": "p4613028.m183281.l206991",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m183281.l206991"
+    },
+    {
+      "Placement group": "When user clicks on “Share event” with Events",
+      "ID source": "sid",
+      "ID": "p4613028.m183281.l206993",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m183281.l206993"
+    },
+    {
+      "Placement group": "When user clicks on “Stream Manager” within Events",
+      "ID source": "sid",
+      "ID": "p4613028.m183281.l206994",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m183281.l206994"
+    },
+    {
+      "Placement group": "When user clicks on filter “Buying Format” within Listings",
+      "ID source": "sid",
+      "ID": "p4613028.m173118.l8462",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m173118.l8462"
+    },
+    {
+      "Placement group": "When user clicks on filter “Sold” within Listings",
+      "ID source": "sid",
+      "ID": "p4613028.m173118.l8462",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m173118.l8462"
+    },
+    {
+      "Placement group": "When user clicks on filter “Available” within Listings",
+      "ID source": "sid",
+      "ID": "p4613028.m173118.l8462",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m173118.l8462"
+    },
+    {
+      "Placement group": "When user clicks on “Create Listings” within “Listings”",
+      "ID source": "sid",
+      "ID": "p4613028.m176279.l207386",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m176279.l207386"
+    },
+    {
+      "Placement group": "When User clicks on “Import Listings” within Listings",
+      "ID source": "sid",
+      "ID": "p4613028.m176279.l207388",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m176279.l207388"
+    },
+    {
+      "Placement group": "When user has a module impression of “Create Listings for your event”",
+      "ID source": "mi",
+      "ID": "2548",
+      "Module name": "Not recorded",
+      "Audience or source note": "Confirm module ID registration/name in Braavos.",
+      "Document entry": "mi: 2548"
+    },
+    {
+      "Placement group": "When user clicks on “Edit button” within the “Create listings for your event subpage”",
+      "ID source": "sid",
+      "ID": "p4613028.m183399.l207369",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m183399.l207369"
+    },
+    {
+      "Placement group": "When user clicks on “Shipping Policy” within the “Create listings for your event subpage”",
+      "ID source": "sid",
+      "ID": "p4613028.m183399.l207390",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m183399.l207390"
+    },
+    {
+      "Placement group": "When user clicks on “Category” within the “Create listings for your event subpage”",
+      "ID source": "sid",
+      "ID": "p4613028.m183399.l207370",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m183399.l207370"
+    },
+    {
+      "Placement group": "When user clicks on “Create xx listings” within “Create listings for your event subpage”",
+      "ID source": "sid",
+      "ID": "p4613028.m183399.l207371",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m183399.l207371"
+    },
+    {
+      "Placement group": "When user clicks on “x” to dismiss the module",
+      "ID source": "sid",
+      "ID": "p4613028.m183399.l9480",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m183399.l9480"
+    },
+    {
+      "Placement group": "When user clicks on “edit icon” under the action column",
+      "ID source": "sid",
+      "ID": "p4613028.m183399.l206989",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m183399.l206989"
+    },
+    {
+      "Placement group": "When user clicks on “Overflow button” (Three vertical dots) under the action column",
+      "ID source": "sid",
+      "ID": "p4613028.m183281.l206990",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m183281.l206990"
+    },
+    {
+      "Placement group": "When user has a module impression of “Import listings”. This is for existing business policy sellers",
+      "ID source": "mi",
+      "ID": "2548",
+      "Module name": "Not recorded",
+      "Audience or source note": "Confirm module ID registration/name in Braavos.",
+      "Document entry": "mi: 2548"
+    },
+    {
+      "Placement group": "When User clicks on “From Template”",
+      "ID source": "sid",
+      "ID": "p4613028.m173118.l196291",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m173118.l196291"
+    },
+    {
+      "Placement group": "When User clicks on “From Store”",
+      "ID source": "sid",
+      "ID": "p4613028.m173118.l196290",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m173118.l196290"
+    },
+    {
+      "Placement group": "When User clicks on “Item ID/URL”",
+      "ID source": "sid",
+      "ID": "p4613028.m173118.l196289",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m173118.l196289"
+    },
+    {
+      "Placement group": "When User clicks on “Add listings”",
+      "ID source": "sid",
+      "ID": "p4613028.m173118.l196296",
+      "Module name": "Not recorded",
+      "Audience or source note": "Source provides link ID; module name not recorded.",
+      "Document entry": "p4613028.m173118.l196296"
+    }
+  ],
+  "validation": [
+    {
+      "Field": "Validation claims",
+      "Document entry": "Events marked Validated with dates in notes (7/7, 7/14, 7/15; year not recorded).",
+      "Review gap": "Confirm year, environment, per-platform coverage, and attach observed traces."
+    },
+    {
+      "Field": "Observed payload or trace",
+      "Document entry": "Not attached",
+      "Review gap": "Several notes say expected tracking was not found in event tracer; attach evidence."
+    },
+    {
+      "Field": "Engineering POCs",
+      "Document entry": "Derek Dorr, Gem Gemici, Bill Min, Po Wei Tsao appear across events.",
+      "Review gap": "Confirm one accountable owner per event and platform."
+    },
+    {
+      "Field": "Event keys and CJS names",
+      "Document entry": "CJS Name column blank",
+      "Review gap": "Proposed keys in the app are working labels only."
+    },
+    {
+      "Field": "Platform coverage",
+      "Document entry": "Webview sample column; staging and side-menu notes",
+      "Review gap": "Side menu missing in staging in several notes; confirm platform/environment."
+    }
+  ],
+  "openQuestions": [
+    {
+      "Decision or gap": "Confirm exact CJS event keys and registrations",
+      "Owner": "Analytics and tracking platform",
+      "Document state": "Open",
+      "Next review action": "CJS Name column is blank; proposed keys are temporary."
+    },
+    {
+      "Decision or gap": "Confirm module IDs for the module impression events",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "mi is blank in source samples for the module impression rows."
+    },
+    {
+      "Decision or gap": "Resolve duplicate SID across Buying Format, Sold, and Available filters",
+      "Owner": "Engineering and analytics",
+      "Document state": "Open",
+      "Next review action": "Source notes say all three filters share link ID p4613028.m173118.l8462."
+    },
+    {
+      "Decision or gap": "Confirm page IDs/cp for events with no operationID",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "Several event rows omit the page ID."
+    },
+    {
+      "Decision or gap": "Review side menu events absent from staging",
+      "Owner": "Product and engineering",
+      "Document state": "Open",
+      "Next review action": "Notes say the side menu was not found in staging."
+    },
+    {
+      "Decision or gap": "Review event tracer gaps and staging screen updates",
+      "Owner": "Engineering and analytics",
+      "Document state": "Open",
+      "Next review action": "Source notes report missing events in event tracer and a newer staging screen."
+    },
+    {
+      "Decision or gap": "Confirm property types and decisions for listing fields",
+      "Owner": "Product and analytics",
+      "Document state": "Open",
+      "Next review action": "itemID, listID, format, Status, filterName and input properties need definitions."
+    },
+    {
+      "Decision or gap": "Confirm property-key casing for sid/Sid and onboardingflow",
+      "Owner": "Analytics",
+      "Document state": "Open",
+      "Next review action": "Source uses both sid and Sid casing."
+    },
+    {
+      "Decision or gap": "Attach observed payloads and record validation year/platform",
+      "Owner": "Engineering and validator",
+      "Document state": "Open",
+      "Next review action": "Validation claims do not include complete trace evidence or year."
+    },
+    {
+      "Decision or gap": "Complete governance review and approvals",
+      "Owner": "Product, analytics, governance",
+      "Document state": "Open",
+      "Next review action": "Required action items listed in source proposal."
+    }
+  ]
+}

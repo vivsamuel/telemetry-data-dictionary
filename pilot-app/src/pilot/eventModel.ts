@@ -87,7 +87,7 @@ export function placementColumns(placement: Placement | null) {
 
 export function eventType(event: PilotEvent): 'Click' | 'Module Impression' | 'Page Impression' {
   const classification = event['Family / action / kind'].toUpperCase()
-  if (classification.includes('CLICK') || classification.includes('EXPAND-COLLAPSE')) return 'Click'
+  if (classification.includes('CLICK') || classification.includes('EXPAND-COLLAPSE') || classification.includes('FIELD_INPUT')) return 'Click'
   if (classification.includes('MODULE_IMP') || classification.includes('/ VIEW')) return 'Module Impression'
   return 'Page Impression'
 }
@@ -99,13 +99,16 @@ export function eventPayload(event: PilotEvent, data: TrackingDataset = getActiv
   const placements = eventPlacements(event, data)
   for (const property of properties) {
     const name = property.Property
-    if (name === 'sid') {
+    if (name.toLowerCase() === 'sid') {
       const ids = placements.filter(placement => placement['ID source'] === 'sid').map(placement => placement.ID)
       eventProperty[name] = ids.length > 1 ? ids : ids[0] || event['sid in document'] || null
     }
     else if (name === 'mi') eventProperty[name] = placements.filter(placement => placement['ID source'] === 'mi').map(placement => placement.ID)[0] || null
     else if (name === 'Moduledtl') eventProperty[name] = expandIds(event['Moduledtl in document'])
-    else eventProperty[name] = (property as typeof property & { 'PDF sample value'?: string })['PDF sample value'] || null
+    else {
+      const samples = property as typeof property & { 'PDF sample value'?: string; 'Source sample value'?: string }
+      eventProperty[name] = samples['Source sample value'] || samples['PDF sample value'] || null
+    }
   }
   // Some click rows carry a SID in the source workbook without listing `sid`
   // under “Properties to specify”. Keep that source identifier in the payload.
@@ -116,7 +119,7 @@ export function eventPayload(event: PilotEvent, data: TrackingDataset = getActiv
     eventProperty.sid = ids.length > 1 ? ids : ids[0] || event['sid in document']
   }
   return {
-    eventFamily,
+    eventFamily: eventFamily === 'Not recorded' ? null : eventFamily,
     ...(actionKind ? { eventAction, actionKind } : { eventAction }),
     cp: event.cp,
     eventProperty,
