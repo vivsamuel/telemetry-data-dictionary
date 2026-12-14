@@ -128,3 +128,15 @@
 .pilot-home .area-filter-empty,.pilot-home .area-list-empty{padding:9px;color:#687791;font-size:12px}
 @media(max-width:1050px){.pilot-home .area-card-heading{align-items:flex-start;flex-wrap:wrap}.pilot-home .area-filter-control{width:100%}}
 @media(max-width:700px){.pilot-home .area-card-heading{flex-direction:column;align-items:stretch}.pilot-home .area-filter-control{width:100%}}
+
+/* Keep the Overview panels equal in height and let their content scroll internally. */
+.pilot-home .browse{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.pilot-home .browse>.area-card,.pilot-home .browse>.area-details-card{height:clamp(360px,42vh,460px)!important;min-height:0!important;overflow:hidden;display:flex;flex-direction:column}
+.pilot-home .area-card-heading,.pilot-home .area-details-card>h2{flex:none}
+.pilot-home .area-list{display:block;flex:1 1 auto;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+.pilot-home .area-list button{display:flex;flex:none;height:70px;min-height:70px}
+.pilot-home .area-details{display:block;flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+@media(max-width:700px){
+ .pilot-home .browse{grid-template-columns:minmax(0,1fr)}
+ .pilot-home .browse>.area-card,.pilot-home .browse>.area-details-card{height:clamp(360px,55vh,460px)!important}
+}
