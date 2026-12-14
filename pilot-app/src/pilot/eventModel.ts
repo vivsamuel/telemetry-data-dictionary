@@ -87,7 +87,7 @@ export function placementColumns(placement: Placement | null) {
 
 export function eventType(event: PilotEvent): 'Click' | 'Module Impression' | 'Page Impression' {
   const classification = event['Family / action / kind'].toUpperCase()
-  if (classification.includes('CLICK') || classification.includes('EXPAND-COLLAPSE') || classification.includes('FIELD_INPUT')) return 'Click'
+  if (classification.includes('CLICK') || classification.includes('EXPAND-COLLAPSE') || classification.includes('FIELD_INPUT') || classification.includes('SELECT')) return 'Click'
   if (classification.includes('MODULE_IMP') || classification.includes('/ VIEW')) return 'Module Impression'
   return 'Page Impression'
 }

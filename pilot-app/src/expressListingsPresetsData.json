@@ -1,0 +1,1385 @@
+{
+  "sourceWorkbook": "express-listings-presets-tracking-plan.xlsx",
+  "plan": {
+    "Product and URL": "eBay Live Express Listings Presets | URL not recorded",
+    "Business goal": "Not recorded in source proposal",
+    "KPIs": "Not recorded in source proposal",
+    "Plan ID and version": "Ebaylive_express_listings_presets_v0.1",
+    "Platforms": "Web | mWeb | Webview",
+    "Owners": "Product: Kimaya Rane | Analytics: Namita Sharma, Vivek Samuel | Engineering: Sattar Mohammed | Program: Not recorded",
+    "Telemetry Review": "Not recorded",
+    "Source document": "eBay Live Express Listings_Presets Tracking Proposal.docx",
+    "Status": "In Review"
+  },
+  "events": [
+    {
+      "ID": "E01",
+      "Event key (proposed)": "express_listings_presets_has_a_module_impression_of_create_listings",
+      "Trigger": "When user has a module impression of “Create listings”",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "4613028",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 183399",
+      "Properties in document": "flowId; mi",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Scenario: Scenario: Sellers with zero presets; Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E02",
+      "Event key (proposed)": "express_listings_presets_clicks_on_preset_within_the_create_listings_module",
+      "Trigger": "When user clicks on “+ Preset” within the Create Listings module",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m183399.l213108",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; presetSource; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E03",
+      "Event key (proposed)": "express_listings_presets_has_a_module_impression_of_new_preset",
+      "Trigger": "When user has a module impression of “New Preset”.",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "4613028",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 187560",
+      "Properties in document": "flowId; mi",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E04",
+      "Event key (proposed)": "express_listings_presets_clicks_on_save_within_the_new_preset_module",
+      "Trigger": "When user clicks on “Save” within the New Preset module",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187560.l213121",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; presetId; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E05",
+      "Event key (proposed)": "express_listings_presets_clicks_on_preset_ripnship",
+      "Trigger": "When user clicks on “Preset:RipnShip”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m183399.l213115",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; presetId; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E06",
+      "Event key (proposed)": "express_listings_presets_has_a_module_of_select_preset",
+      "Trigger": "When user has a module of “Select preset”",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "4613028",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 187559",
+      "Properties in document": "flowId; presetCount; mi",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E07",
+      "Event key (proposed)": "express_listings_presets_clicks_on_preset_within_this_module_can_use_the_same_sid",
+      "Trigger": "When user clicks on “+ Preset” within this module (Can use the same SID as mentioned in row 1)",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m183399.l213108",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; presetSource; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E08",
+      "Event key (proposed)": "express_listings_presets_clicks_on_one_of_the_presets",
+      "Trigger": "When user clicks on one of the presets",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187559.l213110",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; presetId; presetStarred; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source comment: event action may be UNSELECT when the selected preset is clicked again to deselect.; Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E09",
+      "Event key (proposed)": "express_listings_presets_clicks_on_the_search_bar",
+      "Trigger": "When user clicks on the “search” bar",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187559.l213112",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E10",
+      "Event key (proposed)": "express_listings_presets_clicks_on_the_star_icon_next_to_the_preset_to_mark_it_as",
+      "Trigger": "When user clicks on the “star icon” next to the preset to mark it as favourite",
+      "Family / action / kind": "LIVECOMM / ACTN / SELECT",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187559.l213111",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; presetId; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source comment: event action may be UNSELECT when the selected preset is clicked again to deselect.; Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E11",
+      "Event key (proposed)": "express_listings_presets_clicks_on_to_go_back_to_the_create_listings_module",
+      "Trigger": "When user clicks on “<” to go back to the create listings module",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187559.l213113",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E12",
+      "Event key (proposed)": "express_listings_presets_clicks_on_continue_without_preset",
+      "Trigger": "When user clicks on “Continue without preset”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187559.l213114",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Scenario: Scenario: Selecting “No Preset”; Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E13",
+      "Event key (proposed)": "express_listings_presets_clicks_on_select_preset",
+      "Trigger": "When user clicks on “Select preset”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m183399.l213109",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: Not recorded; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E14",
+      "Event key (proposed)": "express_listings_presets_clicks_on_the_edit_icon_to_edit_a_preset",
+      "Trigger": "When user clicks on the “edit icon” to edit a preset",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187559.l213116",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; presetId; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E15",
+      "Event key (proposed)": "express_listings_presets_has_a_module_impression_of_update_preset",
+      "Trigger": "When user has a module impression of “Update preset”",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "4613028",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 187561",
+      "Properties in document": "flowId; presetId; mi",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E16",
+      "Event key (proposed)": "express_listings_presets_clicks_on_the_update_preset",
+      "Trigger": "When user clicks on the “Update preset”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187561.l213122",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; presetId; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E17",
+      "Event key (proposed)": "express_listings_presets_clicks_on_the_duplicate_icon",
+      "Trigger": "When user clicks on the “Duplicate icon”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187559.l213117",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; presetId; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E18",
+      "Event key (proposed)": "express_listings_presets_has_a_module_impression_of_duplicate_preset",
+      "Trigger": "When user has a module impression of “Duplicate preset”",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "4613028",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 187562",
+      "Properties in document": "flowId; presetId; mi",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E19",
+      "Event key (proposed)": "express_listings_presets_clicks_on_the_delete_icon",
+      "Trigger": "When user clicks on the “Delete icon”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187559.l213118",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; presetId; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E20",
+      "Event key (proposed)": "express_listings_presets_has_a_module_impression_of_delete_preset",
+      "Trigger": "When user has a module impression of “Delete preset?”",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "4613028",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 187563",
+      "Properties in document": "flowId; presetId; mi",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E21",
+      "Event key (proposed)": "express_listings_presets_clicks_on_delete",
+      "Trigger": "When user clicks on “Delete”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187563.l213119",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; presetId; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E22",
+      "Event key (proposed)": "express_listings_presets_clicks_on_cancel",
+      "Trigger": "When user clicks on “Cancel”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187563.l213120",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; presetId; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E23",
+      "Event key (proposed)": "express_listings_presets_has_a_module_impression_of_save_as_preset",
+      "Trigger": "When user has a module impression of “Save as Preset?”",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "4613028",
+      "sid in document": "",
+      "Moduledtl in document": "mi: 187564",
+      "Properties in document": "flowId; mi",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E24",
+      "Event key (proposed)": "express_listings_presets_clicks_on_save_preset",
+      "Trigger": "When user clicks on “Save preset”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187564.l213123",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; presetId; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E25",
+      "Event key (proposed)": "express_listings_presets_clicks_on_no_thanks",
+      "Trigger": "When user clicks on “No thanks”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187564.l213124",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: P0; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E26",
+      "Event key (proposed)": "express_listings_presets_clicks_on_do_not_ask_me_again",
+      "Trigger": "When user clicks on “Do not ask me again”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187564.l213125",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: Not recorded; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    },
+    {
+      "ID": "E27",
+      "Event key (proposed)": "express_listings_presets_clicks_on_x_to_dismiss_the_module",
+      "Trigger": "When user clicks on “x” to dismiss the module",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "4613028",
+      "sid in document": "p4613028.m187564.l213126",
+      "Moduledtl in document": "",
+      "Properties in document": "flowId; onboardingflow; sid",
+      "Validation claim": "Yet to be Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority: Not recorded; Engineering POC: Sattar Mohammed; CJS name: Not recorded"
+    }
+  ],
+  "properties": [
+    {
+      "Property": "flowId",
+      "Type and allowed values": "Type not specified",
+      "Required and decision": "Confirm type, allowed values, definition, and requiredness.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "mi",
+      "Type and allowed values": "Registered module ID (string)",
+      "Required and decision": "Required for module impressions; source provides module IDs.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "onboardingflow",
+      "Type and allowed values": "Type not specified; sample values: LIVE",
+      "Required and decision": "Confirm type, allowed values, definition, and requiredness.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "presetSource",
+      "Type and allowed values": "Type not specified; sample values: form, list",
+      "Required and decision": "Confirm type, allowed values, definition, and requiredness.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "sid",
+      "Type and allowed values": "String: registered placement identifier",
+      "Required and decision": "Required for relevant click events; confirm each registration.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "presetId",
+      "Type and allowed values": "Type not specified",
+      "Required and decision": "Confirm type, allowed values, definition, and requiredness.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "presetCount",
+      "Type and allowed values": "Type not specified",
+      "Required and decision": "Confirm type, allowed values, definition, and requiredness.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "presetStarred",
+      "Type and allowed values": "Type not specified; sample values: TRUE/FALSE",
+      "Required and decision": "Confirm type, allowed values, definition, and requiredness.",
+      "Review state": "Review required"
+    }
+  ],
+  "eventProperties": [
+    {
+      "Event ID": "E01",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E01",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source sample value: 183399",
+      "Source sample value": "183399"
+    },
+    {
+      "Event ID": "E02",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E02",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E02",
+      "Property": "presetSource",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: form",
+      "Source sample value": "form"
+    },
+    {
+      "Event ID": "E02",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m183399.l213108",
+      "Source sample value": "p4613028.m183399.l213108"
+    },
+    {
+      "Event ID": "E03",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E03",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source sample value: 187560",
+      "Source sample value": "187560"
+    },
+    {
+      "Event ID": "E04",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E04",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E04",
+      "Property": "presetId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E04",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187560.l213121",
+      "Source sample value": "p4613028.m187560.l213121"
+    },
+    {
+      "Event ID": "E05",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E05",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E05",
+      "Property": "presetId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E05",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m183399.l213115",
+      "Source sample value": "p4613028.m183399.l213115"
+    },
+    {
+      "Event ID": "E06",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E06",
+      "Property": "presetCount",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E06",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source sample value: 187559",
+      "Source sample value": "187559"
+    },
+    {
+      "Event ID": "E07",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E07",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E07",
+      "Property": "presetSource",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: list",
+      "Source sample value": "list"
+    },
+    {
+      "Event ID": "E07",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m183399.l213108",
+      "Source sample value": "p4613028.m183399.l213108"
+    },
+    {
+      "Event ID": "E08",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E08",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E08",
+      "Property": "presetId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E08",
+      "Property": "presetStarred",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: TRUE/FALSE",
+      "Source sample value": "TRUE/FALSE"
+    },
+    {
+      "Event ID": "E08",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187559.l213110",
+      "Source sample value": "p4613028.m187559.l213110"
+    },
+    {
+      "Event ID": "E09",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E09",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E09",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187559.l213112",
+      "Source sample value": "p4613028.m187559.l213112"
+    },
+    {
+      "Event ID": "E10",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E10",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E10",
+      "Property": "presetId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E10",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187559.l213111",
+      "Source sample value": "p4613028.m187559.l213111"
+    },
+    {
+      "Event ID": "E11",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E11",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E11",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187559.l213113",
+      "Source sample value": "p4613028.m187559.l213113"
+    },
+    {
+      "Event ID": "E12",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E12",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E12",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187559.l213114",
+      "Source sample value": "p4613028.m187559.l213114"
+    },
+    {
+      "Event ID": "E13",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E13",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E13",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m183399.l213109",
+      "Source sample value": "p4613028.m183399.l213109"
+    },
+    {
+      "Event ID": "E14",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E14",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E14",
+      "Property": "presetId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E14",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187559.l213116",
+      "Source sample value": "p4613028.m187559.l213116"
+    },
+    {
+      "Event ID": "E15",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E15",
+      "Property": "presetId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E15",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source sample value: 187561",
+      "Source sample value": "187561"
+    },
+    {
+      "Event ID": "E16",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E16",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E16",
+      "Property": "presetId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E16",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187561.l213122",
+      "Source sample value": "p4613028.m187561.l213122"
+    },
+    {
+      "Event ID": "E17",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E17",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E17",
+      "Property": "presetId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E17",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187559.l213117",
+      "Source sample value": "p4613028.m187559.l213117"
+    },
+    {
+      "Event ID": "E18",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E18",
+      "Property": "presetId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E18",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source sample value: 187562",
+      "Source sample value": "187562"
+    },
+    {
+      "Event ID": "E19",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E19",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E19",
+      "Property": "presetId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E19",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187559.l213118",
+      "Source sample value": "p4613028.m187559.l213118"
+    },
+    {
+      "Event ID": "E20",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E20",
+      "Property": "presetId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E20",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source sample value: 187563",
+      "Source sample value": "187563"
+    },
+    {
+      "Event ID": "E21",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E21",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E21",
+      "Property": "presetId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E21",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187563.l213119",
+      "Source sample value": "p4613028.m187563.l213119"
+    },
+    {
+      "Event ID": "E22",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E22",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E22",
+      "Property": "presetId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E22",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187563.l213120",
+      "Source sample value": "p4613028.m187563.l213120"
+    },
+    {
+      "Event ID": "E23",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E23",
+      "Property": "mi",
+      "Required state": "Required",
+      "Review note": "Source sample value: 187564",
+      "Source sample value": "187564"
+    },
+    {
+      "Event ID": "E24",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E24",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E24",
+      "Property": "presetId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E24",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187564.l213123",
+      "Source sample value": "p4613028.m187564.l213123"
+    },
+    {
+      "Event ID": "E25",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E25",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E25",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187564.l213124",
+      "Source sample value": "p4613028.m187564.l213124"
+    },
+    {
+      "Event ID": "E26",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E26",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E26",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187564.l213125",
+      "Source sample value": "p4613028.m187564.l213125"
+    },
+    {
+      "Event ID": "E27",
+      "Property": "flowId",
+      "Required state": "To confirm",
+      "Review note": "Source sample is blank; confirm value and requirement.",
+      "Source sample value": ""
+    },
+    {
+      "Event ID": "E27",
+      "Property": "onboardingflow",
+      "Required state": "To confirm",
+      "Review note": "Source sample value: LIVE",
+      "Source sample value": "LIVE"
+    },
+    {
+      "Event ID": "E27",
+      "Property": "sid",
+      "Required state": "Required",
+      "Review note": "Source sample value: p4613028.m187564.l213126",
+      "Source sample value": "p4613028.m187564.l213126"
+    }
+  ],
+  "placements": [
+    {
+      "Placement group": "When user has a module impression of “Create listings”",
+      "ID source": "mi",
+      "ID": "183399",
+      "Module name": "Not recorded",
+      "Audience or source note": "Confirm mi registration and module name in Braavos.",
+      "Document entry": "mi: 183399"
+    },
+    {
+      "Placement group": "When user clicks on “+ Preset” within the Create Listings module",
+      "ID source": "sid",
+      "ID": "p4613028.m183399.l213108",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m183399.l213108"
+    },
+    {
+      "Placement group": "When user has a module impression of “New Preset”.",
+      "ID source": "mi",
+      "ID": "187560",
+      "Module name": "Not recorded",
+      "Audience or source note": "Confirm mi registration and module name in Braavos.",
+      "Document entry": "mi: 187560"
+    },
+    {
+      "Placement group": "When user clicks on “Save” within the New Preset module",
+      "ID source": "sid",
+      "ID": "p4613028.m187560.l213121",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187560.l213121"
+    },
+    {
+      "Placement group": "When user clicks on “Preset:RipnShip”",
+      "ID source": "sid",
+      "ID": "p4613028.m183399.l213115",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m183399.l213115"
+    },
+    {
+      "Placement group": "When user has a module of “Select preset”",
+      "ID source": "mi",
+      "ID": "187559",
+      "Module name": "Not recorded",
+      "Audience or source note": "Confirm mi registration and module name in Braavos.",
+      "Document entry": "mi: 187559"
+    },
+    {
+      "Placement group": "When user clicks on “+ Preset” within this module (Can use the same SID as mentioned in row 1)",
+      "ID source": "sid",
+      "ID": "p4613028.m183399.l213108",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m183399.l213108"
+    },
+    {
+      "Placement group": "When user clicks on one of the presets",
+      "ID source": "sid",
+      "ID": "p4613028.m187559.l213110",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187559.l213110"
+    },
+    {
+      "Placement group": "When user clicks on the “search” bar",
+      "ID source": "sid",
+      "ID": "p4613028.m187559.l213112",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187559.l213112"
+    },
+    {
+      "Placement group": "When user clicks on the “star icon” next to the preset to mark it as favourite",
+      "ID source": "sid",
+      "ID": "p4613028.m187559.l213111",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187559.l213111"
+    },
+    {
+      "Placement group": "When user clicks on “<” to go back to the create listings module",
+      "ID source": "sid",
+      "ID": "p4613028.m187559.l213113",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187559.l213113"
+    },
+    {
+      "Placement group": "When user clicks on “Continue without preset”",
+      "ID source": "sid",
+      "ID": "p4613028.m187559.l213114",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187559.l213114"
+    },
+    {
+      "Placement group": "When user clicks on “Select preset”",
+      "ID source": "sid",
+      "ID": "p4613028.m183399.l213109",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m183399.l213109"
+    },
+    {
+      "Placement group": "When user clicks on the “edit icon” to edit a preset",
+      "ID source": "sid",
+      "ID": "p4613028.m187559.l213116",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187559.l213116"
+    },
+    {
+      "Placement group": "When user has a module impression of “Update preset”",
+      "ID source": "mi",
+      "ID": "187561",
+      "Module name": "Not recorded",
+      "Audience or source note": "Confirm mi registration and module name in Braavos.",
+      "Document entry": "mi: 187561"
+    },
+    {
+      "Placement group": "When user clicks on the “Update preset”",
+      "ID source": "sid",
+      "ID": "p4613028.m187561.l213122",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187561.l213122"
+    },
+    {
+      "Placement group": "When user clicks on the “Duplicate icon”",
+      "ID source": "sid",
+      "ID": "p4613028.m187559.l213117",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187559.l213117"
+    },
+    {
+      "Placement group": "When user has a module impression of “Duplicate preset”",
+      "ID source": "mi",
+      "ID": "187562",
+      "Module name": "Not recorded",
+      "Audience or source note": "Confirm mi registration and module name in Braavos.",
+      "Document entry": "mi: 187562"
+    },
+    {
+      "Placement group": "When user clicks on the “Delete icon”",
+      "ID source": "sid",
+      "ID": "p4613028.m187559.l213118",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187559.l213118"
+    },
+    {
+      "Placement group": "When user has a module impression of “Delete preset?”",
+      "ID source": "mi",
+      "ID": "187563",
+      "Module name": "Not recorded",
+      "Audience or source note": "Confirm mi registration and module name in Braavos.",
+      "Document entry": "mi: 187563"
+    },
+    {
+      "Placement group": "When user clicks on “Delete”",
+      "ID source": "sid",
+      "ID": "p4613028.m187563.l213119",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187563.l213119"
+    },
+    {
+      "Placement group": "When user clicks on “Cancel”",
+      "ID source": "sid",
+      "ID": "p4613028.m187563.l213120",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187563.l213120"
+    },
+    {
+      "Placement group": "When user has a module impression of “Save as Preset?”",
+      "ID source": "mi",
+      "ID": "187564",
+      "Module name": "Not recorded",
+      "Audience or source note": "Confirm mi registration and module name in Braavos.",
+      "Document entry": "mi: 187564"
+    },
+    {
+      "Placement group": "When user clicks on “Save preset”",
+      "ID source": "sid",
+      "ID": "p4613028.m187564.l213123",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187564.l213123"
+    },
+    {
+      "Placement group": "When user clicks on “No thanks”",
+      "ID source": "sid",
+      "ID": "p4613028.m187564.l213124",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187564.l213124"
+    },
+    {
+      "Placement group": "When user clicks on “Do not ask me again”",
+      "ID source": "sid",
+      "ID": "p4613028.m187564.l213125",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187564.l213125"
+    },
+    {
+      "Placement group": "When user clicks on “x” to dismiss the module",
+      "ID source": "sid",
+      "ID": "p4613028.m187564.l213126",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module name is not supplied in source.",
+      "Document entry": "p4613028.m187564.l213126"
+    }
+  ],
+  "validation": [
+    {
+      "Field": "Validation status",
+      "Document entry": "Yet to be Validated for every event, per user instruction.",
+      "Review gap": "Observed payload evidence is still outstanding."
+    },
+    {
+      "Field": "Observed payload or trace",
+      "Document entry": "Not attached",
+      "Review gap": "Attach observed payloads and evidence before marking validated."
+    },
+    {
+      "Field": "Engineering owner",
+      "Document entry": "Sattar Mohammed listed on most rows; “Person” on three rows.",
+      "Review gap": "Resolve the three placeholder owners."
+    },
+    {
+      "Field": "Event keys and CJS names",
+      "Document entry": "CJS Name column blank",
+      "Review gap": "Proposed app keys are working labels only."
+    },
+    {
+      "Field": "Module IDs",
+      "Document entry": "mi values provided for module impressions",
+      "Review gap": "Confirm all mi IDs are registered in Braavos."
+    }
+  ],
+  "openQuestions": [
+    {
+      "Decision or gap": "Confirm proposed event keys and CJS registrations",
+      "Owner": "Analytics and tracking platform",
+      "Document state": "Open",
+      "Next review action": "CJS Name column is blank."
+    },
+    {
+      "Decision or gap": "Resolve engineering owner placeholders",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "Three rows list “Person” instead of a named owner."
+    },
+    {
+      "Decision or gap": "Confirm property definitions, types, and requiredness",
+      "Owner": "Product and analytics",
+      "Document state": "Open",
+      "Next review action": "flowId, presetId, presetCount, presetStarred and presetSource need definitions."
+    },
+    {
+      "Decision or gap": "Confirm mi registration and module names",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "Proposal states mi must map to Braavos-registered modules."
+    },
+    {
+      "Decision or gap": "Confirm whether repeat preset click emits UNSELECT",
+      "Owner": "Analytics and engineering",
+      "Document state": "Open",
+      "Next review action": "One event note describes UNSELECT when a selected preset is clicked again."
+    },
+    {
+      "Decision or gap": "Attach observed payload and validation evidence",
+      "Owner": "Engineering and validator",
+      "Document state": "Open",
+      "Next review action": "Validation status is blank for every event."
+    },
+    {
+      "Decision or gap": "Confirm plan goal, KPIs, and URL",
+      "Owner": "Product and analytics",
+      "Document state": "Open",
+      "Next review action": "Not recorded in proposal."
+    },
+    {
+      "Decision or gap": "Complete tracking governance review",
+      "Owner": "Product, analytics, governance",
+      "Document state": "Open",
+      "Next review action": "Action item in source proposal."
+    }
+  ]
+}
