@@ -95,19 +95,19 @@ export function eventType(event: PilotEvent): 'Click' | 'Module Impression' | 'P
 export function eventPayload(event: PilotEvent, data: TrackingDataset = getActivePlanData()) {
   const [eventFamily, eventAction, actionKind] = event['Family / action / kind'].split(' / ')
   const properties = data.eventProperties.filter(property => property['Event ID'] === event.ID)
-  const eventProperty: Record<string, string | string[] | null> = {}
+  const eventProperty: Record<string, string | string[]> = {}
   const placements = eventPlacements(event, data)
   for (const property of properties) {
     const name = property.Property
     if (name.toLowerCase() === 'sid') {
       const ids = placements.filter(placement => placement['ID source'] === 'sid').map(placement => placement.ID)
-      eventProperty[name] = ids.length > 1 ? ids : ids[0] || event['sid in document'] || null
+      eventProperty[name] = ids.length > 1 ? ids : ids[0] || event['sid in document'] || ' '
     }
-    else if (name === 'mi') eventProperty[name] = placements.filter(placement => placement['ID source'] === 'mi').map(placement => placement.ID)[0] || null
+    else if (name === 'mi') eventProperty[name] = placements.filter(placement => placement['ID source'] === 'mi').map(placement => placement.ID)[0] || ' '
     else if (name === 'Moduledtl') eventProperty[name] = expandIds(event['Moduledtl in document'])
     else {
       const samples = property as typeof property & { 'PDF sample value'?: string; 'Source sample value'?: string }
-      eventProperty[name] = samples['Source sample value'] || samples['PDF sample value'] || null
+      eventProperty[name] = samples['Source sample value'] || samples['PDF sample value'] || ' '
     }
   }
   // Some click rows carry a SID in the source workbook without listing `sid`
@@ -119,7 +119,7 @@ export function eventPayload(event: PilotEvent, data: TrackingDataset = getActiv
     eventProperty.sid = ids.length > 1 ? ids : ids[0] || event['sid in document']
   }
   return {
-    eventFamily: eventFamily === 'Not recorded' ? null : eventFamily,
+    eventFamily: eventFamily && eventFamily !== 'Not recorded' ? eventFamily : ' ',
     ...(actionKind ? { eventAction, actionKind } : { eventAction }),
     cp: event.cp,
     eventProperty,
