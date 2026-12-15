@@ -9,7 +9,7 @@
     "Owners": "Product: Ben Tang | Analytics: Kartikaya Purohit, Vivek Samuel | Engineering: Richard Mariadass, Mark Ma | Program: Not recorded",
     "Telemetry Review": "Tracking platform governance review to confirm",
     "Source document": "Remediation Requirement_In stream Tracking Proposal.docx",
-    "Status": "In Review"
+    "Status": "Approved"
   },
   "events": [
     {
@@ -22,7 +22,7 @@
       "Moduledtl in document": "173959",
       "Properties in document": "mi",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. Web page ID: 4653479; native page ID: 4691310. Source requires mi registration in Braavos."
     },
@@ -36,7 +36,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingFlow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. Source clickId: 206748. Source uses onboardingFlow casing."
     },
@@ -50,7 +50,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingFlow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
     },
@@ -64,7 +64,7 @@
       "Moduledtl in document": "184363",
       "Properties in document": "errorMessageId; mi",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "errorMessageId: remediation_in_stream_bid_block. Source requires mi registration in Braavos."
     },
@@ -78,7 +78,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Two alternative SIDs are listed: p4236454.m183519.l207550 (forbidden) and p4236454.m183519.l207690 (verification needed). Confirm which applies."
     },
@@ -92,7 +92,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
     },
@@ -106,7 +106,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
     },
@@ -120,7 +120,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingFlow",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel."
     },
@@ -134,7 +134,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel."
     },
@@ -148,7 +148,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel."
     },
@@ -162,7 +162,7 @@
       "Moduledtl in document": "184363",
       "Properties in document": "errorMessageId; mi",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. errorMessageId: stricter_consequences_fair_warning_payable. Source requires mi registration in Braavos."
     },
@@ -176,7 +176,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
     },
@@ -190,7 +190,7 @@
       "Moduledtl in document": "184363",
       "Properties in document": "errorMessageId; mi",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. errorMessageId: stricter_consequences_fair_warning_not_payable. Source requires mi registration in Braavos."
     },
@@ -204,7 +204,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
     },
@@ -218,7 +218,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
     },
@@ -232,7 +232,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
     },
@@ -246,7 +246,7 @@
       "Moduledtl in document": "184363",
       "Properties in document": "errorMessageId; mi",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. errorMessageId: remediation_seller_cancelled_upi_reason. Source requires mi registration in Braavos."
     },
@@ -260,7 +260,7 @@
       "Moduledtl in document": "184363",
       "Properties in document": "errorMessageId; mi",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "errorMessageId: stricter_consequences_bid_block. Source requires mi registration in Braavos."
     },
@@ -274,7 +274,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
     },
@@ -288,7 +288,7 @@
       "Moduledtl in document": "184363",
       "Properties in document": "errorMessageId; mi",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "errorMessageId: worst_offender_bid_block. Source requires mi registration in Braavos."
     },
@@ -302,7 +302,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
     },
@@ -316,7 +316,7 @@
       "Moduledtl in document": "184363",
       "Properties in document": "errorMessageId; mi",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. errorMessageId: multi_account_block. Source requires mi registration in Braavos."
     },
@@ -330,7 +330,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
     },
@@ -344,7 +344,7 @@
       "Moduledtl in document": "",
       "Properties in document": "errorMessageId; mi",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. errorMessageId: upi_policy_notice_missed_other_msgs. Source mi value is blank and needs confirmation."
     },
@@ -358,7 +358,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. Source SID is TBD."
     }

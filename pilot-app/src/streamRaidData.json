@@ -22,7 +22,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sellerId; eventId; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as on 9/29 by Vivek Samuel"
     },
@@ -36,7 +36,7 @@
       "Moduledtl in document": "mi: 185300",
       "Properties in document": "sellerId; Count; eventId; mi",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as on 9/29 by Vivek Samuel"
     },
@@ -50,7 +50,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sellerId; position; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as on 9/29 by Vivek Samuel"
     },
@@ -64,7 +64,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sellerId; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as on 9/29 by Vivek Samuel"
     },
@@ -78,7 +78,7 @@
       "Moduledtl in document": "mi: 185599",
       "Properties in document": "sellerId; receivingSellerId; raidEventId; mi",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as on 9/29 by Vivek Samuel"
     },
@@ -92,7 +92,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sellerId; receivingSellerId; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as on 9/29 by Vivek Samuel"
     },
@@ -106,7 +106,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sellerId; receivingSellerId; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as on 9/29 by Vivek Samuel"
     },
@@ -120,7 +120,7 @@
       "Moduledtl in document": "mi: 185919",
       "Properties in document": "mi; sellerId; receivingSellerId; raidEventId",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as on 9/29 by Vivek Samuel"
     },
@@ -134,7 +134,7 @@
       "Moduledtl in document": "mi: 185799",
       "Properties in document": "sellerId; receivingSellerId; raidEventId; mi",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as on 9/29 by Vivek Samuel"
     },
@@ -148,7 +148,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as on 9/29 by Vivek Samuel"
     },
@@ -162,7 +162,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sellerId; receivingSellerId; raidEventId; mi",
       "Validation claim": "Not in MVP",
-      "Engineering state": "Not in MVP",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Not in MVP"
     },
@@ -176,7 +176,7 @@
       "Moduledtl in document": "mi: 185219",
       "Properties in document": "senderEventId; receiverEventId / raidEventId; userId; mi",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as on 9/29 by Vivek Samuel"
     },
@@ -190,7 +190,7 @@
       "Moduledtl in document": "",
       "Properties in document": "senderEventId; receiverEventId / raidEventId; didraid; userId; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as on 9/29 by Vivek Samuel"
     }

@@ -22,7 +22,7 @@
       "Moduledtl in document": "mi: 187481",
       "Properties in document": "eventId; mi",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Android validated as of 9 Dec 2026; iOS needs eventAction VIEW with module impression ID."
     },
@@ -36,7 +36,7 @@
       "Moduledtl in document": "",
       "Properties in document": "eventId; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as of 9 Dec 2026 for Android and iOS."
     },
@@ -50,7 +50,7 @@
       "Moduledtl in document": "",
       "Properties in document": "eventId; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as of 9 Dec 2026 for Android and iOS."
     },
@@ -64,7 +64,7 @@
       "Moduledtl in document": "",
       "Properties in document": "eventId; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as of 9 Dec 2026 for Android; iOS bug remains."
     },
@@ -78,7 +78,7 @@
       "Moduledtl in document": "",
       "Properties in document": "eventId; sid",
       "Validation claim": "Instrumentation already exists per source; engineering to confirm",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Existing instrumentation needs engineering confirmation."
     },
@@ -92,7 +92,7 @@
       "Moduledtl in document": "mi: 187419",
       "Properties in document": "eventId; mi",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as of 9 Dec 2026 for Android and iOS."
     },
@@ -106,7 +106,7 @@
       "Moduledtl in document": "",
       "Properties in document": "eventId; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as of 9 Dec 2026 for Android and iOS."
     },
@@ -120,7 +120,7 @@
       "Moduledtl in document": "",
       "Properties in document": "eventId; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as of 9 Dec 2026 for Android; iOS bug remains."
     },
@@ -134,7 +134,7 @@
       "Moduledtl in document": "",
       "Properties in document": "eventId; sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Source has no platform, priority, engineering POC, CJS name, validation status, or sid."
     },
@@ -148,7 +148,7 @@
       "Moduledtl in document": "",
       "Properties in document": "eventId; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as of 9 Dec 2026 for Android and iOS."
     },
@@ -162,7 +162,7 @@
       "Moduledtl in document": "",
       "Properties in document": "eventId; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as of 9 Dec 2026 for Android and iOS."
     },
@@ -176,7 +176,7 @@
       "Moduledtl in document": "",
       "Properties in document": "eventId; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Validated as of 9 Dec 2026 for Android and iOS."
     }

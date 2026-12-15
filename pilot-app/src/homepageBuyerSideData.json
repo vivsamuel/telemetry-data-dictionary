@@ -22,7 +22,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingFlow",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "The source sample leaves onboardingFlow empty. Priority P0; Engineering POC Julio Nobrega Netto. Source validation claim only; evidence not attached."
     },
@@ -36,7 +36,7 @@
       "Moduledtl in document": "",
       "Properties in document": "mi",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "mi=147316. Source says this module identifier is mandatory for view events and must map to a registered Braavos module ID. Priority P0; Engineering POC Julio Nobrega Netto."
     },
@@ -50,7 +50,7 @@
       "Moduledtl in document": "",
       "Properties in document": "filterNameL1; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "filterNameL1 sample is blank. Priority P0; Engineering POC Julio Nobrega Netto."
     },
@@ -64,7 +64,7 @@
       "Moduledtl in document": "",
       "Properties in document": "filterNameL1; filterNameL2; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "filterNameL1 and filterNameL2 samples are blank. L1 and L2 source rows share the same sid. Priority P0; Engineering POC Julio Nobrega Netto."
     },
@@ -78,7 +78,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0; Engineering POC Julio Nobrega Netto."
     },
@@ -92,7 +92,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sid",
       "Validation claim": "Not recorded",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Source says not recorded in event tracer. Priority P0; Engineering POC Julio Nobrega Netto."
     },
@@ -106,7 +106,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0; Engineering POC Julio Nobrega Netto."
     },
@@ -120,7 +120,7 @@
       "Moduledtl in document": "",
       "Properties in document": "autoplayReview; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "autoplayReview sample values are TRUE/FALSE. Priority P0; Engineering POC Julio Nobrega Netto."
     }

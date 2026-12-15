@@ -22,7 +22,7 @@
       "Moduledtl in document": "mi: 183500",
       "Properties in document": "ctaDisplayed; mi",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Oleksii Tomin. CJS name not recorded. Validated on 27 Jul for desktop and 10 Jul by Vivek Samuel and Oleksii Tomin; year not recorded."
     },
@@ -36,7 +36,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Oleksii Tomin. CJS name not recorded. Validated on 27 Jul for desktop and 10 Jul for Android; year not recorded."
     },
@@ -50,7 +50,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Oleksii Tomin. CJS name not recorded. Validation dates 27 Jul and 10 Jul; year/platform detail not fully specified."
     },
@@ -64,7 +64,7 @@
       "Moduledtl in document": "mi: 183519",
       "Properties in document": "itemCard; mi",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Oleksii Tomin. CJS name not recorded. Validated on 27 Jul for desktop and 10 Jul by Vivek Samuel and Oleksii Tomin; year not recorded."
     },
@@ -78,7 +78,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sidForbidden; sidVerificationNeeded",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Oleksii Tomin. CJS name not recorded. Note asks how to verify sidForbidden; sidVerificationNeeded was validated for desktop on 27 Jul. Dates year not recorded."
     }

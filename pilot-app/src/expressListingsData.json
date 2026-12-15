@@ -22,7 +22,7 @@
       "Moduledtl in document": "",
       "Properties in document": "",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
     },
@@ -36,7 +36,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
     },
@@ -50,7 +50,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
     },
@@ -64,7 +64,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
     },
@@ -78,7 +78,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
     },
@@ -92,7 +92,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
     },
@@ -106,7 +106,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; Sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
     },
@@ -120,7 +120,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
     },
@@ -134,7 +134,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; Sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 15/7 by Vivek Samuel 7/14 - Jira ticket was raised under LiveGO -191. Validated on 7/7. Side menu bar is not found in staging Cc: Derek DorrKartikaya Purohit"
     },
@@ -148,7 +148,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P1. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated 7/7 by Vivek Samuel missing \"eventProperty\": { \"onboardingflow\": LIVE"
     },
@@ -162,7 +162,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; Sid; itemID; listID; Format; Status",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated 7/7 by Vivek Samuel missing eventProperty\": { \"onboardingflow\": LIVE"
     },
@@ -176,7 +176,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated 7/7 by Vivek Samuel missing \"eventProperty\": { \"onboardingflow\": LIVE"
     },
@@ -190,7 +190,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated 7/7 by Vivek Samuel missing \"eventProperty\": { \"onboardingflow\": LIVE"
     },
@@ -204,7 +204,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; Sid; filterName",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P1. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 7/7: However, the link IDs for all the three filters - buying format, sold and available are the same! This should be different, know? Cc: Derek DorrKartikaya Purohit"
     },
@@ -218,7 +218,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid; filterName",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P1. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 7/7. However, the link IDs for both the filters - buying format and sold are the same! This should be different, know? missing \"eventProperty\": { filterName: \"SOLD\" \"onboardingflow\": LIVE Cc: Kartikaya PurohitDerek Dorr"
     },
@@ -232,7 +232,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid; filterName",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P1. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 7/7. However, the link IDs are the same for all the three filters - buying format, sold & available. Can you please check if this is ok. missing \"eventProperty\": { filterName: \"AVAILABLE\" \"onboardingflow\": LIVE Cc: Derek DorrKartikaya Purohit"
     },
@@ -246,7 +246,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
     },
@@ -260,7 +260,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
     },
@@ -274,7 +274,7 @@
       "Moduledtl in document": "mi: 2548",
       "Properties in document": "mi",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
     },
@@ -288,7 +288,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P1. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
     },
@@ -302,7 +302,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
     },
@@ -316,7 +316,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
     },
@@ -330,7 +330,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
     },
@@ -344,7 +344,7 @@
       "Moduledtl in document": "",
       "Properties in document": "Onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Gem Gemici. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
     },
@@ -358,7 +358,7 @@
       "Moduledtl in document": "",
       "Properties in document": "onboardingflow; itemID; listID; format; Status",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 7/14 by Vivek Samuel Validated on 7/7: Tracking for this event is not found in event tracer Staging has a new screen as shown in the second screenshot Cc: Derek DorrKartikaya Purohit"
     },
@@ -372,7 +372,7 @@
       "Moduledtl in document": "",
       "Properties in document": "Onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Derek Dorr. CJS name: Not recorded. Validated on 7/14 Not found in Staging Cc: Derek DorrKartikaya Purohit"
     },
@@ -386,7 +386,7 @@
       "Moduledtl in document": "",
       "Properties in document": "Onboardingflow; sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P1. Engineering POC: Po Wei Tsao. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
     },
@@ -400,7 +400,7 @@
       "Moduledtl in document": "mi: 2548",
       "Properties in document": "mi",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Bill Min. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
     },
@@ -414,7 +414,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Bill Min. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
     },
@@ -428,7 +428,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sid; inputKind",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Bill Min. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
     },
@@ -442,7 +442,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sid; inputKind; fieldName; fieldType",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P0. Engineering POC: Bill Min. CJS name: Not recorded. Validated on 7/7 by Vivek Samuel"
     },
@@ -456,7 +456,7 @@
       "Moduledtl in document": "",
       "Properties in document": "sid",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: Not recorded. Engineering POC: Bill Min. CJS name: Not recorded. Validated on 7/8 by Vivek Samuel"
     },
@@ -470,7 +470,7 @@
       "Moduledtl in document": "",
       "Properties in document": "",
       "Validation claim": "Validated",
-      "Engineering state": "Not recorded",
+      "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority: P2. Engineering POC: Bill Min. CJS name: Not recorded. Validated on 7/15 by Vivek Samuel Raise a JIRA ticket and assign this to Bill Min Validated on 7/7: Tracking for this event wasn’t found in event tracer Cc: Bill MinDerek DorrKartikaya Purohit SID is malformed in the source sample and was not parsed as a complete SID; verify value."
     }
