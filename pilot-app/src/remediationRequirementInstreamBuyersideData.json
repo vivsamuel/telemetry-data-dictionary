@@ -14,7 +14,7 @@
   "events": [
     {
       "ID": "E01",
-      "Event key (proposed)": "remediation_in_stream_01",
+      "Event key (proposed)": "payment_not_processed_module_impression",
       "Trigger": "Module impression: “Payment not processed”",
       "Family / action / kind": "Not recorded / VIEW",
       "cp": "4653479",
@@ -25,11 +25,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. Web page ID: 4653479; native page ID: 4691310. Source requires mi registration in Braavos.",
-      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4653479\n  \"eventProperty\": {\n  “mi”: \"173959\",]"
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4653479\n  \"eventProperty\": {\n  “mi”: \"173959\",]",
+      "Display name": "Payment not processed shown"
     },
     {
       "ID": "E02",
-      "Event key (proposed)": "remediation_in_stream_02",
+      "Event key (proposed)": "payment_not_processed_go_to_checkout_click",
       "Trigger": "Click: “Go to checkout” from the payment failure drawer",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4236454",
@@ -40,11 +41,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. Source clickId: 206748. Source uses onboardingFlow casing.",
-      "JSON payload (source)": "\"eventFamily\": \n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE”\n   “sid”: \"p4236454.m173959.l192702\"\n  }"
+      "JSON payload (source)": "\"eventFamily\": \n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE”\n   “sid”: \"p4236454.m173959.l192702\"\n  }",
+      "Display name": "Go to checkout from payment drawer"
     },
     {
       "ID": "E03",
-      "Event key (proposed)": "remediation_in_stream_03",
+      "Event key (proposed)": "payment_not_processed_drawer_dismiss_click",
       "Trigger": "Click outside the payment failure drawer to dismiss it",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4236454",
@@ -55,11 +57,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
-      "JSON payload (source)": "\"eventFamily\": \n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE”\n   “sid”: \"p4236454.m173959.l208669\"\n  }"
+      "JSON payload (source)": "\"eventFamily\": \n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE”\n   “sid”: \"p4236454.m173959.l208669\"\n  }",
+      "Display name": "Payment drawer dismissed outside"
     },
     {
       "ID": "E04",
-      "Event key (proposed)": "remediation_in_stream_04",
+      "Event key (proposed)": "in_stream_bid_block_module_impression",
       "Trigger": "Module impression: “Don’t miss out!” to bid",
       "Family / action / kind": "Not recorded / VIEW",
       "cp": "4236454",
@@ -70,11 +73,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "errorMessageId: remediation_in_stream_bid_block. Source requires mi registration in Braavos.",
-      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “remediation_in_stream_bid_block”\n  “mi”: \"184363\",]"
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “remediation_in_stream_bid_block”\n  “mi”: \"184363\",]",
+      "Display name": "“Don’t miss out!” bid block shown"
     },
     {
       "ID": "E05",
-      "Event key (proposed)": "remediation_in_stream_05",
+      "Event key (proposed)": "ineligible_to_bid_click",
       "Trigger": "Click: “Ineligible to bid”",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4236454",
@@ -85,11 +89,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Two alternative SIDs are listed: p4236454.m183519.l207550 (forbidden) and p4236454.m183519.l207690 (verification needed). Confirm which applies.",
-      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m183519.l207550\" (forbidden) / \"p4236454.m183519.l207690\" (verification needed)\n}"
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m183519.l207550\" (forbidden) / \"p4236454.m183519.l207690\" (verification needed)\n}",
+      "Display name": "Ineligible to bid clicked"
     },
     {
       "ID": "E06",
-      "Event key (proposed)": "remediation_in_stream_06",
+      "Event key (proposed)": "in_stream_bid_block_go_to_checkout_click",
       "Trigger": "Click: “Go to checkout” link in the bid remediation module",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4236454",
@@ -100,11 +105,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
-      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208665\"\n}"
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208665\"\n}",
+      "Display name": "Go to checkout from bid block"
     },
     {
       "ID": "E07",
-      "Event key (proposed)": "remediation_in_stream_07",
+      "Event key (proposed)": "in_stream_bid_block_dismiss_click",
       "Trigger": "Click: “x” to dismiss the “Don’t miss out” module",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4236454",
@@ -115,11 +121,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
-      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}",
+      "Display name": "“Don’t miss out!” bid block dismissed"
     },
     {
       "ID": "E08",
-      "Event key (proposed)": "remediation_in_stream_08",
+      "Event key (proposed)": "remediation_checkout_page_view",
       "Trigger": "Checkout page view after clicking “Go to checkout”",
       "Family / action / kind": "Not recorded / CLIENT_PAGE_VIEW",
       "cp": "4492867",
@@ -130,11 +137,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel.",
-      "JSON payload (source)": "\"eventFamily\": “”\n  \"eventAction\": \"CLIENT_PAGE_VIEW\",\n  \"pageId\"/\"operationID\": 4492867\n  \"eventProperty\": {  \n    “onboardingFlow”: “LIVE”\n  }"
+      "JSON payload (source)": "\"eventFamily\": “”\n  \"eventAction\": \"CLIENT_PAGE_VIEW\",\n  \"pageId\"/\"operationID\": 4492867\n  \"eventProperty\": {  \n    “onboardingFlow”: “LIVE”\n  }",
+      "Display name": "Checkout opened from remediation"
     },
     {
       "ID": "E09",
-      "Event key (proposed)": "remediation_in_stream_09",
+      "Event key (proposed)": "remediation_checkout_confirm_and_pay_click",
       "Trigger": "Click: “Confirm and Pay”",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4492867",
@@ -145,11 +153,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel.",
-      "JSON payload (source)": "\"eventFamily\": “\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4492867\n  \"eventProperty\": {\n   \"onboardingflow\": \"LIVE\"\n   “sid”: \"p4492867.m4290.l64378\"\n}"
+      "JSON payload (source)": "\"eventFamily\": “\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4492867\n  \"eventProperty\": {\n   \"onboardingflow\": \"LIVE\"\n   “sid”: \"p4492867.m4290.l64378\"\n}",
+      "Display name": "Confirm and Pay clicked"
     },
     {
       "ID": "E10",
-      "Event key (proposed)": "remediation_in_stream_10",
+      "Event key (proposed)": "remediation_checkout_back_click",
       "Trigger": "Click: “<” to dismiss the checkout page",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4492867",
@@ -160,11 +169,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel.",
-      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4492867\n  \"eventProperty\": {\n   \"onboardingflow\": \"LIVE\"\n   “sid”: p4492867.m187580.l186961\n}"
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4492867\n  \"eventProperty\": {\n   \"onboardingflow\": \"LIVE\"\n   “sid”: p4492867.m187580.l186961\n}",
+      "Display name": "Checkout dismissed with back button"
     },
     {
       "ID": "E11",
-      "Event key (proposed)": "remediation_in_stream_11",
+      "Event key (proposed)": "finish_paying_warning_module_impression",
       "Trigger": "Module impression: “Finish Paying”",
       "Family / action / kind": "Not recorded / VIEW",
       "cp": "4236454",
@@ -175,11 +185,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. errorMessageId: stricter_consequences_fair_warning_payable. Source requires mi registration in Braavos.",
-      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “stricter_consequences_fair_warning_payable”\n  “mi”: \"184363\",]"
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “stricter_consequences_fair_warning_payable”\n  “mi”: \"184363\",]",
+      "Display name": "Finish Paying warning shown"
     },
     {
       "ID": "E12",
-      "Event key (proposed)": "remediation_in_stream_12",
+      "Event key (proposed)": "finish_paying_warning_dismiss_click",
       "Trigger": "Click: “x” to dismiss the “Finish Paying” module",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4236454",
@@ -190,11 +201,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
-      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}",
+      "Display name": "Finish Paying warning dismissed"
     },
     {
       "ID": "E13",
-      "Event key (proposed)": "remediation_in_stream_13",
+      "Event key (proposed)": "payment_not_payable_warning_module_impression",
       "Trigger": "Module impression: “Warning”",
       "Family / action / kind": "Not recorded / VIEW",
       "cp": "4236454",
@@ -205,11 +217,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. errorMessageId: stricter_consequences_fair_warning_not_payable. Source requires mi registration in Braavos.",
-      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “stricter_consequences_fair_warning_not_payable”\n  “mi”: \"184363\",]"
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “stricter_consequences_fair_warning_not_payable”\n  “mi”: \"184363\",]",
+      "Display name": "Payment not payable warning shown"
     },
     {
       "ID": "E14",
-      "Event key (proposed)": "remediation_in_stream_14",
+      "Event key (proposed)": "payment_warning_learn_more_click",
       "Trigger": "Click: “Learn more” in the warning module",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4236454",
@@ -220,11 +233,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
-      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208667\"\n}"
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208667\"\n}",
+      "Display name": "Learn more clicked on payment warning"
     },
     {
       "ID": "E15",
-      "Event key (proposed)": "remediation_in_stream_15",
+      "Event key (proposed)": "payment_warning_need_help_click",
       "Trigger": "Click: “Need help” in the warning module (may replace “Learn more”)",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4236454",
@@ -235,11 +249,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
-      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208666\"\n}"
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208666\"\n}",
+      "Display name": "Need help clicked on payment warning"
     },
     {
       "ID": "E16",
-      "Event key (proposed)": "remediation_in_stream_16",
+      "Event key (proposed)": "payment_warning_dismiss_click",
       "Trigger": "Click: “x” to dismiss the warning module",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4236454",
@@ -250,11 +265,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
-      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}",
+      "Display name": "Payment warning dismissed"
     },
     {
       "ID": "E17",
-      "Event key (proposed)": "remediation_in_stream_17",
+      "Event key (proposed)": "seller_cancelled_unpaid_item_module_impression",
       "Trigger": "Module impression: “Seller has cancelled your unpaid item” when buyer cannot fix or pay for UPI",
       "Family / action / kind": "Not recorded / VIEW",
       "cp": "4236454",
@@ -265,11 +281,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. errorMessageId: remediation_seller_cancelled_upi_reason. Source requires mi registration in Braavos.",
-      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “remediation_seller_cancelled_upi_reason”\n  “mi”: \"184363\",]"
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “remediation_seller_cancelled_upi_reason”\n  “mi”: \"184363\",]",
+      "Display name": "Seller cancelled unpaid item message shown"
     },
     {
       "ID": "E18",
-      "Event key (proposed)": "remediation_in_stream_18",
+      "Event key (proposed)": "stricter_consequences_bid_block_module_impression",
       "Trigger": "Module impression: “You can’t bid right now” for buyers with 2+ UPIs who cannot bid for X days",
       "Family / action / kind": "Not recorded / VIEW",
       "cp": "4236454",
@@ -280,11 +297,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "errorMessageId: stricter_consequences_bid_block. Source requires mi registration in Braavos.",
-      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “\nstricter_consequences_bid_block”\n  “mi”: \"184363\",]"
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “\nstricter_consequences_bid_block”\n  “mi”: \"184363\",]",
+      "Display name": "Temporary bid restriction shown"
     },
     {
       "ID": "E19",
-      "Event key (proposed)": "remediation_in_stream_19",
+      "Event key (proposed)": "stricter_consequences_bid_block_dismiss_click",
       "Trigger": "Click: “x” to dismiss the “You can’t bid right now” module",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4236454",
@@ -295,11 +313,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
-      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}",
+      "Display name": "Temporary bid restriction dismissed"
     },
     {
       "ID": "E20",
-      "Event key (proposed)": "remediation_in_stream_20",
+      "Event key (proposed)": "worst_offender_bid_block_module_impression",
       "Trigger": "Module impression: “You can’t bid” for buyers with 2+ UPIs who cannot bid for X days",
       "Family / action / kind": "Not recorded / VIEW",
       "cp": "4236454",
@@ -310,11 +329,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "errorMessageId: worst_offender_bid_block. Source requires mi registration in Braavos.",
-      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “worst_offender_bid_block”\n  “mi”: \"184363\",]"
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “worst_offender_bid_block”\n  “mi”: \"184363\",]",
+      "Display name": "Worst offender bid restriction shown"
     },
     {
       "ID": "E21",
-      "Event key (proposed)": "remediation_in_stream_21",
+      "Event key (proposed)": "worst_offender_bid_block_dismiss_click",
       "Trigger": "Click: “x” to dismiss the “You can’t bid” module (worst offender block)",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4236454",
@@ -325,11 +345,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
-      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}",
+      "Display name": "Worst offender bid restriction dismissed"
     },
     {
       "ID": "E22",
-      "Event key (proposed)": "remediation_in_stream_22",
+      "Event key (proposed)": "multi_account_bid_block_module_impression",
       "Trigger": "Module impression: “You can’t bid” for multi-account block",
       "Family / action / kind": "Not recorded / VIEW",
       "cp": "4236454",
@@ -340,11 +361,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. errorMessageId: multi_account_block. Source requires mi registration in Braavos.",
-      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “multi_account_block”\n  “mi”: \"184363\",]"
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “multi_account_block”\n  “mi”: \"184363\",]",
+      "Display name": "Multi-account bid restriction shown"
     },
     {
       "ID": "E23",
-      "Event key (proposed)": "remediation_in_stream_23",
+      "Event key (proposed)": "multi_account_bid_block_dismiss_click",
       "Trigger": "Click: “x” to dismiss the “You can’t bid” module (multi-account block)",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4236454",
@@ -355,11 +377,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
-      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}",
+      "Display name": "Multi-account bid restriction dismissed"
     },
     {
       "ID": "E24",
-      "Event key (proposed)": "remediation_in_stream_24",
+      "Event key (proposed)": "post_bid_account_flagged_module_impression",
       "Trigger": "Module impression: “Account flagged” for post-bid block awareness",
       "Family / action / kind": "Not recorded / VIEW",
       "cp": "4236454",
@@ -370,11 +393,12 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. errorMessageId: upi_policy_notice_missed_other_msgs. Source mi value is blank and needs confirmation.",
-      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “upi_policy_notice_missed_other_msgs”\n  “mi”: \"\",]"
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “upi_policy_notice_missed_other_msgs”\n  “mi”: \"\",]",
+      "Display name": "Account flagged post-bid notice shown"
     },
     {
       "ID": "E25",
-      "Event key (proposed)": "remediation_in_stream_25",
+      "Event key (proposed)": "post_bid_account_flagged_dismiss_click",
       "Trigger": "Click: “x” to dismiss the “Account flagged” module",
       "Family / action / kind": "Not recorded / ACTN / CLICK",
       "cp": "4236454",
@@ -385,7 +409,8 @@
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
       "Review note": "Priority P0. Source SID is TBD.",
-      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: TBD\n}"
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: TBD\n}",
+      "Display name": "Account flagged notice dismissed"
     }
   ],
   "properties": [
