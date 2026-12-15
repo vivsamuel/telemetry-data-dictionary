@@ -37,6 +37,12 @@ export function eventPlacements(event: PilotEvent, data: TrackingDataset = getAc
     const groupedPlacements = data.placements.filter(placement => placement['Placement group'] === group)
     if (groupedPlacements.length) return groupedPlacements
   }
+  const miProperty = data.eventProperties.find(property => property['Event ID'] === event.ID && property.Property === 'mi') as (typeof data.eventProperties)[number] & { 'Source sample value'?: string } | undefined
+  const miIds = expandIds(miProperty?.['Source sample value'] || '')
+  if (miIds.length) {
+    const miPlacements = data.placements.filter(placement => placement['ID source'] === 'mi' && miIds.includes(placement.ID))
+    if (miPlacements.length) return miPlacements
+  }
   const moduleIds = expandIds(event['Moduledtl in document'])
   if (moduleIds.length) {
     const hasMi = data.eventProperties.some(property => property['Event ID'] === event.ID && property.Property === 'mi')
@@ -103,7 +109,7 @@ export function eventPayload(event: PilotEvent, data: TrackingDataset = getActiv
       const ids = placements.filter(placement => placement['ID source'] === 'sid').map(placement => placement.ID)
       eventProperty[name] = ids.length > 1 ? ids : ids[0] || event['sid in document'] || ' '
     }
-    else if (name === 'mi') eventProperty[name] = placements.filter(placement => placement['ID source'] === 'mi').map(placement => placement.ID)[0] || ' '
+    else if (name === 'mi') eventProperty[name] = placements.filter(placement => placement['ID source'] === 'mi').map(placement => placement.ID)[0] || (property as typeof property & { 'Source sample value'?: string })['Source sample value'] || ' '
     else if (name === 'Moduledtl') eventProperty[name] = expandIds(event['Moduledtl in document'])
     else {
       const samples = property as typeof property & { 'PDF sample value'?: string; 'Source sample value'?: string }

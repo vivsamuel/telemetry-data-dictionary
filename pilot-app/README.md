@@ -4,8 +4,8 @@
 
 - Treat each Word tracking plan's named page or product area as one product area. Workbook tabs are source sections, not product areas.
 - Keep home page event type controls as local filters of the event list; “View all” clears them.
-- Build each event's JSON specification from its workbook classification, page ID, placement, and event property rows. Use `null` for values the source does not supply, and distinguish the specification from an observed trace.
-- Map page impressions to their listed `Moduledtl` IDs, click events to their listed `sid` or named placement group, and resolve module names through the registered module ID. Keep separate rows when an event has multiple placements.
+- Build each event's JSON specification from its workbook classification, page ID, placement, and event property rows. Use a single-space string (`" "`) for values that depend on user action or are not fixed in the source, and distinguish the specification from an observed trace.
+- For module IDs, check both `Moduledtl` and `mi` in the source. Preserve the field name used by the proposal, include its ID in event properties and placements, and show it in the telemetry specification. Map click events to their listed `sid` or named placement group, and resolve module names through the registered module ID. Keep separate rows when an event has multiple placements.
 - Show the event lifecycle as Proposed, Reviewed, Implemented, Validated. Keep a dated change history only when source dates exist; otherwise show “Not recorded”. The stage owners are Vivek Samuel (Proposed), Roopa Penmetsa (Reviewed), the selected plan’s engineering POC (Implemented: Priyanka Gala for Seller Landing Page; Derek Dorr for Resource Centre), and Vivek Samuel (Validated).
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.

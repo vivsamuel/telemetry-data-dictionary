@@ -174,7 +174,8 @@
       "Event ID": "E02",
       "Property": "mi",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Source lists identifier; confirm registered value and requiredness."
+      "Review note": "Source module ID: 147316; confirm Braavos registration and requiredness.",
+      "Source sample value": "147316"
     },
     {
       "Event ID": "E03",
