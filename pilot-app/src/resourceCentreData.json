@@ -3,7 +3,7 @@
   "plan": {
     "Product and URL": "eBay Live Resource Centre | https://www.qa.ebay.com/ebaylive/studio/resources | Production",
     "Business goal": "To understand engagement levels of the sellers",
-    "KPIs": "KPI_1: # of visits for each Resource center article; KPI_2: Clicks on the video module for any Resource center article; KPI_3: Time spent per article per session; KPI_4: Any clicks on the article pages",
+    "KPIs": "# of visits for each Resource center article; Clicks on the video module for any Resource center article; Time spent per article per session; Any clicks on the article pages",
     "Plan ID and version": "Resource_centre_v01",
     "Platforms": "Dweb/Mweb | Android | iOS",
     "Owners": "Product: Jackie Tsui, Marco Chan | Analytics: Kartikaya Purohit, Vivek Samuel | Engineering: Derek Dorr",

@@ -2,8 +2,8 @@
   "sourceWorkbook": "pre-stream-item-card-tracking-plan.xlsx",
   "plan": {
     "Product and URL": "eBay Live Pre-stream Item Card | URL not recorded | Android, iOS, dWeb/mWeb/Webview proposed",
-    "Business goal": "Measure engagement with the pre-stream item cards and network test actions.",
-    "KPIs": "Not recorded in source proposal",
+    "Business goal": "Help sellers promote upcoming events and improve connection readiness before going live",
+    "KPIs": "Share rate %; Calendar add rate %; Connection test adoption %",
     "Plan ID and version": "Ebaylive_pre_stream_item_card_v0.1",
     "Platforms": "dWeb | mWeb | Android | iOS Webview",
     "Owners": "Product: Akash Miharia | Analytics: Namita Sharma, Anirudha Patil, Vivek Samuel | Engineering: Brian Ganninger, Pritesh Vadhiya, Jacob Davis Cherussery | Program: Adrian Rose",

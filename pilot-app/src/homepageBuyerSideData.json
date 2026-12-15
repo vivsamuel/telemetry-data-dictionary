@@ -2,8 +2,8 @@
   "sourceWorkbook": "ebay-live-homepage-buyer-side-tracking-plan.xlsx",
   "plan": {
     "Product and URL": "eBay Live Homepage Analytics BuyerSide | https://www.ebay.com/ebaylive",
-    "Business goal": "Not recorded in source proposal",
-    "KPIs": "Not recorded in source proposal",
+    "Business goal": "Help buyers discover relevant eBay Live events and convert that discovery into engaged viewing, purchases, and repeat visits",
+    "KPIs": "Event discovery CTR; Quality-view conversion; Repeat engagement",
     "Plan ID and version": "Ebaylive_homepage_analytics_buyerside_v01",
     "Platforms": "Web | mWeb | Webview",
     "Owners": "Product: Isha Shaban | Analytics: Prakriti Rastogi, Kartikaya Purohit, Vivek Samuel | Engineering: Julio Nobrega Netto | Program: Ravneet Brar",

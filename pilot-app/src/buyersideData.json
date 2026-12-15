@@ -2,8 +2,8 @@
   "sourceWorkbook": "instream-analytics-buyerside-tracking-plan.xlsx",
   "plan": {
     "Product and URL": "eBay Live In-stream Analytics BuyerSide | https://www.ebay.com/ebaylive/events/lKvP4GoEmbP5YjMO/stream",
-    "Business goal": "Not recorded in source proposal",
-    "KPIs": "Not recorded in source proposal",
+    "Business goal": "Increase buyer engagement during Live streams and convert viewing into bidding, purchases, and seller relationships",
+    "KPIs": "Watch duration; Interaction rate; % of viewers engaging thru follows, hearts or polls; Bid participation; Purchase conversion",
     "Plan ID and version": "Ebaylive_instream_analytics_buyerside_v01",
     "Platforms": "Web | mWeb | Webview",
     "Owners": "Product: Roy He | Analytics: Sophie Qian, Kartikaya Purohit, Vivek Samuel | Engineering: Prabhu Bose | Program: Ritu Kalro",
