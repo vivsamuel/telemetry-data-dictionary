@@ -20,8 +20,9 @@ export const propertyRecords: PropertyRecord[] = [
   { name:'error_id', definition:'Standardized identifier for an error or info message.', type:'String', values:'e.g., E1001 (invalid input), E2003 (coupon required)', required:false, owner:'UX Instrumentation', status:'Active' },
   { name:'experiment_id', definition:'Unique identifier for an experiment.', type:'String', values:'e.g., exp_4687', required:false, owner:'Experimentation Analytics', status:'Deprecated' },
 ]
-export type PlanRecord = { name: string; area: string; events: number; owner: string; version: string; date: string; status: string }
+export type PlanRecord = { name: string; area: string; events: number; owner: string; version: string; date: string; status: string; kpis?: string[] }
 export const planRecords: PlanRecord[] = [
+  { name:'Stream Raid', area:'eBay Live', events:13, owner:'AD', version:'v0.1', date:'Not recorded', status:'Approved', kpis:['60-second live continuation','Adoption rate %','5-minute live continuation','Destination quality viewer rate','GMV / Viewer x show'] },
   { name:'Create Listing Flow', area:'Listings', events:18, owner:'VS', version:'v2.3', date:'Sep 29, 2026', status:'In Review' },
   { name:'Seller Onboarding', area:'Seller Growth', events:12, owner:'AN', version:'v1.4', date:'Sep 26, 2026', status:'Approved' },
   { name:'Listing Publishing', area:'Listings', events:14, owner:'RM', version:'v3.0', date:'Sep 24, 2026', status:'Draft' },

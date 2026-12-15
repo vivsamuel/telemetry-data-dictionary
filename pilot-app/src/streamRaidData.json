@@ -3,7 +3,7 @@
   "plan": {
     "Product and URL": "eBay Live Stream Raid | URL not recorded",
     "Business goal": "Retain viewers within eBay Live when a stream ends, while enabling seller-led discovery and community building",
-    "KPIs": "Seller adoption: Sellers completing ≥1 successful raid ÷ eligible sellers with access.; Viewer transfer rate: Raid-attributed arrivals ÷ raid countdown impressions.; Destination retention: % of raid arrivals still watching the receiving stream after 5 minutes.; Quality-view conversion: % of raid arrivals becoming quality viewers in the receiving stream.",
+    "KPIs": "60-second live continuation; Adoption rate %; 5-minute live continuation; Destination quality viewer rate; GMV / Viewer x show",
     "Plan ID and version": "Ebaylive_stream_raid_v0.1",
     "Platforms": "dWeb | mWeb | Android | iOS Webview",
     "Owners": "Product: Amy Dyckman | Analytics: Sarvesh Pathak, Vivek Samuel | Engineering: Brian Ganninger, Abhishek Bais, Pritesh Vadhiya | Program: Not recorded",
