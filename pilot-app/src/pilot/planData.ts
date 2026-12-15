@@ -6,8 +6,9 @@ import streamRaidData from '../streamRaidData.json'
 import expressListingsData from '../expressListingsData.json'
 import expressListingsPresetsData from '../expressListingsPresetsData.json'
 import biddingTierChangesData from '../biddingTierChangesData.json'
+import buyersideData from '../buyersideData.json'
 
-export const trackingPlanDatasets = [sellerData, resourceCentreData, preStreamItemCardData, streamRaidData, expressListingsData, biddingTierChangesData, expressListingsPresetsData]
+export const trackingPlanDatasets = [sellerData, resourceCentreData, preStreamItemCardData, streamRaidData, expressListingsData, biddingTierChangesData, expressListingsPresetsData, buyersideData]
 export type TrackingDataset = (typeof trackingPlanDatasets)[number]
 
 const storageKey = 'telemetry-data-dictionary-active-plan'
@@ -18,6 +19,7 @@ export function getPlanId(dataset: TrackingDataset) {
 
 export function getPlanName(dataset: TrackingDataset) {
   const product = dataset.plan['Product and URL'].split('|')[0].trim()
+  if (/buyerside/i.test(product)) return 'In-stream Analytics BuyerSide'
   if (/resource centre/i.test(product)) return 'Resource Centre'
   if (/pre-stream item card/i.test(product)) return 'Pre-stream Item Card'
   if (/stream raid/i.test(product)) return 'Stream Raid'

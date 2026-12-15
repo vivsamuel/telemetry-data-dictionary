@@ -1,0 +1,519 @@
+{
+  "sourceWorkbook": "instream-analytics-buyerside-tracking-plan.xlsx",
+  "plan": {
+    "Product and URL": "eBay Live In-stream Analytics BuyerSide | https://www.ebay.com/ebaylive/events/lKvP4GoEmbP5YjMO/stream",
+    "Business goal": "Not recorded in source proposal",
+    "KPIs": "Not recorded in source proposal",
+    "Plan ID and version": "Ebaylive_instream_analytics_buyerside_v01",
+    "Platforms": "Web | mWeb | Webview",
+    "Owners": "Product: Roy He | Analytics: Sophie Qian, Kartikaya Purohit, Vivek Samuel | Engineering: Prabhu Bose | Program: Ritu Kalro",
+    "Telemetry Review": "Tracking platform governance review to confirm",
+    "Source document": "Instream Analytics_BuyerSide_Tracking Proposal.docx",
+    "Status": "Approved"
+  },
+  "events": [
+    {
+      "ID": "E01",
+      "Event key (proposed)": "buyer_stream_view",
+      "Trigger": "When the buyer lands on this in-stream event viewing page",
+      "Family / action / kind": "LIVECOMM / CLIENT_PAGE_VIEW",
+      "cp": "4236454",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source marks Validated; no event key, event property value is LIVE, observed trace, or implementation state is supplied."
+    },
+    {
+      "ID": "E02",
+      "Event key (proposed)": "follow_click",
+      "Trigger": "When user clicks on “Follow”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4236454.m164466.l66310",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Engineering POC: Prabhu Bose. Source casing: Onboardingflow. No observed trace attached."
+    },
+    {
+      "ID": "E03",
+      "Event key (proposed)": "seller_store_click",
+      "Trigger": "When user clicks on “Seller store”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4236454.m164466.l165510",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Engineering POC: Prabhu Bose. No observed trace attached."
+    },
+    {
+      "ID": "E04",
+      "Event key (proposed)": "item_title_click",
+      "Trigger": "When user clicks on “Item title”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4236454.m3720.l1123",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Engineering POC: Prabhu Bose. No observed trace attached."
+    },
+    {
+      "ID": "E05",
+      "Event key (proposed)": "items_click",
+      "Trigger": "When user clicks on “Items” to see the item line up",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4236454.m3720.l186138",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Engineering POC: Prabhu Bose. No observed trace attached."
+    },
+    {
+      "ID": "E06",
+      "Event key (proposed)": "wallet_click",
+      "Trigger": "When user clicks on “Wallet”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Source says not recorded in event tracer; sid is empty. Engineering POC: Prabhu Bose."
+    },
+    {
+      "ID": "E07",
+      "Event key (proposed)": "poll_click",
+      "Trigger": "When user clicks on “Poll”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4236454.m3720.l202463",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Engineering POC: Prabhu Bose. No observed trace attached."
+    },
+    {
+      "ID": "E08",
+      "Event key (proposed)": "more_click",
+      "Trigger": "When user clicks on “More”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4236454.m3720.l211248",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Engineering POC: Prabhu Bose. No observed trace attached."
+    },
+    {
+      "ID": "E09",
+      "Event key (proposed)": "heart_click",
+      "Trigger": "When user clicks on “Heart button” on live stream",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4667846.l202356",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Source uses page ID 4667846 in sid, unlike the main page ID 4236454. Confirm. Engineering POC: Prabhu Bose."
+    },
+    {
+      "ID": "E10",
+      "Event key (proposed)": "max_bid_click",
+      "Trigger": "When user clicks on “Max bid”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4236454.m3720.l186137",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Engineering POC: Prabhu Bose. No observed trace attached."
+    },
+    {
+      "ID": "E11",
+      "Event key (proposed)": "bid_click",
+      "Trigger": "When user clicks on “Bid X$”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4236454.m3720.l2766",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Engineering POC: Prabhu Bose. No observed trace attached."
+    },
+    {
+      "ID": "E12",
+      "Event key (proposed)": "buy_now_click",
+      "Trigger": "When user clicks on “Buy it Now”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4236454.m3720.l149696",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Engineering POC: Prabhu Bose. No observed trace attached."
+    }
+  ],
+  "properties": [
+    {
+      "Property": "onboardingflow",
+      "Type and allowed values": "String; source sample value LIVE",
+      "Required and decision": "Listed on all event rows; confirm requiredness and exact key casing.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "sid",
+      "Type and allowed values": "String; registered placement identifier",
+      "Required and decision": "Listed for click events; Wallet value is empty. Confirm exact registered values.",
+      "Review state": "Review required"
+    }
+  ],
+  "eventProperties": [
+    {
+      "Event ID": "E01",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value: LIVE. Property casing appears as both onboardingflow and Onboardingflow."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value: LIVE. Property casing appears as both onboardingflow and Onboardingflow."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "sid",
+      "Required state": "Listed for click events; value missing for Wallet",
+      "Review note": "Placement identifier from source; confirm registered IDs. Wallet has empty sid."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value: LIVE. Property casing appears as both onboardingflow and Onboardingflow."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "sid",
+      "Required state": "Listed for click events; value missing for Wallet",
+      "Review note": "Placement identifier from source; confirm registered IDs. Wallet has empty sid."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value: LIVE. Property casing appears as both onboardingflow and Onboardingflow."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "sid",
+      "Required state": "Listed for click events; value missing for Wallet",
+      "Review note": "Placement identifier from source; confirm registered IDs. Wallet has empty sid."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value: LIVE. Property casing appears as both onboardingflow and Onboardingflow."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "sid",
+      "Required state": "Listed for click events; value missing for Wallet",
+      "Review note": "Placement identifier from source; confirm registered IDs. Wallet has empty sid."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value: LIVE. Property casing appears as both onboardingflow and Onboardingflow."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "sid",
+      "Required state": "Listed for click events; value missing for Wallet",
+      "Review note": "Placement identifier from source; confirm registered IDs. Wallet has empty sid."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value: LIVE. Property casing appears as both onboardingflow and Onboardingflow."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "sid",
+      "Required state": "Listed for click events; value missing for Wallet",
+      "Review note": "Placement identifier from source; confirm registered IDs. Wallet has empty sid."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value: LIVE. Property casing appears as both onboardingflow and Onboardingflow."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "sid",
+      "Required state": "Listed for click events; value missing for Wallet",
+      "Review note": "Placement identifier from source; confirm registered IDs. Wallet has empty sid."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value: LIVE. Property casing appears as both onboardingflow and Onboardingflow."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "sid",
+      "Required state": "Listed for click events; value missing for Wallet",
+      "Review note": "Placement identifier from source; confirm registered IDs. Wallet has empty sid."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value: LIVE. Property casing appears as both onboardingflow and Onboardingflow."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "sid",
+      "Required state": "Listed for click events; value missing for Wallet",
+      "Review note": "Placement identifier from source; confirm registered IDs. Wallet has empty sid."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value: LIVE. Property casing appears as both onboardingflow and Onboardingflow."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "sid",
+      "Required state": "Listed for click events; value missing for Wallet",
+      "Review note": "Placement identifier from source; confirm registered IDs. Wallet has empty sid."
+    },
+    {
+      "Event ID": "E12",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value: LIVE. Property casing appears as both onboardingflow and Onboardingflow."
+    },
+    {
+      "Event ID": "E12",
+      "Property": "sid",
+      "Required state": "Listed for click events; value missing for Wallet",
+      "Review note": "Placement identifier from source; confirm registered IDs. Wallet has empty sid."
+    }
+  ],
+  "placements": [
+    {
+      "Placement group": "Follow",
+      "ID source": "sid",
+      "ID": "p4236454.m164466.l66310",
+      "Module name": "Follow placement",
+      "Audience or source note": "Name inferred from trigger; module/link title not supplied in source.",
+      "Document entry": "p4236454.m164466.l66310",
+      "Page ID": "4236454",
+      "Module ID": "164466",
+      "Link ID": "66310"
+    },
+    {
+      "Placement group": "Seller store",
+      "ID source": "sid",
+      "ID": "p4236454.m164466.l165510",
+      "Module name": "Seller store placement",
+      "Audience or source note": "Name inferred from trigger; module/link title not supplied in source.",
+      "Document entry": "p4236454.m164466.l165510",
+      "Page ID": "4236454",
+      "Module ID": "164466",
+      "Link ID": "165510"
+    },
+    {
+      "Placement group": "Item title",
+      "ID source": "sid",
+      "ID": "p4236454.m3720.l1123",
+      "Module name": "Item title placement",
+      "Audience or source note": "Name inferred from trigger; module/link title not supplied in source.",
+      "Document entry": "p4236454.m3720.l1123",
+      "Page ID": "4236454",
+      "Module ID": "3720",
+      "Link ID": "1123"
+    },
+    {
+      "Placement group": "Items",
+      "ID source": "sid",
+      "ID": "p4236454.m3720.l186138",
+      "Module name": "Items placement",
+      "Audience or source note": "Name inferred from trigger; module/link title not supplied in source.",
+      "Document entry": "p4236454.m3720.l186138",
+      "Page ID": "4236454",
+      "Module ID": "3720",
+      "Link ID": "186138"
+    },
+    {
+      "Placement group": "Poll",
+      "ID source": "sid",
+      "ID": "p4236454.m3720.l202463",
+      "Module name": "Poll placement",
+      "Audience or source note": "Name inferred from trigger; module/link title not supplied in source.",
+      "Document entry": "p4236454.m3720.l202463",
+      "Page ID": "4236454",
+      "Module ID": "3720",
+      "Link ID": "202463"
+    },
+    {
+      "Placement group": "More",
+      "ID source": "sid",
+      "ID": "p4236454.m3720.l211248",
+      "Module name": "More placement",
+      "Audience or source note": "Name inferred from trigger; module/link title not supplied in source.",
+      "Document entry": "p4236454.m3720.l211248",
+      "Page ID": "4236454",
+      "Module ID": "3720",
+      "Link ID": "211248"
+    },
+    {
+      "Placement group": "Heart button",
+      "ID source": "sid",
+      "ID": "p4667846.l202356",
+      "Module name": "Heart button placement",
+      "Audience or source note": "Name inferred from trigger; module/link title not supplied in source.",
+      "Document entry": "p4667846.l202356",
+      "Page ID": "4667846",
+      "Link ID": "202356"
+    },
+    {
+      "Placement group": "Max bid",
+      "ID source": "sid",
+      "ID": "p4236454.m3720.l186137",
+      "Module name": "Max bid placement",
+      "Audience or source note": "Name inferred from trigger; module/link title not supplied in source.",
+      "Document entry": "p4236454.m3720.l186137",
+      "Page ID": "4236454",
+      "Module ID": "3720",
+      "Link ID": "186137"
+    },
+    {
+      "Placement group": "Bid X$",
+      "ID source": "sid",
+      "ID": "p4236454.m3720.l2766",
+      "Module name": "Bid X$ placement",
+      "Audience or source note": "Name inferred from trigger; module/link title not supplied in source.",
+      "Document entry": "p4236454.m3720.l2766",
+      "Page ID": "4236454",
+      "Module ID": "3720",
+      "Link ID": "2766"
+    },
+    {
+      "Placement group": "Buy it Now",
+      "ID source": "sid",
+      "ID": "p4236454.m3720.l149696",
+      "Module name": "Buy it Now placement",
+      "Audience or source note": "Name inferred from trigger; module/link title not supplied in source.",
+      "Document entry": "p4236454.m3720.l149696",
+      "Page ID": "4236454",
+      "Module ID": "3720",
+      "Link ID": "149696"
+    }
+  ],
+  "validation": [
+    {
+      "Field": "Event keys",
+      "Document entry": "CJS Name (Action) column is blank for all 12 events.",
+      "Review gap": "Short proposed keys are assigned from triggers; confirm with Analytics and register in CJS."
+    },
+    {
+      "Field": "Validation claims",
+      "Document entry": "11 events marked Validated; Wallet marked Not recorded in event tracer.",
+      "Review gap": "Source provides no observed payload or event tracer exports to substantiate the claims."
+    },
+    {
+      "Field": "Event IDs",
+      "Document entry": "Main page ID 4236454 appears in the page view and most placements; Heart button sid uses page ID 4667846.",
+      "Review gap": "Confirm page and operation IDs, including the Heart button placement."
+    },
+    {
+      "Field": "Properties",
+      "Document entry": "onboardingflow: LIVE and sid listed in click event payloads.",
+      "Review gap": "Confirm requiredness and property key casing; Wallet sid is blank."
+    },
+    {
+      "Field": "Platform coverage",
+      "Document entry": "Source columns mention Web/mWeb/Webview samples.",
+      "Review gap": "Confirm event and property coverage for each platform."
+    },
+    {
+      "Field": "Priority and owner",
+      "Document entry": "All rows show P0 and Engineering POC Prabhu Bose.",
+      "Review gap": "Confirm priority and engineering implementation status."
+    }
+  ],
+  "openQuestions": [
+    {
+      "Decision or gap": "Confirm the 12 proposed event keys and CJS registrations",
+      "Owner": "Analytics and tracking platform",
+      "Document state": "Open",
+      "Next review action": "CJS names are blank in the source proposal."
+    },
+    {
+      "Decision or gap": "Provide event tracer evidence for the 11 rows marked Validated",
+      "Owner": "Engineering and analytics",
+      "Document state": "Evidence not attached",
+      "Next review action": "Attach payloads or trace exports by event and platform."
+    },
+    {
+      "Decision or gap": "Supply and validate the Wallet sid",
+      "Owner": "Engineering",
+      "Document state": "Not recorded in event tracer",
+      "Next review action": "Register the placement and update the event specification."
+    },
+    {
+      "Decision or gap": "Confirm the Heart button page ID 4667846 and its placement",
+      "Owner": "Engineering and analytics",
+      "Document state": "Needs confirmation",
+      "Next review action": "Verify against the intended in-stream page."
+    },
+    {
+      "Decision or gap": "Confirm property key casing and requiredness for onboardingflow and sid",
+      "Owner": "Analytics",
+      "Document state": "Needs confirmation",
+      "Next review action": "Use one canonical event property key and document requirements."
+    },
+    {
+      "Decision or gap": "Complete tracking platform governance review",
+      "Owner": "Product and tracking governance",
+      "Document state": "Action item in source proposal",
+      "Next review action": "Record approval date and signoff evidence."
+    }
+  ]
+}
