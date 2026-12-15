@@ -1,4 +1,5 @@
 import remediationPayloads from './remediationPayloads.json'
+import followSellerCardSwapPayloads from './followSellerCardSwapPayloads.json'
 export type EventRecord = { name: string; description: string; area: string; type: string; status: string; owner: string; date: string; code: string }
 export const eventRecords: EventRecord[] = [
   { name: 'create_listing_click', description: 'User clicks on the “Create Listing” button to start a new listing.', area: 'Create Listings', type: 'Click', status: 'Validated', owner: 'Listing Platform', date: 'Sep 29, 2026', code: 'LP' },
@@ -25,6 +26,7 @@ export type PlanRecord = { name: string; area: string; events: number; owner: st
 export const planRecords: PlanRecord[] = [
   { name:'Bidding Tier UX Changes', area:'eBay Live', events:5, owner:'JM', version:'v0.1', date:'Not recorded', status:'Approved', goal:'Reduce bidding-setup friction and help ineligible buyers become eligible to participate in Live auctions', kpis:['Setup initiation rate: Buyers clicking “Get started” ÷ buyers shown the setup prompt.','Setup completion rate: Buyers completing required bidding details ÷ buyers starting setup.','Eligibility recovery rate: Initially ineligible buyers becoming eligible ÷ initially ineligible buyers.','Post-setup bid conversion: Buyers placing a successful bid after setup ÷ buyers completing setup.'] },
   { name:'Remediation Requirement In-stream_BuyerSide', area:'eBay Live', events:25, owner:'BT', version:'v0.1', date:'Not recorded', status:'Approved', goal:'Not recorded in source proposal', kpis:['Not recorded in source proposal'], payloads:remediationPayloads },
+  { name:'Follow Seller Card Swap_BuyerSide', area:'eBay Live', events:3, owner:'PD', version:'v0.1', date:'Not recorded', status:'In Review', goal:'Not recorded in source proposal', kpis:['Not recorded in source proposal'], payloads:followSellerCardSwapPayloads },
   { name:'Stream Raid', area:'eBay Live', events:13, owner:'AD', version:'v0.1', date:'Not recorded', status:'Approved', goal:'Retain viewers within eBay Live when a stream ends, while enabling seller-led discovery and community building', kpis:['60-second live continuation','Adoption rate %','5-minute live continuation','Destination quality viewer rate','GMV / Viewer x show'] },
   { name:'Create Listing Flow', area:'Listings', events:18, owner:'VS', version:'v2.3', date:'Sep 29, 2026', status:'In Review' },
   { name:'Seller Onboarding', area:'Seller Growth', events:12, owner:'AN', version:'v1.4', date:'Sep 26, 2026', status:'Approved' },

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Seller follow card shown",
+    "eventKey": "follow_seller_card_impression",
+    "trigger": "When the user has a module impression of “Blezsportscards has 8 events coming up”",
+    "payload": "\"eventFamily\":LIVECOMM,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {    \n  “eventId”: “”, \n  “contextNudge”: “lose_bid / won_bid / bought/ watch_time”\n“mi”: \"186159\",]"
+  },
+  {
+    "name": "Follow clicked on seller card",
+    "eventKey": "follow_seller_card_follow_click",
+    "trigger": "When user clicks on “Follow”",
+    "payload": "eventFamily\":LIVECOMM,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    “eventId”: “”, \n    “contextNudge”: “lose_bid / won_bid / bought/  watch_time”    \"Sid\": p4236454.m186159.l211049\n  }"
+  },
+  {
+    "name": "Seller follow card dismissed",
+    "eventKey": "follow_seller_card_dismiss_click",
+    "trigger": "When user clicks on “x” to dismiss the module",
+    "payload": "eventFamily\":,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “eventId”: “”, \n    “contextNudge”: “lose_bid / won_bid / bought/  watch_time”    \"sid\":p4236454.m186159.l211048\n  }"
+  }
+]

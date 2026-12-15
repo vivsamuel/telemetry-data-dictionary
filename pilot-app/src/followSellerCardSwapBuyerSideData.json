@@ -1,0 +1,253 @@
+{
+  "sourceWorkbook": "Follow Seller Card Swap_Tracking Proposal.docx",
+  "plan": {
+    "Product and URL": "eBay Live Follow Seller Card Swap_BuyerSide | URL not recorded",
+    "Business goal": "Not recorded in source proposal",
+    "KPIs": "Not recorded in source proposal",
+    "Plan ID and version": "Ebaylive_follow_seller_card_swap_buyerside_v0.1",
+    "Platforms": "Web | mWeb | Webview",
+    "Owners": "Product: Patrick Del Valle | Analytics: Kartikaya Purohit, Vivek Samuel | Engineering: Sharat Domir, Sahil Mirchandani, Brandon Miller, Maggie Liu, Litianlong Yao | Program: Not recorded",
+    "Telemetry Review": "Tracking platform governance review to confirm",
+    "Source document": "Follow Seller Card Swap_Tracking Proposal.docx",
+    "Status": "In Review"
+  },
+  "events": [
+    {
+      "ID": "E01",
+      "Event key (proposed)": "follow_seller_card_impression",
+      "Display name": "Seller follow card shown",
+      "Trigger": "When the user has a module impression of “Blezsportscards has 8 events coming up”",
+      "Family / action / kind": "LIVECOMM / VIEW",
+      "cp": "",
+      "sid in document": "",
+      "Moduledtl in document": "186159",
+      "Properties in document": "eventId; contextNudge; mi",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Validated as on 11/12 by Vivek Samuel on iOS and android\nModuleId: 186179 CJS Name is blank; validation evidence is not attached. SID/module values need confirmation where noted.",
+      "JSON payload (source)": "\"eventFamily\":LIVECOMM,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {    \n  “eventId”: “”, \n  “contextNudge”: “lose_bid / won_bid / bought/ watch_time”\n“mi”: \"186159\",]"
+    },
+    {
+      "ID": "E02",
+      "Event key (proposed)": "follow_seller_card_follow_click",
+      "Display name": "Follow clicked on seller card",
+      "Trigger": "When user clicks on “Follow”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4236454.m186159.l211049",
+      "Moduledtl in document": "",
+      "Properties in document": "eventId; contextNudge; Sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Validated as on 11/12 by Vivek Samuel on iOS & android\n\nSID: p4236454.m186179.211149 CJS Name is blank; validation evidence is not attached. SID/module values need confirmation where noted.",
+      "JSON payload (source)": "eventFamily\":LIVECOMM,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    “eventId”: “”, \n    “contextNudge”: “lose_bid / won_bid / bought/  watch_time”    \"Sid\": p4236454.m186159.l211049\n  }"
+    },
+    {
+      "ID": "E03",
+      "Event key (proposed)": "follow_seller_card_dismiss_click",
+      "Display name": "Seller follow card dismissed",
+      "Trigger": "When user clicks on “x” to dismiss the module",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4236454.m186159.l211048",
+      "Moduledtl in document": "",
+      "Properties in document": "eventId; contextNudge; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Validated as on 11/12 by Vivek Samuel on iOS & android\n\nSID: p4236454.m186179.211148 CJS Name is blank; validation evidence is not attached. SID/module values need confirmation where noted.",
+      "JSON payload (source)": "eventFamily\":,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “eventId”: “”, \n    “contextNudge”: “lose_bid / won_bid / bought/  watch_time”    \"sid\":p4236454.m186159.l211048\n  }"
+    }
+  ],
+  "properties": [
+    {
+      "Property": "eventId",
+      "Type and allowed values": "String; source sample is blank",
+      "Required and decision": "Listed on all three events; confirm value and requirement.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "contextNudge",
+      "Type and allowed values": "String; lose_bid / won_bid / bought / watch_time",
+      "Required and decision": "Listed on all three events; confirm exact allowed values and source spacing.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "mi",
+      "Type and allowed values": "String; source sample 186159; note lists ModuleId 186179",
+      "Required and decision": "Required for module impression; confirm Braavos registration and reconcile IDs.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "Sid / sid",
+      "Type and allowed values": "String; source values differ between payload and note",
+      "Required and decision": "Listed on click events; confirm casing and reconcile placement IDs.",
+      "Review state": "Review required"
+    }
+  ],
+  "eventProperties": [
+    {
+      "Event ID": "E01",
+      "Property": "eventId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value is blank for eventId; contextNudge has the source values lose_bid, won_bid, bought, watch_time."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "contextNudge",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value is blank for eventId; contextNudge has the source values lose_bid, won_bid, bought, watch_time."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "mi",
+      "Required state": "Required for module impression",
+      "Review note": "Payload lists 186159; source note also lists ModuleId 186179."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "eventId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value is blank for eventId; contextNudge has the source values lose_bid, won_bid, bought, watch_time."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "contextNudge",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value is blank for eventId; contextNudge has the source values lose_bid, won_bid, bought, watch_time."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "Sid",
+      "Required state": "Listed for click",
+      "Review note": "Payload placement differs from the separate SID note; confirm the registered value."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "eventId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value is blank for eventId; contextNudge has the source values lose_bid, won_bid, bought, watch_time."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "contextNudge",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value is blank for eventId; contextNudge has the source values lose_bid, won_bid, bought, watch_time."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "sid",
+      "Required state": "Listed for click",
+      "Review note": "Payload placement differs from the separate SID note; confirm the registered value."
+    }
+  ],
+  "placements": [
+    {
+      "Placement group": "Seller follow card impression",
+      "ID source": "mi",
+      "ID": "186159",
+      "Module name": "Seller follow card",
+      "Audience or source note": "Payload mi value; source note separately lists ModuleId 186179.",
+      "Document entry": "186159",
+      "Page ID": "",
+      "Module ID": "186159",
+      "Link ID": ""
+    },
+    {
+      "Placement group": "Seller follow card module note",
+      "ID source": "Moduledtl",
+      "ID": "186179",
+      "Module name": "Not recorded",
+      "Audience or source note": "ModuleId listed in source note; reconcile with payload mi 186159.",
+      "Document entry": "186179",
+      "Page ID": "",
+      "Module ID": "186179",
+      "Link ID": ""
+    },
+    {
+      "Placement group": "Follow seller card click",
+      "ID source": "sid",
+      "ID": "p4236454.m186159.l211049",
+      "Module name": "Follow seller card",
+      "Audience or source note": "SID in payload; separate note lists p4236454.m186179.211149.",
+      "Document entry": "p4236454.m186159.l211049",
+      "Page ID": "4236454",
+      "Module ID": "186159",
+      "Link ID": "211049"
+    },
+    {
+      "Placement group": "Follow click SID note",
+      "ID source": "sid",
+      "ID": "p4236454.m186179.211149",
+      "Module name": "Not recorded",
+      "Audience or source note": "Separate SID note, format differs from payload.",
+      "Document entry": "p4236454.m186179.211149",
+      "Page ID": "4236454",
+      "Module ID": "186179",
+      "Link ID": "211149"
+    },
+    {
+      "Placement group": "Dismiss seller card click",
+      "ID source": "sid",
+      "ID": "p4236454.m186159.l211048",
+      "Module name": "Follow seller card",
+      "Audience or source note": "SID in payload; separate note lists p4236454.m186179.211148.",
+      "Document entry": "p4236454.m186159.l211048",
+      "Page ID": "4236454",
+      "Module ID": "186159",
+      "Link ID": "211048"
+    },
+    {
+      "Placement group": "Dismiss click SID note",
+      "ID source": "sid",
+      "ID": "p4236454.m186179.211148",
+      "Module name": "Not recorded",
+      "Audience or source note": "Separate SID note, format differs from payload.",
+      "Document entry": "p4236454.m186179.211148",
+      "Page ID": "4236454",
+      "Module ID": "186179",
+      "Link ID": "211148"
+    }
+  ],
+  "validation": [],
+  "openQuestions": [
+    {
+      "Decision or gap": "Confirm eventId values and CJS names for all three events",
+      "Owner": "Product, analytics, tracking platform",
+      "Document state": "Open",
+      "Next review action": "CJS Name (Action) cells are blank and eventId values are empty."
+    },
+    {
+      "Decision or gap": "Reconcile module ID 186159 with ModuleId 186179",
+      "Owner": "Engineering and analytics",
+      "Document state": "Open",
+      "Next review action": "Payload mi differs from the module ID in the source note."
+    },
+    {
+      "Decision or gap": "Reconcile click SIDs in payloads with separate SID notes",
+      "Owner": "Engineering and analytics",
+      "Document state": "Open",
+      "Next review action": "The payload and note use different module IDs and the note format omits .l."
+    },
+    {
+      "Decision or gap": "Confirm page ID / operation ID for events",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "Page ID is blank for impression and left as tracer-resolved for clicks."
+    },
+    {
+      "Decision or gap": "Confirm business goal and KPIs",
+      "Owner": "Product and analytics",
+      "Document state": "Not recorded",
+      "Next review action": "The source proposal does not specify them."
+    },
+    {
+      "Decision or gap": "Complete product and governance review",
+      "Owner": "Product, domain analyst, tracking platform",
+      "Document state": "Open",
+      "Next review action": "Source action items request review and registration."
+    }
+  ]
+}
