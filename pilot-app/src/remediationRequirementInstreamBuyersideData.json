@@ -1,0 +1,1004 @@
+{
+  "sourceWorkbook": "Remediation Requirement_In stream Tracking Proposal.docx",
+  "plan": {
+    "Product and URL": "eBay Live Remediation Requirement In-stream_BuyerSide | URL not recorded",
+    "Business goal": "Not recorded in source proposal",
+    "KPIs": "Not recorded in source proposal",
+    "Plan ID and version": "Ebaylive_remediation_requirement_instream_buyerside_v0.1",
+    "Platforms": "Web | Native | iOS | Android",
+    "Owners": "Product: Ben Tang | Analytics: Kartikaya Purohit, Vivek Samuel | Engineering: Richard Mariadass, Mark Ma | Program: Not recorded",
+    "Telemetry Review": "Tracking platform governance review to confirm",
+    "Source document": "Remediation Requirement_In stream Tracking Proposal.docx",
+    "Status": "In Review"
+  },
+  "events": [
+    {
+      "ID": "E01",
+      "Event key (proposed)": "remediation_in_stream_01",
+      "Trigger": "Module impression: “Payment not processed”",
+      "Family / action / kind": "Not recorded / VIEW",
+      "cp": "4653479",
+      "sid in document": "",
+      "Moduledtl in document": "173959",
+      "Properties in document": "mi",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Web page ID: 4653479; native page ID: 4691310. Source requires mi registration in Braavos."
+    },
+    {
+      "ID": "E02",
+      "Event key (proposed)": "remediation_in_stream_02",
+      "Trigger": "Click: “Go to checkout” from the payment failure drawer",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "p4236454.m173959.l192702",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingFlow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Source clickId: 206748. Source uses onboardingFlow casing."
+    },
+    {
+      "ID": "E03",
+      "Event key (proposed)": "remediation_in_stream_03",
+      "Trigger": "Click outside the payment failure drawer to dismiss it",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "p4236454.m173959.l208669",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingFlow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "ID": "E04",
+      "Event key (proposed)": "remediation_in_stream_04",
+      "Trigger": "Module impression: “Don’t miss out!” to bid",
+      "Family / action / kind": "Not recorded / VIEW",
+      "cp": "4236454",
+      "sid in document": "",
+      "Moduledtl in document": "184363",
+      "Properties in document": "errorMessageId; mi",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "errorMessageId: remediation_in_stream_bid_block. Source requires mi registration in Braavos."
+    },
+    {
+      "ID": "E05",
+      "Event key (proposed)": "remediation_in_stream_05",
+      "Trigger": "Click: “Ineligible to bid”",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "p4236454.m183519.l207550",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Two alternative SIDs are listed: p4236454.m183519.l207550 (forbidden) and p4236454.m183519.l207690 (verification needed). Confirm which applies."
+    },
+    {
+      "ID": "E06",
+      "Event key (proposed)": "remediation_in_stream_06",
+      "Trigger": "Click: “Go to checkout” link in the bid remediation module",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "p4236454.m184363.l208665",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "ID": "E07",
+      "Event key (proposed)": "remediation_in_stream_07",
+      "Trigger": "Click: “x” to dismiss the “Don’t miss out” module",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "p4236454.m184363.l208668",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "ID": "E08",
+      "Event key (proposed)": "remediation_in_stream_08",
+      "Trigger": "Checkout page view after clicking “Go to checkout”",
+      "Family / action / kind": "Not recorded / CLIENT_PAGE_VIEW",
+      "cp": "4492867",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingFlow",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel."
+    },
+    {
+      "ID": "E09",
+      "Event key (proposed)": "remediation_in_stream_09",
+      "Trigger": "Click: “Confirm and Pay”",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4492867",
+      "sid in document": "p4492867.m4290.l64378",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel."
+    },
+    {
+      "ID": "E10",
+      "Event key (proposed)": "remediation_in_stream_10",
+      "Trigger": "Click: “<” to dismiss the checkout page",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4492867",
+      "sid in document": "p4492867.m187580.l186961",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel."
+    },
+    {
+      "ID": "E11",
+      "Event key (proposed)": "remediation_in_stream_11",
+      "Trigger": "Module impression: “Finish Paying”",
+      "Family / action / kind": "Not recorded / VIEW",
+      "cp": "4236454",
+      "sid in document": "",
+      "Moduledtl in document": "184363",
+      "Properties in document": "errorMessageId; mi",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. errorMessageId: stricter_consequences_fair_warning_payable. Source requires mi registration in Braavos."
+    },
+    {
+      "ID": "E12",
+      "Event key (proposed)": "remediation_in_stream_12",
+      "Trigger": "Click: “x” to dismiss the “Finish Paying” module",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "p4236454.m184363.l208668",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "ID": "E13",
+      "Event key (proposed)": "remediation_in_stream_13",
+      "Trigger": "Module impression: “Warning”",
+      "Family / action / kind": "Not recorded / VIEW",
+      "cp": "4236454",
+      "sid in document": "",
+      "Moduledtl in document": "184363",
+      "Properties in document": "errorMessageId; mi",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. errorMessageId: stricter_consequences_fair_warning_not_payable. Source requires mi registration in Braavos."
+    },
+    {
+      "ID": "E14",
+      "Event key (proposed)": "remediation_in_stream_14",
+      "Trigger": "Click: “Learn more” in the warning module",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "p4236454.m184363.l208667",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "ID": "E15",
+      "Event key (proposed)": "remediation_in_stream_15",
+      "Trigger": "Click: “Need help” in the warning module (may replace “Learn more”)",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "p4236454.m184363.l208666",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "ID": "E16",
+      "Event key (proposed)": "remediation_in_stream_16",
+      "Trigger": "Click: “x” to dismiss the warning module",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "p4236454.m184363.l208668",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "ID": "E17",
+      "Event key (proposed)": "remediation_in_stream_17",
+      "Trigger": "Module impression: “Seller has cancelled your unpaid item” when buyer cannot fix or pay for UPI",
+      "Family / action / kind": "Not recorded / VIEW",
+      "cp": "4236454",
+      "sid in document": "",
+      "Moduledtl in document": "184363",
+      "Properties in document": "errorMessageId; mi",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. errorMessageId: remediation_seller_cancelled_upi_reason. Source requires mi registration in Braavos."
+    },
+    {
+      "ID": "E18",
+      "Event key (proposed)": "remediation_in_stream_18",
+      "Trigger": "Module impression: “You can’t bid right now” for buyers with 2+ UPIs who cannot bid for X days",
+      "Family / action / kind": "Not recorded / VIEW",
+      "cp": "4236454",
+      "sid in document": "",
+      "Moduledtl in document": "184363",
+      "Properties in document": "errorMessageId; mi",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "errorMessageId: stricter_consequences_bid_block. Source requires mi registration in Braavos."
+    },
+    {
+      "ID": "E19",
+      "Event key (proposed)": "remediation_in_stream_19",
+      "Trigger": "Click: “x” to dismiss the “You can’t bid right now” module",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "p4236454.m184363.l208668",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "ID": "E20",
+      "Event key (proposed)": "remediation_in_stream_20",
+      "Trigger": "Module impression: “You can’t bid” for buyers with 2+ UPIs who cannot bid for X days",
+      "Family / action / kind": "Not recorded / VIEW",
+      "cp": "4236454",
+      "sid in document": "",
+      "Moduledtl in document": "184363",
+      "Properties in document": "errorMessageId; mi",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "errorMessageId: worst_offender_bid_block. Source requires mi registration in Braavos."
+    },
+    {
+      "ID": "E21",
+      "Event key (proposed)": "remediation_in_stream_21",
+      "Trigger": "Click: “x” to dismiss the “You can’t bid” module (worst offender block)",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "p4236454.m184363.l208668",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "ID": "E22",
+      "Event key (proposed)": "remediation_in_stream_22",
+      "Trigger": "Module impression: “You can’t bid” for multi-account block",
+      "Family / action / kind": "Not recorded / VIEW",
+      "cp": "4236454",
+      "sid in document": "",
+      "Moduledtl in document": "184363",
+      "Properties in document": "errorMessageId; mi",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. errorMessageId: multi_account_block. Source requires mi registration in Braavos."
+    },
+    {
+      "ID": "E23",
+      "Event key (proposed)": "remediation_in_stream_23",
+      "Trigger": "Click: “x” to dismiss the “You can’t bid” module (multi-account block)",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "p4236454.m184363.l208668",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "ID": "E24",
+      "Event key (proposed)": "remediation_in_stream_24",
+      "Trigger": "Module impression: “Account flagged” for post-bid block awareness",
+      "Family / action / kind": "Not recorded / VIEW",
+      "cp": "4236454",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "errorMessageId; mi",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. errorMessageId: upi_policy_notice_missed_other_msgs. Source mi value is blank and needs confirmation."
+    },
+    {
+      "ID": "E25",
+      "Event key (proposed)": "remediation_in_stream_25",
+      "Trigger": "Click: “x” to dismiss the “Account flagged” module",
+      "Family / action / kind": "Not recorded / ACTN / CLICK",
+      "cp": "4236454",
+      "sid in document": "TBD",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingflow; sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0. Source SID is TBD."
+    }
+  ],
+  "properties": [
+    {
+      "Property": "mi",
+      "Type and allowed values": "String; module identifier",
+      "Required and decision": "Required for module impressions; source values include 173959 and 184363. Confirm Braavos registration.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "errorMessageId",
+      "Type and allowed values": "String; source values vary by message",
+      "Required and decision": "Source supplies message identifiers for remediation modules.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "onboardingFlow / onboardingflow",
+      "Type and allowed values": "String; source sample value LIVE",
+      "Required and decision": "Confirm exact key casing; both forms appear in the source.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "sid",
+      "Type and allowed values": "String; registered placement identifier",
+      "Required and decision": "Required for applicable clicks; confirm ambiguous alternatives and TBD value.",
+      "Review state": "Review required"
+    }
+  ],
+  "eventProperties": [
+    {
+      "Event ID": "E01",
+      "Property": "mi",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. Web page ID: 4653479; native page ID: 4691310. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "onboardingFlow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. Source clickId: 206748. Source uses onboardingFlow casing."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. Source clickId: 206748. Source uses onboardingFlow casing."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "onboardingFlow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "errorMessageId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "errorMessageId: remediation_in_stream_bid_block. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "mi",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "errorMessageId: remediation_in_stream_bid_block. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Two alternative SIDs are listed: forbidden and verification needed. Confirm which applies."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Two alternative SIDs are listed: forbidden and verification needed. Confirm which applies."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "onboardingFlow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "errorMessageId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. errorMessageId: stricter_consequences_fair_warning_payable. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "mi",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. errorMessageId: stricter_consequences_fair_warning_payable. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E12",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E12",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E13",
+      "Property": "errorMessageId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. errorMessageId: stricter_consequences_fair_warning_not_payable. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E13",
+      "Property": "mi",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. errorMessageId: stricter_consequences_fair_warning_not_payable. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E14",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E14",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E15",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E15",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E16",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E16",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E17",
+      "Property": "errorMessageId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. errorMessageId: remediation_seller_cancelled_upi_reason. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E17",
+      "Property": "mi",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. errorMessageId: remediation_seller_cancelled_upi_reason. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E18",
+      "Property": "errorMessageId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "errorMessageId: stricter_consequences_bid_block. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E18",
+      "Property": "mi",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "errorMessageId: stricter_consequences_bid_block. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E19",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E19",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E20",
+      "Property": "errorMessageId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "errorMessageId: worst_offender_bid_block. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E20",
+      "Property": "mi",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "errorMessageId: worst_offender_bid_block. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E21",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E21",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E22",
+      "Property": "errorMessageId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. errorMessageId: multi_account_block. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E22",
+      "Property": "mi",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. errorMessageId: multi_account_block. Source requires mi registration in Braavos."
+    },
+    {
+      "Event ID": "E23",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E23",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+    },
+    {
+      "Event ID": "E24",
+      "Property": "errorMessageId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. errorMessageId: upi_policy_notice_missed_other_msgs. Source mi value is blank and needs confirmation."
+    },
+    {
+      "Event ID": "E24",
+      "Property": "mi",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. errorMessageId: upi_policy_notice_missed_other_msgs. Source mi value is blank and needs confirmation."
+    },
+    {
+      "Event ID": "E25",
+      "Property": "onboardingflow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. Source SID is TBD."
+    },
+    {
+      "Event ID": "E25",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Priority P0. Source SID is TBD."
+    }
+  ],
+  "placements": [
+    {
+      "Placement group": "Module impression: “Payment not processed”",
+      "ID source": "mi",
+      "ID": "173959",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module impression; source requires Braavos registration.",
+      "Document entry": "173959",
+      "Page ID": "4653479",
+      "Module ID": "173959",
+      "Link ID": ""
+    },
+    {
+      "Placement group": "Click: “Go to checkout” from the payment failure drawer",
+      "ID source": "sid",
+      "ID": "p4236454.m173959.l192702",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4236454.m173959.l192702",
+      "Page ID": "4236454",
+      "Module ID": "173959",
+      "Link ID": "192702"
+    },
+    {
+      "Placement group": "Click outside the payment failure drawer to dismiss it",
+      "ID source": "sid",
+      "ID": "p4236454.m173959.l208669",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4236454.m173959.l208669",
+      "Page ID": "4236454",
+      "Module ID": "173959",
+      "Link ID": "208669"
+    },
+    {
+      "Placement group": "Module impression: “Don’t miss out!” to bid",
+      "ID source": "mi",
+      "ID": "184363",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module impression; source requires Braavos registration.",
+      "Document entry": "184363",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": ""
+    },
+    {
+      "Placement group": "Click: “Ineligible to bid”",
+      "ID source": "sid",
+      "ID": "p4236454.m183519.l207550 (forbidden)",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4236454.m183519.l207550 (forbidden)",
+      "Page ID": "4236454",
+      "Module ID": "183519",
+      "Link ID": "207550 (forbidden)"
+    },
+    {
+      "Placement group": "Click: “Ineligible to bid”",
+      "ID source": "sid",
+      "ID": "p4236454.m183519.l207690 (verification needed)",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4236454.m183519.l207690 (verification needed)",
+      "Page ID": "4236454",
+      "Module ID": "183519",
+      "Link ID": "207690 (verification needed)"
+    },
+    {
+      "Placement group": "Click: “Go to checkout” link in the bid remediation module",
+      "ID source": "sid",
+      "ID": "p4236454.m184363.l208665",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4236454.m184363.l208665",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": "208665"
+    },
+    {
+      "Placement group": "Click: “x” to dismiss the “Don’t miss out” module",
+      "ID source": "sid",
+      "ID": "p4236454.m184363.l208668",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4236454.m184363.l208668",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": "208668"
+    },
+    {
+      "Placement group": "Click: “Confirm and Pay”",
+      "ID source": "sid",
+      "ID": "p4492867.m4290.l64378",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4492867.m4290.l64378",
+      "Page ID": "4492867",
+      "Module ID": "4290",
+      "Link ID": "64378"
+    },
+    {
+      "Placement group": "Click: “<” to dismiss the checkout page",
+      "ID source": "sid",
+      "ID": "p4492867.m187580.l186961",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4492867.m187580.l186961",
+      "Page ID": "4492867",
+      "Module ID": "187580",
+      "Link ID": "186961"
+    },
+    {
+      "Placement group": "Module impression: “Finish Paying”",
+      "ID source": "mi",
+      "ID": "184363",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module impression; source requires Braavos registration.",
+      "Document entry": "184363",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": ""
+    },
+    {
+      "Placement group": "Click: “x” to dismiss the “Finish Paying” module",
+      "ID source": "sid",
+      "ID": "p4236454.m184363.l208668",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4236454.m184363.l208668",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": "208668"
+    },
+    {
+      "Placement group": "Module impression: “Warning”",
+      "ID source": "mi",
+      "ID": "184363",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module impression; source requires Braavos registration.",
+      "Document entry": "184363",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": ""
+    },
+    {
+      "Placement group": "Click: “Learn more” in the warning module",
+      "ID source": "sid",
+      "ID": "p4236454.m184363.l208667",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4236454.m184363.l208667",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": "208667"
+    },
+    {
+      "Placement group": "Click: “Need help” in the warning module (may replace “Learn more”)",
+      "ID source": "sid",
+      "ID": "p4236454.m184363.l208666",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4236454.m184363.l208666",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": "208666"
+    },
+    {
+      "Placement group": "Click: “x” to dismiss the warning module",
+      "ID source": "sid",
+      "ID": "p4236454.m184363.l208668",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4236454.m184363.l208668",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": "208668"
+    },
+    {
+      "Placement group": "Module impression: “Seller has cancelled your unpaid item” when buyer cannot fix or pay for UPI",
+      "ID source": "mi",
+      "ID": "184363",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module impression; source requires Braavos registration.",
+      "Document entry": "184363",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": ""
+    },
+    {
+      "Placement group": "Module impression: “You can’t bid right now” for buyers with 2+ UPIs who cannot bid for X days",
+      "ID source": "mi",
+      "ID": "184363",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module impression; source requires Braavos registration.",
+      "Document entry": "184363",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": ""
+    },
+    {
+      "Placement group": "Click: “x” to dismiss the “You can’t bid right now” module",
+      "ID source": "sid",
+      "ID": "p4236454.m184363.l208668",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4236454.m184363.l208668",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": "208668"
+    },
+    {
+      "Placement group": "Module impression: “You can’t bid” for buyers with 2+ UPIs who cannot bid for X days",
+      "ID source": "mi",
+      "ID": "184363",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module impression; source requires Braavos registration.",
+      "Document entry": "184363",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": ""
+    },
+    {
+      "Placement group": "Click: “x” to dismiss the “You can’t bid” module (worst offender block)",
+      "ID source": "sid",
+      "ID": "p4236454.m184363.l208668",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4236454.m184363.l208668",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": "208668"
+    },
+    {
+      "Placement group": "Module impression: “You can’t bid” for multi-account block",
+      "ID source": "mi",
+      "ID": "184363",
+      "Module name": "Not recorded",
+      "Audience or source note": "Module impression; source requires Braavos registration.",
+      "Document entry": "184363",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": ""
+    },
+    {
+      "Placement group": "Click: “x” to dismiss the “You can’t bid” module (multi-account block)",
+      "ID source": "sid",
+      "ID": "p4236454.m184363.l208668",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "p4236454.m184363.l208668",
+      "Page ID": "4236454",
+      "Module ID": "184363",
+      "Link ID": "208668"
+    },
+    {
+      "Placement group": "Click: “x” to dismiss the “Account flagged” module",
+      "ID source": "sid",
+      "ID": "TBD",
+      "Module name": "Not recorded",
+      "Audience or source note": "Click placement from the source proposal; confirm registration.",
+      "Document entry": "TBD",
+      "Page ID": "4236454",
+      "Module ID": "",
+      "Link ID": ""
+    },
+    {
+      "Placement group": "Click: “Ineligible to bid”",
+      "ID source": "sid",
+      "ID": "p4236454.m183519.l207690",
+      "Module name": "Ineligible to bid placement (verification needed)",
+      "Audience or source note": "Alternative SID listed for the verification-needed case; confirm which placement applies.",
+      "Document entry": "p4236454.m183519.l207690",
+      "Page ID": "4236454",
+      "Module ID": "183519",
+      "Link ID": "207690"
+    }
+  ],
+  "validation": [],
+  "openQuestions": [
+    {
+      "Decision or gap": "Confirm CJS names and event registrations for all proposed events",
+      "Owner": "Analytics and tracking platform",
+      "Document state": "Open",
+      "Next review action": "CJS Name (Action) cells are blank in the source."
+    },
+    {
+      "Decision or gap": "Confirm mi values are registered in Braavos",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "Source calls out mandatory module registration."
+    },
+    {
+      "Decision or gap": "Resolve two alternative SIDs for “Ineligible to bid”",
+      "Owner": "Engineering and analytics",
+      "Document state": "Open",
+      "Next review action": "Confirm forbidden versus verification-needed placement."
+    },
+    {
+      "Decision or gap": "Confirm blank mi for “Account flagged” module",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "Source value is empty."
+    },
+    {
+      "Decision or gap": "Provide SID for “Account flagged” dismiss click",
+      "Owner": "Engineering",
+      "Document state": "Open",
+      "Next review action": "Source value is TBD."
+    },
+    {
+      "Decision or gap": "Confirm business goal and KPIs",
+      "Owner": "Product and analytics",
+      "Document state": "Not recorded",
+      "Next review action": "The source proposal does not state these."
+    },
+    {
+      "Decision or gap": "Confirm platform validation and observed traces",
+      "Owner": "Engineering and analytics",
+      "Document state": "Not recorded",
+      "Next review action": "Validation status and evidence are not supplied in the source table."
+    }
+  ]
+}
