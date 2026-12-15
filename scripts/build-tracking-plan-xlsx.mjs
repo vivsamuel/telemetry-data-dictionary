@@ -54,7 +54,7 @@ function addSheet(name, title, note, headers, rows, tableName, widths) {
 }
 
 const entries = (key, fields) => (data[key] ?? []).map(item => fields.map(field => item[field] ?? ''));
-const planRows = Object.entries(data.plan ?? {}).map(([key, value]) => [key, String(value)]);
+const planRows = Object.entries(data.plan ?? {}).map(([key, value]) => [key, key === 'KPIs' && typeof value === 'string' && !value.includes('\n') ? value.replaceAll('; ', '\n') : String(value)]);
 addSheet('Plan Details', 'Plan details', `Tracking plan: ${planName}`, ['Field','Value'], planRows, 'PlanDetailsTable', [34,100]);
 
 const eventHeaders = ['ID','Display name','Proposed event key','Trigger','Family / action / kind','Engineering state','Validation claim','Evidence state','Review note'];

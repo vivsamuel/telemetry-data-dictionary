@@ -2,8 +2,8 @@
   "sourceWorkbook": "Remediation Requirement_In stream Tracking Proposal.docx",
   "plan": {
     "Product and URL": "eBay Live Remediation Requirement In-stream_BuyerSide | URL not recorded",
-    "Business goal": "Not recorded in source proposal",
-    "KPIs": "Not recorded in source proposal",
+    "Business goal": "Reduce unpaid items, improve payment recovery, and protect seller trust without materially reducing paid GMV",
+    "KPIs": "Live unpaid-item GMV rate: Share of committed Live GMV remaining unpaid.\nRemediation completion rate: Buyers resolving payment ÷ buyers facing a payment-remediation bid block.\nRemediation checkout CTR: Buyers clicking “Go to checkout” ÷ buyers shown an actionable remediation prompt.",
     "Plan ID and version": "Ebaylive_remediation_requirement_instream_buyerside_v0.1",
     "Platforms": "Web | Native | iOS | Android",
     "Owners": "Product: Ben Tang | Analytics: Kartikaya Purohit, Vivek Samuel | Engineering: Richard Mariadass, Mark Ma | Program: Not recorded",
@@ -1039,10 +1039,10 @@
       "Next review action": "Source value is TBD."
     },
     {
-      "Decision or gap": "Confirm business goal and KPIs",
+      "Decision or gap": "Confirm KPI event mappings and reporting window",
       "Owner": "Product and analytics",
-      "Document state": "Not recorded",
-      "Next review action": "The source proposal does not state these."
+      "Document state": "Open",
+      "Next review action": "Goal and KPI definitions provided by the user; confirm these reporting details."
     },
     {
       "Decision or gap": "Confirm platform validation and observed traces",

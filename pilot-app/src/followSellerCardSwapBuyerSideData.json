@@ -2,8 +2,8 @@
   "sourceWorkbook": "Follow Seller Card Swap_Tracking Proposal.docx",
   "plan": {
     "Product and URL": "eBay Live Follow Seller Card Swap_BuyerSide | URL not recorded",
-    "Business goal": "Not recorded in source proposal",
-    "KPIs": "Not recorded in source proposal",
+    "Business goal": "Convert engaged Live viewers into seller followers, encouraging repeat attendance without disrupting bidding or purchases",
+    "KPIs": "Follow CTA CTR: Follow clicks ÷ follow-card impressions.\nFollow conversion: Successful new follows ÷ unique viewers shown the card.\nRepeat attendance: % of card-acquired followers attending another stream from the same seller.\nPurchase conversion—guardrail: % of exposed viewers purchasing; monitor for decline.",
     "Plan ID and version": "Ebaylive_follow_seller_card_swap_buyerside_v0.1",
     "Platforms": "Web | mWeb | Webview",
     "Owners": "Product: Patrick Del Valle | Analytics: Kartikaya Purohit, Vivek Samuel | Engineering: Sharat Domir, Sahil Mirchandani, Brandon Miller, Maggie Liu, Litianlong Yao | Program: Not recorded",
@@ -238,10 +238,10 @@
       "Next review action": "Page ID is blank for impression and left as tracer-resolved for clicks."
     },
     {
-      "Decision or gap": "Confirm business goal and KPIs",
+      "Decision or gap": "Confirm KPI event mappings and reporting window",
       "Owner": "Product and analytics",
-      "Document state": "Not recorded",
-      "Next review action": "The source proposal does not specify them."
+      "Document state": "Open",
+      "Next review action": "Goal and KPI definitions provided by the user; confirm these reporting details."
     },
     {
       "Decision or gap": "Complete product and governance review",

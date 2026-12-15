@@ -20,7 +20,7 @@ export default function PilotPlans() {
     `${getPlanName(dataset)} ${dataset.plan['Plan ID and version']}`.toLowerCase().includes(search.toLowerCase()),
   )
   const activeId = getPlanId(data)
-  const kpis = (plan.KPIs || '').split(/;\s*/).filter(Boolean)
+  const kpis = (plan.KPIs || '').split(/;\s*|\n+/).map((kpi: string) => kpi.trim()).filter(Boolean)
   const approvedCount = trackingPlanDatasets.filter(dataset => dataset.plan.Status === 'Approved').length
   const reviewCount = trackingPlanDatasets.filter(dataset => /review/i.test(dataset.plan.Status)).length
   const draftCount = trackingPlanDatasets.filter(dataset => /draft/i.test(dataset.plan.Status)).length

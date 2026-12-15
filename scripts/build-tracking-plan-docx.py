@@ -118,7 +118,8 @@ for run in subtitle.runs:
 doc.add_paragraph(f"This plan contains {len(data.get('events', []))} event(s). Payload snippets are retained as supplied in the source data; they are not normalized into valid JSON.")
 
 doc.add_paragraph('Plan details', 'Heading 1')
-add_table(['Field', 'Value'], list(plan.items()), [1.75, 5.6], 8.2)
+plan_rows = [(key, value.replace('; ', '\n') if key == 'KPIs' and isinstance(value, str) and '\n' not in value else value) for key, value in plan.items()]
+add_table(['Field', 'Value'], plan_rows, [1.75, 5.6], 8.2)
 
 events = data.get('events', [])
 if events:
@@ -145,7 +146,10 @@ if events:
         r = p.add_run(event.get('JSON payload (source)', ''))
         r.font.name, r.font.size = 'Consolas', Pt(8)
         r.font.color.rgb = RGBColor.from_string('202A35')
-        doc.add_paragraph(event.get('Trigger', '')).paragraph_format.space_after = Pt(5)
+        table.rows[0]._tr.get_or_add_trPr().append(OxmlElement('w:cantSplit'))
+        trigger = doc.add_paragraph(event.get('Trigger', ''))
+        trigger.paragraph_format.space_after = Pt(5)
+        trigger.paragraph_format.keep_together = True
 
 
 def add_section(title, key, headers, fields, widths, size=7.5):
