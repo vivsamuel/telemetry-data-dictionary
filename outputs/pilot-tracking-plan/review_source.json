@@ -1,0 +1,291 @@
+{
+  "source": "/Users/vivsamuel/telemetry-data-dictionary/outputs/pilot-tracking-plan/seller-landing-page-pilot-tracking-plan_pilot.docx",
+  "tables": [
+    [
+      [
+        "Field",
+        "Current value or placeholder"
+      ],
+      [
+        "Product and URL",
+        "eBay Live seller landing page | https://www.ebay.com/ebaylive/seller | US"
+      ],
+      [
+        "Business goal",
+        "Understand visits and engagement that lead sellers toward registration"
+      ],
+      [
+        "KPIs",
+        "KPI_1: Landing-to-registration click rate; KPI_2: Landing to Waitlist click rate; KPI_3: Landing to Get started click rate; KPI_4: Seller-story engagement rate (CTR); KPI_5: UTM source ; KPI_6: Explore pricing CTR; KPI_7: Visitors by page version (audience version)"
+      ],
+      [
+        "Plan ID and version",
+        "Ebaylive_seller_landingpage_v0.1"
+      ],
+      [
+        "Platforms",
+        "Dweb"
+      ],
+      [
+        "Owners",
+        "Product: Ivette Tang | Analytics: Anirudha Patil, Kartikaya Purohit, Vivek Samuel | Engineering: Mike Hobizal, John Brown, Priyanka Gala"
+      ],
+      [
+        "Telemetry Review",
+        "Roopa Penmetsa"
+      ]
+    ],
+    [
+      [
+        "ID",
+        "Proposed event key",
+        "Trigger",
+        "Payload classification",
+        "IDs and placement",
+        "Properties to specify",
+        "Current review state",
+        "Engineering Status"
+      ],
+      [
+        "E01",
+        "seller_landing_page_view",
+        "Landing page load",
+        "LIVECOMM / NODE_PAGE_IMP",
+        "cp 4431659; ; Moduledtl 186180, 186181, 186203\u2013186207",
+        "version: logged_out / logged_in_ineligible / logged_in_eligible",
+        "Validated",
+        "Implemented"
+      ],
+      [
+        "E02",
+        "seller_register_now_click",
+        "Register Now pin or module",
+        "LIVECOMM / ACTN / CLICK",
+        "cp 4431659; sid varies by placement",
+        "sid",
+        "Validated",
+        ""
+      ],
+      [
+        "E03",
+        "seller_explore_pricing_click",
+        "Explore Pricing pin",
+        "LIVECOMM / ACTN / CLICK",
+        "cp 4431659; sid p4431659.m186180.l211158",
+        "sid",
+        "Validated",
+        "Implemented"
+      ],
+      [
+        "E04",
+        "seller_story_click",
+        "Story card click",
+        "LIVECOMM / ACTN / CLICK",
+        "cp 4431659; sid p4431659.m186181.l211159",
+        "position; sellerName [DECIDE]; articleId not required per note",
+        "Validated",
+        "Implemented"
+      ],
+      [
+        "E05",
+        "seller_story_page_view",
+        "Seller story page load",
+        "LIVECOMM / PAGEIMP",
+        "cp 4685704; ; Moduledtl 186199\u2013186202",
+        "sellerName [DECIDE]; articleId not required per note",
+        "Validated",
+        ""
+      ],
+      [
+        "E06",
+        "seller_event_card_click",
+        "Individual event card click",
+        "LIVECOMM / ACTN / CLICK",
+        "cp 4431659; sid p4431659.m186206.l159969",
+        "eventId; eventCardPosition; sid",
+        "Validated",
+        "Implemented"
+      ],
+      [
+        "E07",
+        "seller_faq_expand",
+        "FAQ question expand/collapse",
+        "LIVECOMM / ACTN / EXPAND-COLLAPSE",
+        "cp 4431659; sid p4431659.m186207.l211162",
+        "faqId [PENDING]",
+        "Validated",
+        ""
+      ],
+      [
+        "E08",
+        "seller_waitlist_click",
+        "Join the waitlist",
+        "LIVECOMM / ACTN / CLICK",
+        "cp 4431659; sid varies by placement",
+        "sid; version [CONFIRM]",
+        "Validated",
+        "Implemented"
+      ],
+      [
+        "E09",
+        "seller_get_started_click",
+        "Get started",
+        "LIVECOMM / ACTN / CLICK",
+        "cp 4431659; sid varies by placement",
+        "sid; version [CONFIRM]",
+        "Validated",
+        "Implemented"
+      ]
+    ],
+    [
+      [
+        "Placement",
+        "Known value",
+        "Complete before import"
+      ],
+      [
+        "Seller landing page",
+        "Moduledtl 186180, 186181, 186203, 186204, 186205, 186206, 186207",
+        "186180: sellernavmodule; 186181: sellerstorymodule; 186203: sellerpagebanner; 186204: sellerbannercarouselmodule; 186205: sellerphonebannermodule ; 186206: sellereventsmodule; 186207: sellerFAQmodule"
+      ],
+      [
+        "Seller story page",
+        "cp 4685704; Moduledtl 186199, 186200, 186201, 186202",
+        "186199: sellerstoryheromodule; 186200: sellerstoryarticlemodule;  186201: sellerstoryquotemodule; 186202: sellerstorycarouselmodule"
+      ],
+      [
+        "\u201cRegister Now\u201d placements",
+        "sid ; p4431659.m186180.l211043 p4431659.m186203.l211043; p4431659.m186205.l211043",
+        "Version: logged_out; p4431659.m186180.l211043: sellernavmodule ; p4431659.m186203.l211043: sellerpagebanner; p4431659.m186205.l211043: sellerphonebannermodule"
+      ],
+      [
+        "\u201cJoin the Waitlist\u201d placements",
+        "sid ; p4431659.m186180.l211043; p4431659.m186203.l211043; p4431659.m186205.l211043",
+        "Version: logged_in_ineligible; p4431659.m186180.l211043: sellernavmodule; p4431659.m186203.l211043: sellerpagebanner; p4431659.m186205.l211043: sellerphonebannermodule"
+      ],
+      [
+        "\u201cGet Started\u201d placements",
+        "sid ; p4431659.m186180.l211043; p4431659.m186203.l211043; p4431659.m186205.l211043",
+        "Version: logged_in_eligible; p4431659.m186180.l211043: sellernavmodule; p4431659.m186203.l211043: sellerpagebanner; p4431659.m186205.l211043: sellerphonebannermodule"
+      ]
+    ],
+    [
+      [
+        "Property",
+        "Type and allowed values",
+        "Required and decision"
+      ],
+      [
+        "version",
+        "String: logged_out; logged_in_ineligible; logged_in_eligible",
+        "Required on landing page view; [CONFIRM ON CLICKS]"
+      ],
+      [
+        "sid",
+        "String: registered placement identifier",
+        "Required on clicks; [CONFIRM EXACT CASING sid vs Sid]"
+      ],
+      [
+        "Moduledtl",
+        "Array of registered module IDs",
+        "Required for applicable page impressions; confirm mappings"
+      ],
+      [
+        "position",
+        "Integer",
+        "Story/module position;"
+      ],
+      [
+        "eventId",
+        "Alphanumeric",
+        "Required for event card click; source value pending"
+      ],
+      [
+        "eventCardPosition",
+        "Integer",
+        "Required for event card click; source value pending"
+      ],
+      [
+        "faqId",
+        "Integer",
+        "Required for FAQ interaction; source value pending"
+      ],
+      [
+        "sellername",
+        "regex",
+        "[DECIDE IF NEEDED AND PRIVACY REVIEW]"
+      ]
+    ],
+    [
+      [
+        "Field",
+        "Editable entry"
+      ],
+      [
+        "Event key and platform",
+        "Dweb"
+      ],
+      [
+        "Implementation state",
+        "Implemented"
+      ],
+      [
+        "Test environment and date",
+        "November 5th 2026"
+      ],
+      [
+        "Validator and engineering POC",
+        "Priyanka Gala"
+      ],
+      [
+        "Observed payload or trace",
+        "Not available"
+      ],
+      [
+        "Expected versus observed result",
+        "[FIELD BY FIELD COMPARISON AND OUTCOME]"
+      ],
+      [
+        "Validation state",
+        "Validated"
+      ]
+    ],
+    [
+      [
+        "Decision",
+        "Owner",
+        "Resolution"
+      ],
+      [
+        "Assign new page, module, and link IDs; confirm each cp and mi",
+        "Engineering",
+        "Done"
+      ],
+      [
+        "Confirm event keys and CJS registrations",
+        "Analytics and tracking platform",
+        "To be confirmed"
+      ],
+      [
+        "Confirm goals, KPIs, priority, and audience versions",
+        "Product and analytics",
+        "Done"
+      ],
+      [
+        "Confirm property types, required flags, and sellerName need",
+        "Analytics and product",
+        "Done"
+      ],
+      [
+        "Attach observed payloads and validation evidence",
+        "Engineering and validator",
+        "Not available right now"
+      ],
+      [
+        "Approve final plan and governance review",
+        "Product and governance",
+        "Done"
+      ]
+    ]
+  ]
+}
