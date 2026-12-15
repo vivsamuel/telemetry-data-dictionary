@@ -1,0 +1,388 @@
+{
+  "sourceWorkbook": "ebay-live-homepage-buyer-side-tracking-plan.xlsx",
+  "plan": {
+    "Product and URL": "eBay Live Homepage Analytics BuyerSide | https://www.ebay.com/ebaylive",
+    "Business goal": "Not recorded in source proposal",
+    "KPIs": "Not recorded in source proposal",
+    "Plan ID and version": "Ebaylive_homepage_analytics_buyerside_v01",
+    "Platforms": "Web | mWeb | Webview",
+    "Owners": "Product: Isha Shaban | Analytics: Prakriti Rastogi, Kartikaya Purohit, Vivek Samuel | Engineering: Julio Nobrega Netto | Program: Ravneet Brar",
+    "Telemetry Review": "Tracking platform governance review to confirm",
+    "Source document": "eBay live Homepage_Tracking Proposal.docx",
+    "Status": "Approved"
+  },
+  "events": [
+    {
+      "ID": "E01",
+      "Event key (proposed)": "homepage_view",
+      "Trigger": "When the buyer lands on the “eBay Live” homepage",
+      "Family / action / kind": "DISCOVERY / PAGEIMP",
+      "cp": "4656154",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "onboardingFlow",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "The source sample leaves onboardingFlow empty. Priority P0; Engineering POC Julio Nobrega Netto. Source validation claim only; evidence not attached."
+    },
+    {
+      "ID": "E02",
+      "Event key (proposed)": "filters_module_view",
+      "Trigger": "When user has a module impression of “L1 & L2 filters”",
+      "Family / action / kind": "TRKPLT / VIEWPORT",
+      "cp": "4656154",
+      "sid in document": "",
+      "Moduledtl in document": "",
+      "Properties in document": "mi",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "mi=147316. Source says this module identifier is mandatory for view events and must map to a registered Braavos module ID. Priority P0; Engineering POC Julio Nobrega Netto."
+    },
+    {
+      "ID": "E03",
+      "Event key (proposed)": "l1_filter_click",
+      "Trigger": "When user clicks on one of the “L1 Filters”",
+      "Family / action / kind": "DISCOVERY / ACTN / CLICK",
+      "cp": "4656154",
+      "sid in document": "p4656154.m147316.l152826",
+      "Moduledtl in document": "",
+      "Properties in document": "filterNameL1; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "filterNameL1 sample is blank. Priority P0; Engineering POC Julio Nobrega Netto."
+    },
+    {
+      "ID": "E04",
+      "Event key (proposed)": "l2_filter_click",
+      "Trigger": "When user clicks on one of the “L2 Filters”",
+      "Family / action / kind": "DISCOVERY / ACTN / CLICK",
+      "cp": "4656154",
+      "sid in document": "p4656154.m147316.l152826",
+      "Moduledtl in document": "",
+      "Properties in document": "filterNameL1; filterNameL2; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "filterNameL1 and filterNameL2 samples are blank. L1 and L2 source rows share the same sid. Priority P0; Engineering POC Julio Nobrega Netto."
+    },
+    {
+      "ID": "E05",
+      "Event key (proposed)": "event_card_click",
+      "Trigger": "When user clicks on “Event Card” to view the stream in In-stream",
+      "Family / action / kind": "DISCOVERY / ACTN / CLICK",
+      "cp": "4656154",
+      "sid in document": "p4656154.m158758.l188506",
+      "Moduledtl in document": "",
+      "Properties in document": "sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0; Engineering POC Julio Nobrega Netto."
+    },
+    {
+      "ID": "E06",
+      "Event key (proposed)": "seller_title_click",
+      "Trigger": "When user clicks on “Event Card Seller title name”",
+      "Family / action / kind": "DISCOVERY / ACTN / CLICK",
+      "cp": "4656154",
+      "sid in document": "p4656154.m158758.l188507",
+      "Moduledtl in document": "",
+      "Properties in document": "sid",
+      "Validation claim": "Not recorded",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source says not recorded in event tracer. Priority P0; Engineering POC Julio Nobrega Netto."
+    },
+    {
+      "ID": "E07",
+      "Event key (proposed)": "primary_tag_click",
+      "Trigger": "When user clicks on “Event primary tag: $1 starts”",
+      "Family / action / kind": "DISCOVERY / ACTN / CLICK",
+      "cp": "4656154",
+      "sid in document": "p4656154.m158758.l205448",
+      "Moduledtl in document": "",
+      "Properties in document": "sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "Priority P0; Engineering POC Julio Nobrega Netto."
+    },
+    {
+      "ID": "E08",
+      "Event key (proposed)": "play_pause_click",
+      "Trigger": "When user clicks on “Play/Pause” button",
+      "Family / action / kind": "DISCOVERY / ACTN / CLICK",
+      "cp": "4656154",
+      "sid in document": "p4656154.m158758.l170141",
+      "Moduledtl in document": "",
+      "Properties in document": "autoplayReview; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Not recorded",
+      "Evidence state": "Evidence pending",
+      "Review note": "autoplayReview sample values are TRUE/FALSE. Priority P0; Engineering POC Julio Nobrega Netto."
+    }
+  ],
+  "properties": [
+    {
+      "Property": "onboardingFlow",
+      "Type and allowed values": "String; source sample is empty",
+      "Required and decision": "Listed for homepage view; confirm intended value and requiredness.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "mi",
+      "Type and allowed values": "Module identifier string; source sample 147316",
+      "Required and decision": "Listed for module impression. Source says it must map to a registered Braavos module ID.",
+      "Review state": "Confirm registration"
+    },
+    {
+      "Property": "filterNameL1",
+      "Type and allowed values": "String; source sample is empty",
+      "Required and decision": "Listed for L1 and L2 filter clicks; confirm exact filter label and requiredness.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "filterNameL2",
+      "Type and allowed values": "String; source sample is empty",
+      "Required and decision": "Listed for L2 filter clicks; confirm exact filter label and requiredness.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "sid",
+      "Type and allowed values": "String; registered placement identifier",
+      "Required and decision": "Listed on click events; confirm registrations and shared L1/L2 identifier.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "autoplayReview",
+      "Type and allowed values": "Source samples TRUE/FALSE; type not specified",
+      "Required and decision": "Listed for Play/Pause click; confirm whether it records current autoplay state or review result.",
+      "Review state": "Review required"
+    }
+  ],
+  "eventProperties": [
+    {
+      "Event ID": "E01",
+      "Property": "onboardingFlow",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value is blank."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "mi",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source lists identifier; confirm registered value and requiredness."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "filterNameL1",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value is blank."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source lists identifier; confirm registered value and requiredness."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "filterNameL1",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value is blank."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "filterNameL2",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source sample value is blank."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source lists identifier; confirm registered value and requiredness."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source lists identifier; confirm registered value and requiredness."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source lists identifier; confirm registered value and requiredness."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source lists identifier; confirm registered value and requiredness."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "autoplayReview",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source gives TRUE/FALSE sample values; confirm type and requiredness."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Source lists identifier; confirm registered value and requiredness."
+    }
+  ],
+  "placements": [
+    {
+      "Placement group": "L1 & L2 filters module impression",
+      "ID source": "mi",
+      "ID": "147316",
+      "Module name": "L1 & L2 filters",
+      "Audience or source note": "Module name and mi supplied in source. Source says the mi must map to a registered Braavos ID.",
+      "Document entry": "cp=4656154; mi=147316",
+      "Page ID": "4656154",
+      "Module ID": "147316"
+    },
+    {
+      "Placement group": "L1 Filters",
+      "ID source": "sid",
+      "ID": "p4656154.m147316.l152826",
+      "Module name": "L1 & L2 filters; link L1 Filters",
+      "Audience or source note": "Module and link names are inferred from source triggers and screenshots; registration naming not supplied.",
+      "Document entry": "p4656154.m147316.l152826",
+      "Page ID": "4656154",
+      "Module ID": "147316",
+      "Link ID": "152826"
+    },
+    {
+      "Placement group": "L2 Filters",
+      "ID source": "sid",
+      "ID": "p4656154.m147316.l152826",
+      "Module name": "L1 & L2 filters; link L2 Filters",
+      "Audience or source note": "Module and link names are inferred from source triggers and screenshots; registration naming not supplied.",
+      "Document entry": "p4656154.m147316.l152826",
+      "Page ID": "4656154",
+      "Module ID": "147316",
+      "Link ID": "152826"
+    },
+    {
+      "Placement group": "Event Card",
+      "ID source": "sid",
+      "ID": "p4656154.m158758.l188506",
+      "Module name": "Event card module; link Event Card",
+      "Audience or source note": "Module and link names are inferred from source triggers and screenshots; registration naming not supplied.",
+      "Document entry": "p4656154.m158758.l188506",
+      "Page ID": "4656154",
+      "Module ID": "158758",
+      "Link ID": "188506"
+    },
+    {
+      "Placement group": "Event Card Seller title name",
+      "ID source": "sid",
+      "ID": "p4656154.m158758.l188507",
+      "Module name": "Event card module; link Seller title name",
+      "Audience or source note": "Module and link names are inferred from source triggers and screenshots; registration naming not supplied.",
+      "Document entry": "p4656154.m158758.l188507",
+      "Page ID": "4656154",
+      "Module ID": "158758",
+      "Link ID": "188507"
+    },
+    {
+      "Placement group": "Event primary tag: $1 starts",
+      "ID source": "sid",
+      "ID": "p4656154.m158758.l205448",
+      "Module name": "Event card module; link $1 starts tag",
+      "Audience or source note": "Module and link names are inferred from source triggers and screenshots; registration naming not supplied.",
+      "Document entry": "p4656154.m158758.l205448",
+      "Page ID": "4656154",
+      "Module ID": "158758",
+      "Link ID": "205448"
+    },
+    {
+      "Placement group": "Play/Pause button",
+      "ID source": "sid",
+      "ID": "p4656154.m158758.l170141",
+      "Module name": "Event card module; link Play/Pause button",
+      "Audience or source note": "Module and link names are inferred from source triggers and screenshots; registration naming not supplied.",
+      "Document entry": "p4656154.m158758.l170141",
+      "Page ID": "4656154",
+      "Module ID": "158758",
+      "Link ID": "170141"
+    }
+  ],
+  "validation": [
+    {
+      "Field": "Event keys",
+      "Document entry": "CJS Name (Action) column is blank for all 8 event rows.",
+      "Review gap": "Short proposed keys are assigned from the triggers; confirm with Analytics and register in CJS."
+    },
+    {
+      "Field": "Validation claims",
+      "Document entry": "7 events marked Validated; Seller title click is not recorded in event tracer.",
+      "Review gap": "No observed payloads or tracer exports are attached."
+    },
+    {
+      "Field": "Identifiers",
+      "Document entry": "Page ID 4656154; module IDs 147316 and 158758; sid values listed for click placements.",
+      "Review gap": "Confirm registered page/module/link IDs; L1 and L2 rows share the same sid."
+    },
+    {
+      "Field": "Properties",
+      "Document entry": "onboardingFlow, mi, filterNameL1, filterNameL2, sid, and autoplayReview are shown in eventProperty samples.",
+      "Review gap": "Confirm blank values, types, requiredness, canonical keys, and autoplayReview meaning."
+    },
+    {
+      "Field": "Platform coverage",
+      "Document entry": "Web, mWeb, and Webview are named in the proposal.",
+      "Review gap": "Confirm each event is covered on each platform."
+    },
+    {
+      "Field": "Status and governance",
+      "Document entry": "User requested Approved status; proposal lists governance review as an action item.",
+      "Review gap": "Approval date and signoff evidence are not recorded; retain governance follow-up."
+    }
+  ],
+  "openQuestions": [
+    {
+      "Decision or gap": "Confirm proposed event keys and CJS registrations",
+      "Owner": "Analytics and tracking platform",
+      "Document state": "Open",
+      "Next review action": "Source CJS Name column is blank."
+    },
+    {
+      "Decision or gap": "Register page, module, and link IDs; confirm mi=147316",
+      "Owner": "Engineering",
+      "Document state": "Action item in source proposal",
+      "Next review action": "Verify IDs in Braavos and confirm event-view classification."
+    },
+    {
+      "Decision or gap": "Confirm filterNameL1 and filterNameL2 definitions and values",
+      "Owner": "Product and analytics",
+      "Document state": "Source samples are blank",
+      "Next review action": "Document expected filter labels and requiredness."
+    },
+    {
+      "Decision or gap": "Confirm the shared sid for L1 and L2 filter clicks",
+      "Owner": "Engineering and analytics",
+      "Document state": "Same sid appears on both rows",
+      "Next review action": "Verify intended instrumentation and distinguish levels if required."
+    },
+    {
+      "Decision or gap": "Confirm autoplayReview meaning and type",
+      "Owner": "Product and analytics",
+      "Document state": "Sample values TRUE/FALSE",
+      "Next review action": "Define what the field represents and its timing."
+    },
+    {
+      "Decision or gap": "Review proposal and priorities; complete governance review and register events",
+      "Owner": "Product, domain analyst, tracking governance",
+      "Document state": "Action items in source proposal",
+      "Next review action": "Record review, registration, and signoff evidence."
+    }
+  ]
+}

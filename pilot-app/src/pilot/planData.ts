@@ -7,8 +7,9 @@ import expressListingsData from '../expressListingsData.json'
 import expressListingsPresetsData from '../expressListingsPresetsData.json'
 import biddingTierChangesData from '../biddingTierChangesData.json'
 import buyersideData from '../buyersideData.json'
+import homepageBuyerSideData from '../homepageBuyerSideData.json'
 
-export const trackingPlanDatasets = [sellerData, resourceCentreData, preStreamItemCardData, streamRaidData, expressListingsData, biddingTierChangesData, expressListingsPresetsData, buyersideData]
+export const trackingPlanDatasets = [sellerData, resourceCentreData, preStreamItemCardData, streamRaidData, expressListingsData, biddingTierChangesData, expressListingsPresetsData, buyersideData, homepageBuyerSideData]
 export type TrackingDataset = (typeof trackingPlanDatasets)[number]
 
 const storageKey = 'telemetry-data-dictionary-active-plan'
@@ -19,6 +20,7 @@ export function getPlanId(dataset: TrackingDataset) {
 
 export function getPlanName(dataset: TrackingDataset) {
   const product = dataset.plan['Product and URL'].split('|')[0].trim()
+  if (/homepage analytics buyerside/i.test(product)) return 'eBay Live Homepage Analytics BuyerSide'
   if (/buyerside/i.test(product)) return 'In-stream Analytics BuyerSide'
   if (/resource centre/i.test(product)) return 'Resource Centre'
   if (/pre-stream item card/i.test(product)) return 'Pre-stream Item Card'
