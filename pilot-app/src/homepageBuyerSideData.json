@@ -228,7 +228,8 @@
       "Event ID": "E08",
       "Property": "autoplayReview",
       "Required state": "Listed in source; confirm requiredness",
-      "Review note": "Source gives TRUE/FALSE sample values; confirm type and requiredness."
+      "Review note": "Source sample value: TRUE/FALSE; confirm type and requiredness.",
+      "Source sample value": "TRUE/FALSE"
     },
     {
       "Event ID": "E08",
