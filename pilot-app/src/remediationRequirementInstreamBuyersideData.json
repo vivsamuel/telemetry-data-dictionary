@@ -24,7 +24,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "Priority P0. Web page ID: 4653479; native page ID: 4691310. Source requires mi registration in Braavos."
+      "Review note": "Priority P0. Web page ID: 4653479; native page ID: 4691310. Source requires mi registration in Braavos.",
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4653479\n  \"eventProperty\": {\n  “mi”: \"173959\",]"
     },
     {
       "ID": "E02",
@@ -38,7 +39,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "Priority P0. Source clickId: 206748. Source uses onboardingFlow casing."
+      "Review note": "Priority P0. Source clickId: 206748. Source uses onboardingFlow casing.",
+      "JSON payload (source)": "\"eventFamily\": \n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE”\n   “sid”: \"p4236454.m173959.l192702\"\n  }"
     },
     {
       "ID": "E03",
@@ -52,7 +54,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
+      "JSON payload (source)": "\"eventFamily\": \n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE”\n   “sid”: \"p4236454.m173959.l208669\"\n  }"
     },
     {
       "ID": "E04",
@@ -66,7 +69,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "errorMessageId: remediation_in_stream_bid_block. Source requires mi registration in Braavos."
+      "Review note": "errorMessageId: remediation_in_stream_bid_block. Source requires mi registration in Braavos.",
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “remediation_in_stream_bid_block”\n  “mi”: \"184363\",]"
     },
     {
       "ID": "E05",
@@ -80,7 +84,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "Two alternative SIDs are listed: p4236454.m183519.l207550 (forbidden) and p4236454.m183519.l207690 (verification needed). Confirm which applies."
+      "Review note": "Two alternative SIDs are listed: p4236454.m183519.l207550 (forbidden) and p4236454.m183519.l207690 (verification needed). Confirm which applies.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m183519.l207550\" (forbidden) / \"p4236454.m183519.l207690\" (verification needed)\n}"
     },
     {
       "ID": "E06",
@@ -94,7 +99,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208665\"\n}"
     },
     {
       "ID": "E07",
@@ -108,7 +114,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
     },
     {
       "ID": "E08",
@@ -122,7 +129,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel."
+      "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel.",
+      "JSON payload (source)": "\"eventFamily\": “”\n  \"eventAction\": \"CLIENT_PAGE_VIEW\",\n  \"pageId\"/\"operationID\": 4492867\n  \"eventProperty\": {  \n    “onboardingFlow”: “LIVE”\n  }"
     },
     {
       "ID": "E09",
@@ -136,7 +144,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel."
+      "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel.",
+      "JSON payload (source)": "\"eventFamily\": “\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4492867\n  \"eventProperty\": {\n   \"onboardingflow\": \"LIVE\"\n   “sid”: \"p4492867.m4290.l64378\"\n}"
     },
     {
       "ID": "E10",
@@ -150,7 +159,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel."
+      "Review note": "Priority P0. Engineering POCs: web Varun Shrivastav; iOS Ali Nazzal; Android Jose Li Quiel.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4492867\n  \"eventProperty\": {\n   \"onboardingflow\": \"LIVE\"\n   “sid”: p4492867.m187580.l186961\n}"
     },
     {
       "ID": "E11",
@@ -164,7 +174,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "Priority P0. errorMessageId: stricter_consequences_fair_warning_payable. Source requires mi registration in Braavos."
+      "Review note": "Priority P0. errorMessageId: stricter_consequences_fair_warning_payable. Source requires mi registration in Braavos.",
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “stricter_consequences_fair_warning_payable”\n  “mi”: \"184363\",]"
     },
     {
       "ID": "E12",
@@ -178,7 +189,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
     },
     {
       "ID": "E13",
@@ -192,7 +204,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "Priority P0. errorMessageId: stricter_consequences_fair_warning_not_payable. Source requires mi registration in Braavos."
+      "Review note": "Priority P0. errorMessageId: stricter_consequences_fair_warning_not_payable. Source requires mi registration in Braavos.",
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “stricter_consequences_fair_warning_not_payable”\n  “mi”: \"184363\",]"
     },
     {
       "ID": "E14",
@@ -206,7 +219,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208667\"\n}"
     },
     {
       "ID": "E15",
@@ -220,7 +234,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208666\"\n}"
     },
     {
       "ID": "E16",
@@ -234,7 +249,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
     },
     {
       "ID": "E17",
@@ -248,7 +264,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "Priority P0. errorMessageId: remediation_seller_cancelled_upi_reason. Source requires mi registration in Braavos."
+      "Review note": "Priority P0. errorMessageId: remediation_seller_cancelled_upi_reason. Source requires mi registration in Braavos.",
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “remediation_seller_cancelled_upi_reason”\n  “mi”: \"184363\",]"
     },
     {
       "ID": "E18",
@@ -262,7 +279,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "errorMessageId: stricter_consequences_bid_block. Source requires mi registration in Braavos."
+      "Review note": "errorMessageId: stricter_consequences_bid_block. Source requires mi registration in Braavos.",
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “\nstricter_consequences_bid_block”\n  “mi”: \"184363\",]"
     },
     {
       "ID": "E19",
@@ -276,7 +294,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
     },
     {
       "ID": "E20",
@@ -290,7 +309,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "errorMessageId: worst_offender_bid_block. Source requires mi registration in Braavos."
+      "Review note": "errorMessageId: worst_offender_bid_block. Source requires mi registration in Braavos.",
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “worst_offender_bid_block”\n  “mi”: \"184363\",]"
     },
     {
       "ID": "E21",
@@ -304,7 +324,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
     },
     {
       "ID": "E22",
@@ -318,7 +339,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "Priority P0. errorMessageId: multi_account_block. Source requires mi registration in Braavos."
+      "Review note": "Priority P0. errorMessageId: multi_account_block. Source requires mi registration in Braavos.",
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “multi_account_block”\n  “mi”: \"184363\",]"
     },
     {
       "ID": "E23",
@@ -332,7 +354,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source."
+      "Review note": "CJS name, validation status, and observed payload evidence are not recorded in the source.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
     },
     {
       "ID": "E24",
@@ -346,7 +369,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "Priority P0. errorMessageId: upi_policy_notice_missed_other_msgs. Source mi value is blank and needs confirmation."
+      "Review note": "Priority P0. errorMessageId: upi_policy_notice_missed_other_msgs. Source mi value is blank and needs confirmation.",
+      "JSON payload (source)": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “upi_policy_notice_missed_other_msgs”\n  “mi”: \"\",]"
     },
     {
       "ID": "E25",
@@ -360,7 +384,8 @@
       "Validation claim": "Not recorded",
       "Engineering state": "Implemented",
       "Evidence state": "Evidence pending",
-      "Review note": "Priority P0. Source SID is TBD."
+      "Review note": "Priority P0. Source SID is TBD.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: TBD\n}"
     }
   ],
   "properties": [

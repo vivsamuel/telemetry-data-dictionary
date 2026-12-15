@@ -1,0 +1,102 @@
+[
+  {
+    "trigger": "Module impression: “Payment not processed”",
+    "payload": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4653479\n  \"eventProperty\": {\n  “mi”: \"173959\",]"
+  },
+  {
+    "trigger": "Click: “Go to checkout” from the payment failure drawer",
+    "payload": "\"eventFamily\": \n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE”\n   “sid”: \"p4236454.m173959.l192702\"\n  }"
+  },
+  {
+    "trigger": "Click outside the payment failure drawer to dismiss it",
+    "payload": "\"eventFamily\": \n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE”\n   “sid”: \"p4236454.m173959.l208669\"\n  }"
+  },
+  {
+    "trigger": "Module impression: “Don’t miss out!” to bid",
+    "payload": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “remediation_in_stream_bid_block”\n  “mi”: \"184363\",]"
+  },
+  {
+    "trigger": "Click: “Ineligible to bid”",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m183519.l207550\" (forbidden) / \"p4236454.m183519.l207690\" (verification needed)\n}"
+  },
+  {
+    "trigger": "Click: “Go to checkout” link in the bid remediation module",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208665\"\n}"
+  },
+  {
+    "trigger": "Click: “x” to dismiss the “Don’t miss out” module",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
+  },
+  {
+    "trigger": "Checkout page view after clicking “Go to checkout”",
+    "payload": "\"eventFamily\": “”\n  \"eventAction\": \"CLIENT_PAGE_VIEW\",\n  \"pageId\"/\"operationID\": 4492867\n  \"eventProperty\": {  \n    “onboardingFlow”: “LIVE”\n  }"
+  },
+  {
+    "trigger": "Click: “Confirm and Pay”",
+    "payload": "\"eventFamily\": “\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4492867\n  \"eventProperty\": {\n   \"onboardingflow\": \"LIVE\"\n   “sid”: \"p4492867.m4290.l64378\"\n}"
+  },
+  {
+    "trigger": "Click: “<” to dismiss the checkout page",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4492867\n  \"eventProperty\": {\n   \"onboardingflow\": \"LIVE\"\n   “sid”: p4492867.m187580.l186961\n}"
+  },
+  {
+    "trigger": "Module impression: “Finish Paying”",
+    "payload": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “stricter_consequences_fair_warning_payable”\n  “mi”: \"184363\",]"
+  },
+  {
+    "trigger": "Click: “x” to dismiss the “Finish Paying” module",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
+  },
+  {
+    "trigger": "Module impression: “Warning”",
+    "payload": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “stricter_consequences_fair_warning_not_payable”\n  “mi”: \"184363\",]"
+  },
+  {
+    "trigger": "Click: “Learn more” in the warning module",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208667\"\n}"
+  },
+  {
+    "trigger": "Click: “Need help” in the warning module (may replace “Learn more”)",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208666\"\n}"
+  },
+  {
+    "trigger": "Click: “x” to dismiss the warning module",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
+  },
+  {
+    "trigger": "Module impression: “Seller has cancelled your unpaid item” when buyer cannot fix or pay for UPI",
+    "payload": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “remediation_seller_cancelled_upi_reason”\n  “mi”: \"184363\",]"
+  },
+  {
+    "trigger": "Module impression: “You can’t bid right now” for buyers with 2+ UPIs who cannot bid for X days",
+    "payload": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “\nstricter_consequences_bid_block”\n  “mi”: \"184363\",]"
+  },
+  {
+    "trigger": "Click: “x” to dismiss the “You can’t bid right now” module",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
+  },
+  {
+    "trigger": "Module impression: “You can’t bid” for buyers with 2+ UPIs who cannot bid for X days",
+    "payload": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “worst_offender_bid_block”\n  “mi”: \"184363\",]"
+  },
+  {
+    "trigger": "Click: “x” to dismiss the “You can’t bid” module (worst offender block)",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
+  },
+  {
+    "trigger": "Module impression: “You can’t bid” for multi-account block",
+    "payload": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “multi_account_block”\n  “mi”: \"184363\",]"
+  },
+  {
+    "trigger": "Click: “x” to dismiss the “You can’t bid” module (multi-account block)",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: \"p4236454.m184363.l208668\"\n}"
+  },
+  {
+    "trigger": "Module impression: “Account flagged” for post-bid block awareness",
+    "payload": "\"eventFamily\":,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4236454\n  \"eventProperty\": {\n  “errorMessageId”: “upi_policy_notice_missed_other_msgs”\n  “mi”: \"\",]"
+  },
+  {
+    "trigger": "Click: “x” to dismiss the “Account flagged” module",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n   “sid”: TBD\n}"
+  }
+]
