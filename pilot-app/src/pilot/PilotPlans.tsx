@@ -42,7 +42,7 @@ export default function PilotPlans() {
     <div className="plans-layout">
       <section className="plans-list-panel">
         <div className="plans-list-title"><h2>All Tracking Plans ({trackingPlanDatasets.length})</h2><button className="primary-button pilot-disabled" disabled title="Creation is unavailable here">＋ &nbsp;Create Tracking Plan</button></div>
-        <div className="plans-search-row"><label className="catalog-input">⌕ <input aria-label="Search plans" placeholder="Search plans by name or ID" value={search} onChange={e=>setSearch(e.target.value)}/></label><button className="filter-toggle pilot-disabled" disabled>⚲ &nbsp;Filters &nbsp;⌄</button></div>
+        <div className="plans-search-row"><label className="catalog-input">⌕ <input aria-label="Search plans" placeholder="Search by plan or ID" value={search} onChange={e=>setSearch(e.target.value)}/></label><label className="plans-select"><span>Tracking plan</span><select aria-label="Select tracking plan" value={activeId} onChange={event=>selectTrackingPlan(event.target.value)}>{trackingPlanDatasets.map(dataset=><option key={getPlanId(dataset)} value={getPlanId(dataset)}>{getPlanName(dataset)}</option>)}</select></label></div>
         <div className="catalog-table-wrap"><table className="catalog-table plans-table"><thead><tr>{['Plan name','Product area','Events','Owner','Version','Platform','Status'].map(x=><th key={x}>{x}</th>)}</tr></thead><tbody>{matches.map(dataset=>{
           const datasetPlan=dataset.plan
           const id=getPlanId(dataset)
