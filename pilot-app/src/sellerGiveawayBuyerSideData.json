@@ -2,8 +2,8 @@
   "sourceWorkbook": "eBay Live Giveaway Tracking Proposal.docx",
   "plan": {
     "Product and URL": "eBay Live Seller Giveaway_BuyerSide | URL not recorded",
-    "Business goal": "Not recorded in source proposal",
-    "KPIs": "Not recorded in source proposal",
+    "Business goal": "Use giveaways to increase buyer participation and sustain engagement in Live streams",
+    "KPIs": "Entry CTR: “Enter giveaway” clicks ÷ eligible giveaway impressions.\nEntry completion: Confirmed entries ÷ entry attempts.\nPost-giveaway retention: % of entrants still watching 5 minutes after the giveaway ends.\nPost-entry purchase conversion: % of entrants making a paid purchase later in the same stream.",
     "Plan ID and version": "Ebaylive_seller_giveaway_buyerside_v0.1",
     "Platforms": "Web | Android | iOS (platform coverage requires confirmation)",
     "Owners": "Product: Jaskiran Makkar | Analytics: Kartikaya Purohit, Karthik Parvathaneni | Engineering: Pranay Airan | Program: Not recorded",
@@ -713,12 +713,6 @@
     }
   ],
   "openQuestions": [
-    {
-      "Decision or gap": "Business goal and KPIs are not recorded in source proposal.",
-      "Owner": "Product / Analytics",
-      "Document state": "Missing",
-      "Next review action": "Add approved goal and measurable KPIs."
-    },
     {
       "Decision or gap": "Confirm tracking plan identifiers, telemetry governance review, and registration.",
       "Owner": "Product / Analytics",

@@ -2,8 +2,8 @@
   "sourceWorkbook": "Multi-Stream_v2_updated Tracking Proposal.docx",
   "plan": {
     "Product and URL": "eBay Live Multi-stream-v2 | URL not recorded",
-    "Business goal": "Not recorded in source proposal",
-    "KPIs": "Not recorded in source proposal",
+    "Business goal": "Expand buyer reach by enabling sellers to reliably broadcast Live events across external channels",
+    "KPIs": "Adoption: % of active Live sellers multistreaming to ≥1 external channel.\nChannel setup success: Successfully connected channels ÷ connection attempts\nBroadcast success: External-channel broadcasts successfully started ÷ attempts\nTraffic to Live: External-channel clicks bringing viewers to eBay Live, by channel",
     "Plan ID and version": "Ebaylive_multi_stream_v2_v0.1",
     "Platforms": "Not recorded in source proposal",
     "Owners": "Product: Meghna Singla | Analytics: Poornima Vinod, Kartikaya Purohit, Vivek Samuel | Engineering: Sergey Agapov | Program: Not recorded",
@@ -5730,12 +5730,6 @@
     }
   ],
   "openQuestions": [
-    {
-      "Decision or gap": "Business goal and KPIs are not recorded in source proposal.",
-      "Owner": "Product / Analytics",
-      "Document state": "Missing",
-      "Next review action": "Add approved goal and measurable KPIs."
-    },
     {
       "Decision or gap": "Confirm tracking plan identifiers, telemetry governance review, and registration.",
       "Owner": "Product / Analytics",
