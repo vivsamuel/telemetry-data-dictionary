@@ -13,8 +13,10 @@ import followSellerCardSwapBuyerSideData from '../followSellerCardSwapBuyerSideD
 import sellerGiveawayBuyerSideData from '../sellerGiveawayBuyerSideData.json'
 import showControllerData from '../showControllerData.json'
 import multiStreamV2Data from '../multiStreamV2Data.json'
+import sellerOnboardingRegistrationData from '../sellerOnboardingRegistrationData.json'
+import sellerOnboardingFunnelAnalysisData from '../sellerOnboardingFunnelAnalysisData.json'
 
-export const trackingPlanDatasets = [sellerData, resourceCentreData, preStreamItemCardData, streamRaidData, expressListingsData, biddingTierChangesData, expressListingsPresetsData, buyersideData, homepageBuyerSideData, remediationRequirementInstreamBuyersideData, followSellerCardSwapBuyerSideData, sellerGiveawayBuyerSideData, showControllerData, multiStreamV2Data]
+export const trackingPlanDatasets = [sellerData, resourceCentreData, preStreamItemCardData, streamRaidData, expressListingsData, biddingTierChangesData, expressListingsPresetsData, buyersideData, homepageBuyerSideData, remediationRequirementInstreamBuyersideData, followSellerCardSwapBuyerSideData, sellerGiveawayBuyerSideData, showControllerData, multiStreamV2Data, sellerOnboardingRegistrationData, sellerOnboardingFunnelAnalysisData]
 export type TrackingDataset = (typeof trackingPlanDatasets)[number]
 
 const storageKey = 'telemetry-data-dictionary-active-plan'
@@ -25,6 +27,8 @@ export function getPlanId(dataset: TrackingDataset) {
 
 export function getPlanName(dataset: TrackingDataset) {
   const product = dataset.plan['Product and URL'].split('|')[0].trim()
+  if (/seller onboarding.*registration/i.test(product)) return 'Seller Onboarding & Registration'
+  if (/seller onboarding funnel analysis/i.test(product)) return 'Seller Onboarding Funnel Analysis'
   if (/seller giveaway/i.test(product)) return 'Seller Giveaway_BuyerSide'
   if (/show controller/i.test(product)) return 'Show Controller'
   if (/multi-stream.*v2/i.test(product)) return 'Multi-stream-v2'

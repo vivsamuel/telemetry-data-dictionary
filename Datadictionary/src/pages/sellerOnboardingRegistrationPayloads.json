@@ -1,0 +1,704 @@
+[
+  {
+    "name": "You’re invited to sell on eBay Live shown",
+    "eventKey": "youre_invited_to_sell_on_ebay_live_viewed",
+    "trigger": "When user has a Module impression “You’re invited to sell on eBay Live”",
+    "payload": " \"eventFamily\": “”,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n    “mi”: \"\"\n   }"
+  },
+  {
+    "name": "How it works clicked",
+    "eventKey": "how_it_works_click",
+    "trigger": "When user clicks on “see how it works”",
+    "payload": "  \"eventFamily\": “SLRONB”,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\": \"\"\n  }"
+  },
+  {
+    "name": "Module dismissed",
+    "eventKey": "module_dismiss",
+    "trigger": "When user clicks on “x” to dismiss the module",
+    "payload": "\"eventFamily\": “SLRONB”,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\": \"\"\n  }"
+  },
+  {
+    "name": "Sell live on eBay page viewed",
+    "eventKey": "sell_live_on_ebay_page_view",
+    "trigger": "When user lands on the page “Sell live on eBay”",
+    "payload": "  \"eventFamily\": “LIVECOMM”,\n  \"eventAction\": \"CLIENT_PAGE_VIEW\",\n  \"pageId\"/\"operationID\": 4685302  \n   \"eventProperty\": {\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Let’s go clicked — Sell live on eBay",
+    "eventKey": "lets_go_clicked_sell_live_on_ebay",
+    "trigger": "When user clicks on “Let’s go”",
+    "payload": "\"eventFamily\":“LIVECOMM”,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4685302\n  \"eventProperty\": {\n    \"sid\": \"p4685302.m182219.l207812\"\n  }"
+  },
+  {
+    "name": "FAQ expanded",
+    "eventKey": "faq_expand",
+    "trigger": "When user clicks on expanding the “FAQ”",
+    "payload": "\"eventFamily\":“LIVECOMM”,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\": \"\"\n  }"
+  },
+  {
+    "name": "Do you have live selling experience page viewed",
+    "eventKey": "do_you_have_live_selling_experience_page_view",
+    "trigger": "When user lands on the page “Do you have live selling experience”",
+    "payload": "  \"eventFamily\": “SLRONB”,\n  \"eventAction\": \"NODE_PAGE_IMP\",\n  \"pageId\"/\"operationID\": 4680862 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE,\n    “pagecontent”: “collect_live_experience”\n  }"
+  },
+  {
+    "name": "Continue clicked — Do you have live selling experience",
+    "eventKey": "continue_clicked_do_you_have_live_selling_experience",
+    "trigger": "When user clicks on “Continue”",
+    "payload": "\"eventFamily\":“SLRONB”,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n    \"eventProperty\": {\n    \"hasliveexperience\": “true/false” \n    \"sid\": \"p4680863.l206633\"\n  }"
+  },
+  {
+    "name": "Where have you sold live page viewed",
+    "eventKey": "where_have_you_sold_live_page_view",
+    "trigger": "When user lands on the page “Where have you sold live”",
+    "payload": "  \"eventFamily\": “SLRONB”,\n  \"eventAction\": \"NODE_PAGE_IMP\",\n  \"pageId\"/\"operationID\": 4680862 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE,\n    “pagecontent”: “collect_sales”\n  }"
+  },
+  {
+    "name": "Continue clicked — Where have you sold live",
+    "eventKey": "continue_clicked_where_have_you_sold_live",
+    "trigger": "When user clicks on “Continue”",
+    "payload": "\"eventFamily\":“SLRONB”,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n    \"eventProperty\": {\n    \"livesellingplatforms\": “WHATNOT_TIKTOK_LIVE” \n    \"sid\": \"p4680863.l205173\"\n  }"
+  },
+  {
+    "name": "What will you sell live page viewed",
+    "eventKey": "what_will_you_sell_live_page_view",
+    "trigger": "When user lands on the page “What will you sell live”",
+    "payload": " pageId: 4680862\n\"eventFamily\": \"SLRONB\",\n\"eventAction\": \"NODE_PAGE_IMP\"\n\"eventProperty\": {\n    \"onboardingflow\": LIVE\n“pagecontent”: collect_categories\n  }"
+  },
+  {
+    "name": "Continue clicked — What will you sell live",
+    "eventKey": "continue_clicked_what_will_you_sell_live",
+    "trigger": "When user clicks on “Continue”",
+    "payload": " \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680863.l205174\"\n  }"
+  },
+  {
+    "name": "Live Studio page viewed",
+    "eventKey": "live_studio_page_view",
+    "trigger": "When user lands on the page “Live Studio”",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Events clicked",
+    "eventKey": "events_click",
+    "trigger": "When user clicks on “Events”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\":p4681902.m182219.l205209 \n  }"
+  },
+  {
+    "name": "Insights clicked",
+    "eventKey": "insights_click",
+    "trigger": "When user clicks on “Insights”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l205210 \n}"
+  },
+  {
+    "name": "Shipments clicked",
+    "eventKey": "shipments_click",
+    "trigger": "When user clicks on “Shipments”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\":4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\":p4681902.m182219.l207228\n  }"
+  },
+  {
+    "name": "Orders clicked",
+    "eventKey": "orders_click",
+    "trigger": "When user clicks on “Orders”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.207228\n  }"
+  },
+  {
+    "name": "Seller Hub clicked",
+    "eventKey": "seller_hub_click",
+    "trigger": "When user clicks on “Seller Hub”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207089\n  }"
+  },
+  {
+    "name": "Home clicked",
+    "eventKey": "home_click",
+    "trigger": "When user clicks on “Home”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4681902.m182219.l205208\"\n  }"
+  },
+  {
+    "name": "Resource Center clicked",
+    "eventKey": "resource_center_click",
+    "trigger": "When user clicks on “Resource Center”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207281 \n  }"
+  },
+  {
+    "name": "Live Seller Support clicked",
+    "eventKey": "live_seller_support_click",
+    "trigger": "When user clicks on “Live Seller Support”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l205215\n  }"
+  },
+  {
+    "name": "Settings and Policies clicked",
+    "eventKey": "settings_and_policies_click",
+    "trigger": "When user clicks on “Settings and Policies”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207288\n  }"
+  },
+  {
+    "name": "Set up shipping clicked",
+    "eventKey": "set_up_shipping_click",
+    "trigger": "When user clicks on “Set up shipping”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 -(goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207282\n  }"
+  },
+  {
+    "name": "Read the guide clicked",
+    "eventKey": "read_the_guide_click",
+    "trigger": "When user clicks on “Read the guide”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207295 \n  }"
+  },
+  {
+    "name": "How it works clicked — step 6",
+    "eventKey": "how_it_works_click_2",
+    "trigger": "When user clicks on “See how it works”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207285\n  }"
+  },
+  {
+    "name": "Meet the seller clicked",
+    "eventKey": "meet_the_seller_click",
+    "trigger": "When user clicks on “Meet the seller”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207291\n  }"
+  },
+  {
+    "name": "eBay Live Selling Fees clicked",
+    "eventKey": "ebay_live_selling_fees_click",
+    "trigger": "When user clicks on “eBay Live Selling Fees”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207299\n  }"
+  },
+  {
+    "name": "Add listings and understand formats clicked",
+    "eventKey": "add_listings_and_understand_formats_click",
+    "trigger": "When user clicks on “Add listings and understand formats”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207308\n  }"
+  },
+  {
+    "name": "before you go live clicked",
+    "eventKey": "before_you_go_live_click",
+    "trigger": "When user clicks on “setup shipping” within “before you go live” module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207286\n  }"
+  },
+  {
+    "name": "before you go live clicked — step 6",
+    "eventKey": "before_you_go_live_click_2",
+    "trigger": "When user clicks on “create first event” within “before you go live” module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263(goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207284\n  }"
+  },
+  {
+    "name": "Shipping clicked",
+    "eventKey": "shipping_click",
+    "trigger": "When user clicks on “Shipping”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263(goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l205211\n  }"
+  },
+  {
+    "name": "Team Access clicked",
+    "eventKey": "team_access_click",
+    "trigger": "When user clicks on “Team Access”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263(goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l\n  }"
+  },
+  {
+    "name": "Contact Us clicked",
+    "eventKey": "contact_us_click",
+    "trigger": "When user clicks on “Contact Us”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263(goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l\n  }"
+  },
+  {
+    "name": "Live Studio page viewed — step 7",
+    "eventKey": "live_studio_page_view_2",
+    "trigger": "When user lands on the page “Live Studio”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Create event clicked",
+    "eventKey": "create_event_click",
+    "trigger": "When user clicks on “Create event”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207351\n  }"
+  },
+  {
+    "name": "Create event listings with pre-filled information clicked",
+    "eventKey": "create_event_listings_with_pre_filled_information_click",
+    "trigger": "When user clicks on “learn more” within “Create event listings with pre-filled information”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207292\n  }"
+  },
+  {
+    "name": "Creating your first event clicked",
+    "eventKey": "creating_your_first_event_click",
+    "trigger": "When user clicks on “learn more” within “Creating your first event”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207289\n  }"
+  },
+  {
+    "name": "Read the guide clicked — step 7",
+    "eventKey": "read_the_guide_click_2",
+    "trigger": "When user clicks on “Read the guide” within “Create an eBay Live event",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207295\n  }"
+  },
+  {
+    "name": "Use auction and Buy it Now Listings clicked",
+    "eventKey": "use_auction_and_buy_it_now_listings_click",
+    "trigger": "When user clicks on “learn more” within “Use auction and Buy it Now Listings”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207290\n  }"
+  },
+  {
+    "name": "add listing by item ID or URL clicked",
+    "eventKey": "add_listing_by_item_id_or_url_click",
+    "trigger": "When user clicks on “add listing by item ID or URL”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207298\n\n  }"
+  },
+  {
+    "name": "ebay live selling fees clicked",
+    "eventKey": "ebay_live_selling_fees_click_2",
+    "trigger": "When user clicks on “ebay live selling fees”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207300 l207299\n  }"
+  },
+  {
+    "name": "add listings from ebay store clicked",
+    "eventKey": "add_listings_from_ebay_store_click",
+    "trigger": "When user clicks on “add listings from ebay store”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207302 l207300\n  }"
+  },
+  {
+    "name": "understand the ebay live policy clicked",
+    "eventKey": "understand_the_ebay_live_policy_click",
+    "trigger": "When user clicks on “understand the ebay live policy”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207313 l207293\n  }"
+  },
+  {
+    "name": "Live Studio page viewed — step Derek Dorr8",
+    "eventKey": "live_studio_page_view_3",
+    "trigger": "When user lands on the page “Live Studio”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\nse\n  }"
+  },
+  {
+    "name": "Add listings clicked",
+    "eventKey": "add_listings_click",
+    "trigger": "When user clicks on “Add listings” within the events module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207283\n  }"
+  },
+  {
+    "name": "manage event clicked",
+    "eventKey": "manage_event_click",
+    "trigger": "When user clicks on “manage event” within the events module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207326\n  }"
+  },
+  {
+    "name": "before you go live clicked — step Derek Dorr8",
+    "eventKey": "before_you_go_live_click_3",
+    "trigger": "When user clicks on “Add listings to event” from “before you go live” module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207329\n  }"
+  },
+  {
+    "name": "before you go module clicked",
+    "eventKey": "before_you_go_module_click",
+    "trigger": "When user clicks on “learn how to stream” from “before you go module”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207294 l207356\n  }"
+  },
+  {
+    "name": "Create event listings with pre-filled information clicked — step Derek Dorr8",
+    "eventKey": "create_event_listings_with_pre_filled_information_click_2",
+    "trigger": "When user clicks on “Read the guide” within the “Create event listings with pre-filled information”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207297 l207294\n  }"
+  },
+  {
+    "name": "Use Auction & Buy it Now Listings clicked",
+    "eventKey": "use_auction_buy_it_now_listings_click",
+    "trigger": "When user clicks on “Learn More” within “Use Auction & Buy it Now Listings”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207320 l207290\n  }"
+  },
+  {
+    "name": "Set up your streaming space clicked",
+    "eventKey": "set_up_your_streaming_space_click",
+    "trigger": "When user clicks on “Learn more” within “Set up your streaming space”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207303 l207320\n  }"
+  },
+  {
+    "name": "Live Studio page viewed — step 9",
+    "eventKey": "live_studio_page_view_4",
+    "trigger": "When user lands on the page “Live Studio”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventTypOnsiteClick_Selling_AddListingsBeforeLiveModulee\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Learn to stream clicked",
+    "eventKey": "learn_to_stream_click",
+    "trigger": "When user clicks on “Learn to stream” within the events module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207287 \n  }"
+  },
+  {
+    "name": "Stream with your phone clicked",
+    "eventKey": "stream_with_your_phone_click",
+    "trigger": "When user clicks on “Read the guide” within “Stream with your phone” module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l\n207310\n  }"
+  },
+  {
+    "name": "Organize and manage your item line-up clicked",
+    "eventKey": "organize_and_manage_your_item_line_up_click",
+    "trigger": "When user clicks on “Learn more” within “Organize and manage your item line-up” module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207307\n  }"
+  },
+  {
+    "name": "Engage with viewers during your event clicked",
+    "eventKey": "engage_with_viewers_during_your_event_click",
+    "trigger": "When user clicks on “Learn more” within “Engage with viewers during your event”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263  (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207322\n  }"
+  },
+  {
+    "name": "Start video stream and go live clicked",
+    "eventKey": "start_video_stream_and_go_live_click",
+    "trigger": "When user clicks on “Start video stream and go live”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207305\n  }"
+  },
+  {
+    "name": "Setup your streaming space clicked",
+    "eventKey": "setup_your_streaming_space_click",
+    "trigger": "When user clicks on “Setup your streaming space”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263  (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207301\n  }"
+  },
+  {
+    "name": "Practice before you go live clicked",
+    "eventKey": "practice_before_you_go_live_click",
+    "trigger": "When user clicks on “Practice before you go live”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207309 l207322\n  }"
+  },
+  {
+    "name": "Stream with OBS clicked",
+    "eventKey": "stream_with_obs_click",
+    "trigger": "When user clicks on “Stream with OBS”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263  (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207311\n  }"
+  },
+  {
+    "name": "Live Studio page viewed — step 10",
+    "eventKey": "live_studio_page_view_5",
+    "trigger": "When user lands on the page “Live Studio”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Share clicked",
+    "eventKey": "share_click",
+    "trigger": "When user clicks on “Share” within the events module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207350\n  }"
+  },
+  {
+    "name": "Read the guide clicked — step 10",
+    "eventKey": "read_the_guide_click_3",
+    "trigger": "When the user clicks on “Read the guide”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207317\n  }"
+  },
+  {
+    "name": "Learn more clicked",
+    "eventKey": "learn_more_click",
+    "trigger": "When the user clicks on “Learn more” within Prepare inventory for your event” module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207318\n  }"
+  },
+  {
+    "name": "Learn more clicked — step 10",
+    "eventKey": "learn_more_click_2",
+    "trigger": "When the user clicks on “Learn more” within Engage your viewers during your event” module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207322\n  }"
+  },
+  {
+    "name": "Start Video Stream and Go Live",
+    "eventKey": "start_video_stream_and_go_live",
+    "trigger": "Start Video Stream and Go Live",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207305\n  }"
+  },
+  {
+    "name": "Practice before you go live clicked — step 10",
+    "eventKey": "practice_before_you_go_live_click_2",
+    "trigger": "When user clicks on “Practice before you go live”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207309 l207322\n  }"
+  },
+  {
+    "name": "In-stream metrics clicked",
+    "eventKey": "in_stream_metrics_click",
+    "trigger": "When the user clicks on “In-stream metrics”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207332\n  }"
+  },
+  {
+    "name": "Share Events page page viewed",
+    "eventKey": "share_events_page_page_view",
+    "trigger": "When user lands on the page “Share Events page”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Event Information clicked",
+    "eventKey": "event_information_click",
+    "trigger": "When user clicks on “Event Information”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\":4613028 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4613028.m183281.l206992\n  }"
+  },
+  {
+    "name": "Listings clicked",
+    "eventKey": "listings_click",
+    "trigger": "When user clicks on “Listings”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\":4613028 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4613028.m183281.l206991\n  }"
+  },
+  {
+    "name": "Share event clicked",
+    "eventKey": "share_event_click",
+    "trigger": "When user clicks on “Share event”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4613028 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4613028.m183281.l206993\n  }"
+  },
+  {
+    "name": "Stream Manager clicked",
+    "eventKey": "stream_manager_click",
+    "trigger": "When user clicks on “Stream Manager”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\":4613028 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4613028.m183281.l206994\n  }"
+  },
+  {
+    "name": "Events clicked — step 11",
+    "eventKey": "events_click_2",
+    "trigger": "When user clicks on “Events” on the side menu bar",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l205209\n  }"
+  },
+  {
+    "name": "Copy link icon clicked",
+    "eventKey": "copy_link_icon_click",
+    "trigger": "When user clicks on “Copy link icon” of QR code for this event",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4613028 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4613028.m183281.l206811\n}"
+  },
+  {
+    "name": "Copy link icon clicked — step 11",
+    "eventKey": "copy_link_icon_click_2",
+    "trigger": "When user clicks on “Copy link icon” of QR code for your All events page",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4613028 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4613028.m183281.207810\n\n  }"
+  },
+  {
+    "name": "Page page viewed",
+    "eventKey": "page_page_view",
+    "trigger": "When user lands on the Live Studio Home page",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Go Live clicked",
+    "eventKey": "go_live_click",
+    "trigger": "When user clicks on “Go Live” within Events module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207355\n  }"
+  },
+  {
+    "name": "Manage event clicked",
+    "eventKey": "manage_event_click_2",
+    "trigger": "When user clicks on “Manage event” within Events module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207348\n  }"
+  },
+  {
+    "name": "See all clicked",
+    "eventKey": "see_all_click",
+    "trigger": "When user clicks on “See all”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207349\n  }"
+  },
+  {
+    "name": "Fulfillmentfi best practices clicked",
+    "eventKey": "fulfillmentfi_best_practices_click",
+    "trigger": "When user clicks on “Watch” within the \"Fulfillmentfi best practices”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207317\n  }"
+  },
+  {
+    "name": "Insights clicked — step 12",
+    "eventKey": "insights_click_2",
+    "trigger": "When user clicks on “See story” within “Insights” module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207304\n  }"
+  },
+  {
+    "name": "Live Seller fees clicked",
+    "eventKey": "live_seller_fees_click",
+    "trigger": "When user clicks on “Live Seller fees” within Explore resource module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207318\n  }"
+  },
+  {
+    "name": "Understand the eBay Live Policy clicked",
+    "eventKey": "understand_the_ebay_live_policy_click_2",
+    "trigger": "When user clicks on “Understand the eBay Live Policy”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207332\n\n  }"
+  },
+  {
+    "name": "Ship orders page viewed",
+    "eventKey": "ship_orders_page_view",
+    "trigger": "When user lands on the Live Studio Home page with “Ship orders” module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Ship Orders clicked",
+    "eventKey": "ship_orders_click",
+    "trigger": "When user clicks on “Ship Orders”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207354\n\n  }"
+  },
+  {
+    "name": "Verify Identity clicked",
+    "eventKey": "verify_identity_click",
+    "trigger": "When user clicks on “Verify Identity”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207352\n  }"
+  },
+  {
+    "name": "See all clicked — step 13",
+    "eventKey": "see_all_click_2",
+    "trigger": "When user clicks on “See all”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207349\n  }"
+  },
+  {
+    "name": "Create event clicked — step 13",
+    "eventKey": "create_event_click_2",
+    "trigger": "When user clicks on “Create event”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207351\n  }"
+  },
+  {
+    "name": "Watch clicked",
+    "eventKey": "watch_click",
+    "trigger": "When user clicks on “Watch” within the “",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207315\n  }"
+  },
+  {
+    "name": "Verify identity page viewed",
+    "eventKey": "verify_identity_page_view",
+    "trigger": "When user lands on the Live Studio Home page with “Verify identity” module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Verify Identity clicked — step 14",
+    "eventKey": "verify_identity_click_2",
+    "trigger": "When user clicks on “Verify Identity”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207352\n  }"
+  },
+  {
+    "name": "Your seller account is restricted shown",
+    "eventKey": "your_seller_account_is_restricted_viewed",
+    "trigger": "On module Impression of “Your seller account is restricted”",
+    "payload": "\"eventFamily\": “SLRONB”,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": 4681902\n  \"eventProperty\": {\n    “mi”: \"183499\"\n   }"
+  },
+  {
+    "name": "Update Account Details clicked",
+    "eventKey": "update_account_details_click",
+    "trigger": "When the user clicks on “Update Account Details”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l207353\n  }"
+  },
+  {
+    "name": "Built to grow your business shown",
+    "eventKey": "built_to_grow_your_business_viewed",
+    "trigger": "On module impression “Built to grow your business”",
+    "payload": "\"eventFamily\": “SLRONB”,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n    “mi”: \"\"\n   }"
+  },
+  {
+    "name": "Register now clicked",
+    "eventKey": "register_now_click",
+    "trigger": "When the user clicks on “Register now”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \n  }"
+  },
+  {
+    "name": "Explore pricing clicked",
+    "eventKey": "explore_pricing_click",
+    "trigger": "When the user clicks on “Explore pricing”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \n  }"
+  },
+  {
+    "name": "Sell live on eBay page viewed — step 17",
+    "eventKey": "sell_live_on_ebay_page_view_2",
+    "trigger": "When user lands on the “Sell live on eBay” page",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4686463 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Registered business with an official tax ID clicked",
+    "eventKey": "registered_business_with_an_official_tax_id_click",
+    "trigger": "When the user clicks on “Registered business with an official tax ID”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4686463 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4686463.m182219.l208009\n  }"
+  },
+  {
+    "name": "Individual seller operating under my name clicked",
+    "eventKey": "individual_seller_operating_under_my_name_click",
+    "trigger": "When the user clicks on “Individual seller operating under my name”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4686463 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4686463.m182219.l208008\n  }"
+  },
+  {
+    "name": "Join the waitlist page viewed",
+    "eventKey": "join_the_waitlist_page_view",
+    "trigger": "When the user lands on the “Join the waitlist” page",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4685685 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Join the waitlist clicked",
+    "eventKey": "join_the_waitlist_click",
+    "trigger": "When the user clicks on “Join the waitlist”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4685685 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4686307.m183739.l207828\n  }"
+  },
+  {
+    "name": "You’re on the waitlist page viewed",
+    "eventKey": "youre_on_the_waitlist_page_view",
+    "trigger": "When the user lands on the “You’re on the waitlist” page",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Got it clicked",
+    "eventKey": "got_it_click",
+    "trigger": "When the user clicks on “Got it”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\":4685685 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4686308.m183739.l207829\n  }"
+  },
+  {
+    "name": "You can’t sell on eBay page viewed",
+    "eventKey": "you_cant_sell_on_ebay_page_view",
+    "trigger": "When the user lands on “You can’t sell on eBay”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Contact us clicked",
+    "eventKey": "contact_us_click_2",
+    "trigger": "When the user clicks on “Contact us”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l205529\n  }"
+  },
+  {
+    "name": "Continue to Seller hub clicked",
+    "eventKey": "continue_to_seller_hub_click",
+    "trigger": "When the user clicks on “Continue to Seller hub”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l205530\n  }"
+  },
+  {
+    "name": "pending/manual review page viewed",
+    "eventKey": "pending_manual_review_page_view",
+    "trigger": "When the user lands on the Live studio page with “pending/manual review”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Get started clicked",
+    "eventKey": "get_started_click",
+    "trigger": "When the user clicks on “Get started”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": p4681902.m182219.l205213\n  }"
+  },
+  {
+    "name": "Soft failed verification page viewed",
+    "eventKey": "soft_failed_verification_page_view",
+    "trigger": "When the user lands on the Live Studio page with “Soft failed verification”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Welcome back, <username> page viewed",
+    "eventKey": "welcome_back_page_view",
+    "trigger": "When user lands on “Welcome back, <username>” page",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n\"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n\n  }"
+  },
+  {
+    "name": "Go to orders clicked",
+    "eventKey": "go_to_orders_click",
+    "trigger": "When user clicks on “Go to orders”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\":4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\": p4681902.m182219.l207354\n  }"
+  },
+  {
+    "name": "Fulfill orders after your eBay live event clicked",
+    "eventKey": "fulfill_orders_after_your_ebay_live_event_click",
+    "trigger": "When user clicks on “Read the guide” under “Fulfill orders after your eBay live event”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\": p4681902.m182219.l207315  \n}"
+  },
+  {
+    "name": "Track real-time metrics during your event clicked",
+    "eventKey": "track_real_time_metrics_during_your_event_click",
+    "trigger": "When user clicks on “Learn more” under “Track real-time metrics during your event”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\":p4681902.m182219.l207314 \n  }"
+  },
+  {
+    "name": "Review video receipts clicked",
+    "eventKey": "review_video_receipts_click",
+    "trigger": "When user clicks on “Learn more” under “Review video receipts”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\":p4681902.m182219.l207316 \n  }"
+  },
+  {
+    "name": "Live selling best practices clicked",
+    "eventKey": "live_selling_best_practices_click",
+    "trigger": "When user clicks on “Live selling best practices” under Explore resources",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\":p4681902.m182219.l207306\n  }"
+  },
+  {
+    "name": "First month guidance clicked",
+    "eventKey": "first_month_guidance_click",
+    "trigger": "When user clicks on “First month guidance” under Explore resources",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\":p4681902.m182219.l207325\n  }"
+  }
+]

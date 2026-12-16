@@ -1,0 +1,758 @@
+[
+  {
+    "name": "Sign-in page viewed",
+    "eventKey": "sign_in_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_Signin",
+    "payload": "  \"eventFamily\": IDENTITY,\n  \"eventAction\": “NODE_PAGE_IMP”, // per discussion with tracking team\n  \"pageId\"/\"operationID\": 2487283 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n  }\n\n"
+  },
+  {
+    "name": "Continue clicked on Sign-in",
+    "eventKey": "continue_clicked_on_sign_in",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Signin_Continue",
+    "payload": "  \"eventFamily\": IDENTITY,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 2487283 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p2487285.m5021.l46828\"\n  }"
+  },
+  {
+    "name": "Sign in clicked on Sign-in",
+    "eventKey": "sign_in_clicked_on_sign_in",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Signin_Signin",
+    "payload": "\"eventFamily\": IDENTITY,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 2487283 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p2487285.m5021.l160982\"\n  }"
+  },
+  {
+    "name": "Create account clicked on Sign-in",
+    "eventKey": "create_account_clicked_on_sign_in",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Signin_CreateAccount",
+    "payload": "  \"eventFamily\": IDENTITY,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 2487282(goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p2487285.l9319\"\n  }"
+  },
+  {
+    "name": "Google clicked on Sign-in",
+    "eventKey": "google_clicked_on_sign_in",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Signin_Google",
+    "payload": "  \"eventFamily\": IDENTITY,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 2487282(goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p2487285.m5021.l160975\"\n  }"
+  },
+  {
+    "name": "Facebook clicked on Sign-in",
+    "eventKey": "facebook_clicked_on_sign_in",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Signin_Facebook",
+    "payload": "  \"eventFamily\": IDENTITY,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 2487282(goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p2487285.m5021.l160976\"\n  }"
+  },
+  {
+    "name": "Apple clicked on Sign-in",
+    "eventKey": "apple_clicked_on_sign_in",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Signin_Apple",
+    "payload": "  \"eventFamily\": IDENTITY,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 2487282(goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p2487285.m5021.l160977\"\n  }"
+  },
+  {
+    "name": "Stay signed in — Sign-in",
+    "eventKey": "stay_signed_in_sign_in",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Signin_StaySignedIn",
+    "payload": "  \"eventFamily\": IDENTITY,\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"SELECT/UNSELECT\",\n  \"pageId\"/\"operationID\": 2487282 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p2487282.m164180.l179238\"\n  }"
+  },
+  {
+    "name": "Account Creation page viewed",
+    "eventKey": "account_creation_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_AccountCreation",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"CLIENT_PAGE_VIEW\",\n  \"pageId\"/\"operationID\": 4439064 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Account clicked on Account Creation Create Business",
+    "eventKey": "account_clicked_on_account_creation_create_business",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_AccountCreation_CreateBusinesssAccount",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4439064 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"businessregion\": <selected region>\n    \"sid\": \"p4439064.l47252\"\n  }"
+  },
+  {
+    "name": "Region clicked on Account Creation",
+    "eventKey": "region_clicked_on_account_creation",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_AccountCreation_Region",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4439064 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n     \"businessregion\": <selected region>\n    \"sid\": \"p4439064.l204988\"\n  }"
+  },
+  {
+    "name": "In clicked on Account Creation Sign",
+    "eventKey": "in_clicked_on_account_creation_sign",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_AccountCreation_SignIn",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4439064 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"businessregion\": <selected region>\n    \"sid\": \"p4439064.l199748\"\n  }"
+  },
+  {
+    "name": "Email Verification page viewed",
+    "eventKey": "email_verification_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_EmailVerification",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"CLIENT_PAGE_VIEW\",\n  \"pageId\"/\"operationID\": 3234454 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Email clicked on Email Verification Edit",
+    "eventKey": "email_clicked_on_email_verification_edit",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_EmailVerification_EditEmail",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3234454 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p3234454.l50816\"\n  }"
+  },
+  {
+    "name": "Cancel clicked on Email Verification",
+    "eventKey": "cancel_clicked_on_email_verification",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_EmailVerification_Cancel",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3234454 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p3234454.l50813\"\n  }"
+  },
+  {
+    "name": "Verify clicked on Email Verification",
+    "eventKey": "verify_clicked_on_email_verification",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_EmailVerification_Verify",
+    "payload": "\"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3234454 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p3234454.l50812\"\n  }"
+  },
+  {
+    "name": "Resend clicked on Email Verification",
+    "eventKey": "resend_clicked_on_email_verification",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_EmailVerification_Resend",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3234454 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p3234454.l50814\"\n  }"
+  },
+  {
+    "name": "In clicked on Email Verification Sign",
+    "eventKey": "in_clicked_on_email_verification_sign",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_EmailVerification_SignIn",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3234454 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p3234454.l199748\"\n  }"
+  },
+  {
+    "name": "Change Your Email page viewed",
+    "eventKey": "change_your_email_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_ChangeYourEmail",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"CLIENT_PAGE_VIEW\",\n  \"pageId\"/\"operationID\": 3234458 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Save clicked on Change Email",
+    "eventKey": "save_clicked_on_change_email",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_ChangeEmail_Save",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3234458 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p3234458.l50817\"\n  }"
+  },
+  {
+    "name": "Cancel clicked on Change Email",
+    "eventKey": "cancel_clicked_on_change_email",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_ChangeEmail_Cancel",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3234458 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p3234458.l50818\"\n  }"
+  },
+  {
+    "name": "In clicked on Change Email Sign",
+    "eventKey": "in_clicked_on_change_email_sign",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_ChangeEmail_SignIn",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3234458 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p3234458.l199748\"\n  }"
+  },
+  {
+    "name": "Phone Verification page viewed",
+    "eventKey": "phone_verification_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_PhoneVerification",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"CLIENT_PAGE_VIEW\",\n  \"pageId\"/\"operationID\": 4469097 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Continue clicked on Phone Verification",
+    "eventKey": "continue_clicked_on_phone_verification",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_PhoneVerification_Continue",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4469097 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4469097.l51533\"\n  }"
+  },
+  {
+    "name": "In clicked on Phone Verification Sign",
+    "eventKey": "in_clicked_on_phone_verification_sign",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_PhoneVerification_SignIn",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4469097 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4469097.l199748\"\n  }"
+  },
+  {
+    "name": "Phone Verification Code page viewed",
+    "eventKey": "phone_verification_code_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_PhoneVerificationCode",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"CLIENT_PAGE_VIEW\",\n  \"pageId\"/\"operationID\": 4469099 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Phone clicked on Phone Verification Code Edit",
+    "eventKey": "phone_clicked_on_phone_verification_code_edit",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_PhoneVerificationCode_EditPhone",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4469099 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4469099.l204989\"\n  }"
+  },
+  {
+    "name": "Resend clicked on Phone Verification Code",
+    "eventKey": "resend_clicked_on_phone_verification_code",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_PhoneVerificationCode_Resend",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4469099 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4469099.l46920\"\n  }"
+  },
+  {
+    "name": "In clicked on Phone Verification Code Sign",
+    "eventKey": "in_clicked_on_phone_verification_code_sign",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_PhoneVerificationCode_SignIn",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4469099 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4469099.l199748\"\n  }"
+  },
+  {
+    "name": "Create Username page viewed",
+    "eventKey": "create_username_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_CreateUsername",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"CLIENT_PAGE_VIEW\",\n  \"pageId\"/\"operationID\": 3319727 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Skip clicked on Create Username",
+    "eventKey": "skip_clicked_on_create_username",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_CreateUsername_Skip",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3319727 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p3319727.l51561\"\n  }"
+  },
+  {
+    "name": "Continue clicked on Create Username",
+    "eventKey": "continue_clicked_on_create_username",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_CreateUsername_Continue",
+    "payload": " \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3319727 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p3319727.l52488\"\n  }"
+  },
+  {
+    "name": "About Your Business page viewed",
+    "eventKey": "about_your_business_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_AboutYourBusiness",
+    "payload": "\"eventFamily\": \"SLRONB\",\n\"eventAction\": \"NODE_PAGE_IMP\"\n pageId/operationId: 4680862 (goes as “cp” in event tracer)\n\"eventProperty\": {\n    \"onboardingflow\": LIVE\n“Pagecontent”: collect_sales\n  }"
+  },
+  {
+    "name": "Continue clicked on About Your Business",
+    "eventKey": "continue_clicked_on_about_your_business",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_AboutYourBusiness_Continue",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680863.l205173\"\n  }"
+  },
+  {
+    "name": "Platforms clicked on About Your Business Other Live Shopping",
+    "eventKey": "platforms_clicked_on_about_your_business_other_live_shopping",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_AboutYourBusiness_OtherLiveShoppingPlatforms",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680863.l205168\"\n  }"
+  },
+  {
+    "name": "Marketplaces clicked on About Your Business Online",
+    "eventKey": "marketplaces_clicked_on_about_your_business_online",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_AboutYourBusiness_OnlineMarketplaces",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680863.l205169\"\n  }"
+  },
+  {
+    "name": "Store clicked on About Your Business My Own Online",
+    "eventKey": "store_clicked_on_about_your_business_my_own_online",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_AboutYourBusiness_MyOwnOnlineStore",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680863.l205170\"\n  }"
+  },
+  {
+    "name": "Stores clicked on About Your Business In Physical",
+    "eventKey": "stores_clicked_on_about_your_business_in_physical",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_AboutYourBusiness_InPhysicalStores",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680863.l205171\"\n  }"
+  },
+  {
+    "name": "Revenue clicked on About Your Business Annual",
+    "eventKey": "revenue_clicked_on_about_your_business_annual",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_AboutYourBusiness_AnnualRevenue",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680863.l205172\"\n  }"
+  },
+  {
+    "name": "Primary Category page viewed",
+    "eventKey": "primary_category_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_PrimaryCategory",
+    "payload": " pageId: 4680862\n\"eventFamily\": \"SLRONB\",\n\"eventAction\": \"NODE_PAGE_IMP\"\n\"eventProperty\": {\n    \"onboardingflow\": LIVE\n“pagecontent”: collect_categories\n  }"
+  },
+  {
+    "name": "Select category — Primary Category",
+    "eventKey": "select_category_primary_category",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_PrimaryCategory_SelectCategory",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"category\": <category>\n    \"sid\": \"p<pageId>.l<linkid>\"\n  }"
+  },
+  {
+    "name": "Continue clicked on Primary Category",
+    "eventKey": "continue_clicked_on_primary_category",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_PrimaryCategory_Continue",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680863.l205174\"\n  }"
+  },
+  {
+    "name": "Account Created page viewed",
+    "eventKey": "account_created_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_AccountCreated",
+    "payload": "  pageId: 4681442\n\"eventFamily\": \"SLRONB\",\n\"eventAction\": \"NODE_PAGE_IMP\"\n\"eventProperty\": {\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Setup clicked on Account Created Complete Account",
+    "eventKey": "setup_clicked_on_account_created_complete_account",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_AccountCreated_CompleteAccountSetup",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4681442 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4681442.l205175\"\n  }"
+  },
+  {
+    "name": "Exploring clicked on Account Created Start",
+    "eventKey": "exploring_clicked_on_account_created_start",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_AccountCreated_StartExploring",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680863 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4681442.l205176\"\n  }"
+  },
+  {
+    "name": "Studio page viewed",
+    "eventKey": "studio_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_Studio",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Onboarding clicked on Studio Side Bar",
+    "eventKey": "onboarding_clicked_on_studio_side_bar",
+    "trigger": "Not specified as a trigger; source event name: ClickOnsite_eBayLive_SellerSide_Studio_SideBar_Onboarding",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205208\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Events clicked on Studio Side Bar",
+    "eventKey": "events_clicked_on_studio_side_bar",
+    "trigger": "Not specified as a trigger; source event name: ClickOnsite_eBayLive_SellerSide_Studio_SideBar_Events",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205209\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Insights clicked on Studio Side Bar",
+    "eventKey": "insights_clicked_on_studio_side_bar",
+    "trigger": "Not specified as a trigger; source event name: ClickOnsite_eBayLive_SellerSide_Studio_SideBar_Insights",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205210\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Policies clicked on Studio Side Bar Shipping",
+    "eventKey": "policies_clicked_on_studio_side_bar_shipping",
+    "trigger": "Not specified as a trigger; source event name: ClickOnsite_eBayLive_SellerSide_Studio_SideBar_ShippingPolicies",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205211\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Access clicked on Studio Side Bar Team",
+    "eventKey": "access_clicked_on_studio_side_bar_team",
+    "trigger": "Not specified as a trigger; source event name: ClickOnsite_eBayLive_SellerSide_Studio_SideBar_TeamAccess",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205212\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Continue clicked on Studio",
+    "eventKey": "continue_clicked_on_studio",
+    "trigger": "Not specified as a trigger; source event name: ClickOnsite_eBayLive_SellerSide_Studio_Continue",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205213\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Store clicked on Studio Whats In",
+    "eventKey": "store_clicked_on_studio_whats_in",
+    "trigger": "Not specified as a trigger; source event name: ClickOnsite_eBayLive_SellerSide_Studio_WhatsInStore",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": <pageId> (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\": \"p<pageid>.m182219.l<linkid>\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Watch clicked on Studio",
+    "eventKey": "watch_clicked_on_studio",
+    "trigger": "Not specified as a trigger; source event name: ClickOnsite_eBayLive_SellerSide_Studio_Watch",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205214\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Us clicked on Studio Contact",
+    "eventKey": "us_clicked_on_studio_contact",
+    "trigger": "Not specified as a trigger; source event name: ClickOnsite_eBayLive_SellerSide_Studio_ContactUs",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205215\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Clicks clicked on Studio Global Header",
+    "eventKey": "clicks_clicked_on_studio_global_header",
+    "trigger": "Not specified as a trigger; source event name: ClickOnsite_eBayLive_SellerSide_Studio_GlobalHeaderClicks",
+    "payload": "All Trackings on global header should maintain trackable on the Green Room page.\n\nModule Id: 570?\n\nPossible request to add following attribute to the tracking: \n\"eventProperty\": {\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }\n"
+  },
+  {
+    "name": "Seller Application Business Type page viewed",
+    "eventKey": "seller_application_business_type_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_SellerApplication_BusinessType",
+    "payload": "  \"eventFamily\": “SLRONB”,\n  \"eventAction\": \"NODE_PAGE_IMP\",\n  \"pageId\"/\"operationID\": 2564127 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"pagecontent\": business_type\n  }\n\nGovernance: If this page impression is being emitted on node service, follow the following patterns:\n\nIf this is a single page application, we need a tag to differentiate between screens. Please consider NODE_PAGE_IMP for all page impression on node service, NOT CLIENT_PAGE_VIEW"
+  },
+  {
+    "name": "Continue clicked on Seller Application Business Type",
+    "eventKey": "continue_clicked_on_seller_application_business_type",
+    "trigger": "Not specified as a trigger; source event name: ClickOnsite_eBayLive_SellerSide_SellerApplication_BusinessType_Continue",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": business_type\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l169001\"\n  }"
+  },
+  {
+    "name": "Business type — Seller Application Business Type",
+    "eventKey": "business_type_seller_application_business_type",
+    "trigger": "Not specified as a trigger; source event name: ClickOnsite_eBayLive_SellerSide_SellerApplication_BusinessType_BusinessType",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": business_type\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l171101|171102|171103|171104\"\n  }"
+  },
+  {
+    "name": "Seller Application Business Details page viewed",
+    "eventKey": "seller_application_business_details_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_SellerApplication_BusinessDetails",
+    "payload": " \"eventFamily\": “SLRONB”,\n  \"eventAction\": \"NODE_PAGE_IMP\",\n  \"pageId\"/\"operationID\": 2564287 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"pagecontent\": business_details\n  } "
+  },
+  {
+    "name": "Continue clicked on Seller Application Business Details",
+    "eventKey": "continue_clicked_on_seller_application_business_details",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_BusinessDetails_Continue",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": business_details\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l176879\"\n  }"
+  },
+  {
+    "name": "Save and exit clicked on Seller Application Business Details",
+    "eventKey": "save_and_exit_clicked_on_seller_application_business_details",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_BusinessDetails_SaveAndExit",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l205054\"\n    \"pagecontent\": business_details\n  }"
+  },
+  {
+    "name": "Seller Application Business Details Phone Verification page viewed",
+    "eventKey": "seller_application_business_details_phone_verification_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_SellerApplication_BusinessDetails_PhoneVerification",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 3346332 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": phone_verification\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Text me clicked on Seller Application Business Details Phone Verification",
+    "eventKey": "text_me_clicked_on_seller_application_business_details_phone_verification",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_BusinessDetails_PhoneVerification_TextMe",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3346332 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": phone_verification\n    \"onboardingflow\": LIVE\n    \"stepupoption\": text_me\n    \"sid\": \"p3346332.m70594.l174778\"\n  }"
+  },
+  {
+    "name": "Call me clicked on Seller Application Business Details Phone Verification",
+    "eventKey": "call_me_clicked_on_seller_application_business_details_phone_verification",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_BusinessDetails_PhoneVerification_CallMe",
+    "payload": "  \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3346332 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": phone_verification\n    \"onboardingflow\": LIVE\n    \"stepupoption\": call_me\n    \"sid\": \"p3346332.m70594.l174778\"\n  }"
+  },
+  {
+    "name": "Seller application service API activity",
+    "eventKey": "seller_application_service_api_activity",
+    "trigger": "Not specified as a trigger; source event name: Service level APIs to track :",
+    "payload": "\"eventProperty\": {\n    \"pageName\": authHub__GetAvavilableAuthMethod\n    \"onboardingflow\": live_seller_registration\n  }"
+  },
+  {
+    "name": "Seller Application Business Details Phone Verification Code page viewed",
+    "eventKey": "seller_application_business_details_phone_verification_code_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_SellerApplication_BusinessDetails_PhoneVerificationCode",
+    "payload": " \"eventFamily\": \"IDENTITY\",\n  \"eventAction\": \"CLIENT_PAGE_VIEW\",\n  \"pageId\"/\"operationID\": 3346332 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": phone_verification_code\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Seller Application Primary Contact page viewed",
+    "eventKey": "seller_application_primary_contact_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_SellerApplication_PrimaryContact",
+    "payload": "\"eventFamily\": “SLRONB”,\n  \"eventAction\": \"NODE_PAGE_IMP\",\n  \"pageId\"/\"operationID\": 2564788 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": contact_and_stakeholders\n    \"onboardingflow\": LIVE\n  }\n\n"
+  },
+  {
+    "name": "Continue clicked on Seller Application Primary Contact",
+    "eventKey": "continue_clicked_on_seller_application_primary_contact",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_PrimaryContact_Continue",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": contact_info\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l177193\"\n  }"
+  },
+  {
+    "name": "Save and exit clicked on Seller Application Primary Contact",
+    "eventKey": "save_and_exit_clicked_on_seller_application_primary_contact",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_PrimaryContact_SaveAndExit",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": contact_and_stakeholders\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l205054\"\n  }"
+  },
+  {
+    "name": "Seller Application Beneficiaries page viewed",
+    "eventKey": "seller_application_beneficiaries_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_SellerApplication_Beneficinaries",
+    "payload": "  \"eventFamily\": “SLRONB”,\n  \"eventAction\": \"NODE_PAGE_IMP\",\n  \"pageId\"/\"operationID\": 2564788 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": contact_and_stakeholders\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Add — Seller Application Beneficiaries",
+    "eventKey": "add_seller_application_beneficiaries",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_Beneficinaries_Add",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": contact_and_stakeholders\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l177188\"\n  }"
+  },
+  {
+    "name": "Continue clicked on Seller Application Beneficiaries",
+    "eventKey": "continue_clicked_on_seller_application_beneficiaries",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_Beneficinaries_Continue",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": contact_and_stakeholders\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l177191\"\n  }"
+  },
+  {
+    "name": "Edit clicked on Seller Application Beneficiaries",
+    "eventKey": "edit_clicked_on_seller_application_beneficiaries",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_Beneficinaries_Edit",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": contact_and_stakeholders\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l177187\"\n  }"
+  },
+  {
+    "name": "Save and exit clicked on Seller Application Beneficiaries",
+    "eventKey": "save_and_exit_clicked_on_seller_application_beneficiaries",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_Beneficinaries_SaveAndExit",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": contact_and_stakeholders\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l205054\"\n  }"
+  },
+  {
+    "name": "Seller Application Beneficiaries Add Individual page viewed",
+    "eventKey": "seller_application_beneficiaries_add_individual_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_SellerApplication_Beneficinaries_AddIndividual",
+    "payload": "  \"eventFamily\": “SLRONB”,\n  \"eventAction\": \"NODE_PAGE_IMP\",\n  \"pageId\"/\"operationID\": 2564788 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": contact_and_stakeholders\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Save progress clicked on Seller Application Beneficiaries Add Individual",
+    "eventKey": "save_progress_clicked_on_seller_application_beneficiaries_add_individual",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_Beneficinaries_AddIndividual_SaveProgress",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": add_an_individual\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l184538\"\n  }"
+  },
+  {
+    "name": "Done clicked on Seller Application Beneficiaries Add Individual",
+    "eventKey": "done_clicked_on_seller_application_beneficiaries_add_individual",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_Beneficinaries_AddIndividual_Done",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": add_an_individual\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l184537\"\n  }"
+  },
+  {
+    "name": "Save and exit clicked on Seller Application Beneficiaries Add Individual",
+    "eventKey": "save_and_exit_clicked_on_seller_application_beneficiaries_add_individual",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_Beneficinaries_AddIndividual_SaveAndExit",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": add_an_individual\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l205054\"\n  }"
+  },
+  {
+    "name": "Seller Application Payment Method page viewed",
+    "eventKey": "seller_application_payment_method_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_SellerApplication_PaymentMethod",
+    "payload": " Validated in staging\n \"eventFamily\": “SLRONB”,\n  \"eventAction\": \"NODE_PAGE_IMP\",\n  \"pageId\"/\"operationID\": 2564866 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": payout_method\n    \"onboardingflow\": LIVE\n  }\n\n\n"
+  },
+  {
+    "name": "Continue clicked on Seller Application Payment Method",
+    "eventKey": "continue_clicked_on_seller_application_payment_method",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_PaymentMethod_Continue",
+    "payload": "  \"eventFamily\": \"USERACQN\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 2563156 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p2563156.l<linkId>\"\n  }"
+  },
+  {
+    "name": "Save and exit clicked on Seller Application Payment Method",
+    "eventKey": "save_and_exit_clicked_on_seller_application_payment_method",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_PaymentMethod_SaveAndExit",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": “payout_method”\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l205054\"\n  }"
+  },
+  {
+    "name": "Seller Application Payment Method Link Your Bank page viewed",
+    "eventKey": "seller_application_payment_method_link_your_bank_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_SellerApplication_PaymentMethod_LinkYourBank",
+    "payload": "If Select “Bank Account” In Previous Page\n\n  \"eventFamily\": \"USERACQN\",\n  \"eventAction\": \"EXPM\",\n  \"pageId\"/\"operationID\": 4502814 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n  }\n\nIf Select “Debit Card” In Previous Page\n\n \"eventFamily\": \"USERACQN\",\n  \"eventAction\": \"EXPM\",\n  \"pageId\"/\"operationID\": 2562983 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Search clicked on Seller Application Payment Method",
+    "eventKey": "search_clicked_on_seller_application_payment_method",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_PaymentMethod_Search",
+    "payload": "  \"eventFamily\": \"USERACQN\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4502814 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p2563156.l<linkId>\"\n  }"
+  },
+  {
+    "name": "Tile clicked on Seller Application Payment Method Bank",
+    "eventKey": "tile_clicked_on_seller_application_payment_method_bank",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_PaymentMethod_BankTile",
+    "payload": "  \"eventFamily\": \"USERACQN\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4502814 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p2563156.l<linkId>\"\n  }"
+  },
+  {
+    "name": "Save and exit clicked on Seller Application Payment Method — step 20",
+    "eventKey": "save_and_exit_clicked_on_seller_application_payment_method_2",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_PaymentMethod_SaveAndExit",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": “payout_method”\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l205054\"\n  }"
+  },
+  {
+    "name": "Back clicked on Seller Application Payment Method",
+    "eventKey": "back_clicked_on_seller_application_payment_method",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_PaymentMethod_Back",
+    "payload": "  \"eventFamily\": \"USERACQN\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4502814 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingflow\": LIVE\n    \"sid\": \"p2563156.l<linkId>\"\n  }"
+  },
+  {
+    "name": "Module shown: Seller Application Payment Method Link Your Bank Bank Sign In",
+    "eventKey": "module_shown_seller_application_payment_method_link_your_bank_bank_sign_in",
+    "trigger": "Not specified as a trigger; source event name: ModuleImpression_eBayLive_SellerSide_SellerApplication_PaymentMethod_LinkYourBank_BankSignIn",
+    "payload": ""
+  },
+  {
+    "name": "Seller Application Payment Method Double Check page viewed",
+    "eventKey": "seller_application_payment_method_double_check_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_SellerApplication_PaymentMethod_DoubleCheck",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"CLIENT_PAGE_VIEW\",\n  \"pageId\"/\"operationID\": 3291728 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": double_check_your_details\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "More clicked on Seller Application Payment Method Double Check",
+    "eventKey": "more_clicked_on_seller_application_payment_method_double_check",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_PaymentMethod_DoubleCheck_More",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3291728 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": double_check_your_details\n    \"onboardingflow\": LIVE\n    \"sid\": \"p3291728.l<linkId>\"\n  }"
+  },
+  {
+    "name": "Confirm clicked on Seller Application Payment Method Double Check",
+    "eventKey": "confirm_clicked_on_seller_application_payment_method_double_check",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_PaymentMethod_DoubleCheck_Confirm",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3291728 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": double_check_your_details\n    \"onboardingflow\": LIVE\n    \"sid\": \"p3291728.l<linkId>\"\n  }"
+  },
+  {
+    "name": "Save and exit clicked on Seller Application Payment Method Double Check",
+    "eventKey": "save_and_exit_clicked_on_seller_application_payment_method_double_check",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_PaymentMethod_DoubleCheck_SaveAndExit",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": “payout_method”\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l205054\"\n  }"
+  },
+  {
+    "name": "Seller Application Payment Method Express Payouts page viewed",
+    "eventKey": "seller_application_payment_method_express_payouts_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_SellerApplication_PaymentMethod_ExpressPayouts",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"CLIENT_PAGE_VIEW\",\n  \"pageId\"/\"operationID\": 3291728 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": express_payouts\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Save and exit clicked on Seller Application Payment Method Express Payouts",
+    "eventKey": "save_and_exit_clicked_on_seller_application_payment_method_express_payouts",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_PaymentMethod_ExpressPayouts_SaveAndExit",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": “payout_method”\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l205054\"\n  }"
+  },
+  {
+    "name": "Not now — Seller Application Payment Method Express Payouts",
+    "eventKey": "not_now_seller_application_payment_method_express_payouts",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_PaymentMethod_ExpressPayouts_NotNow",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3291728 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": express_payouts\n    \"onboardingflow\": LIVE\n    \"sid\": \"p3291728.l<linkId>\"\n  }"
+  },
+  {
+    "name": "Choose express payouts — Seller Application Payment Method Express Payouts",
+    "eventKey": "choose_express_payouts_seller_application_payment_method_express_payouts",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_PaymentMethod_ExpressPayouts_ChooseExpressPayouts",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 3291728 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": express_payouts\n    \"onboardingflow\": LIVE\n    \"sid\": \"p3291728.l<linkId>\"\n  }"
+  },
+  {
+    "name": "Seller Application Review page viewed",
+    "eventKey": "seller_application_review_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_SellerApplication_Review",
+    "payload": "  \"eventFamily\": “SLRONB”,\n  \"eventAction\": \"NODE_PAGE_IMP\",\n  \"pageId\"/\"operationID\": 2564987 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": review_and_submit\n    \"onboardingflow\": LIVE\n  }"
+  },
+  {
+    "name": "Submit clicked on Seller Application Review",
+    "eventKey": "submit_clicked_on_seller_application_review",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_Review_Submit",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": review_and_submit\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l170522\"\n  }"
+  },
+  {
+    "name": "Save and exit clicked on Seller Application Review",
+    "eventKey": "save_and_exit_clicked_on_seller_application_review",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_SellerApplication_Review_SaveAndExit",
+    "payload": "  \"eventFamily\": \"SLRONB\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680223 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"pagecontent\": review_and_submit\n    \"onboardingflow\": LIVE\n    \"sid\": \"p4680223.l205054\"\n  }"
+  },
+  {
+    "name": "Seller Application Processing page viewed",
+    "eventKey": "seller_application_processing_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_SellerApplication_Processing",
+    "payload": "  N/A"
+  },
+  {
+    "name": "Studio page viewed — step 26",
+    "eventKey": "studio_page_view_2",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_Studio",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Onsite Click e Bay Live Seller Side Studio Button Title",
+    "eventKey": "onsite_click_e_bay_live_seller_side_studio_button_title",
+    "trigger": "Not specified as a trigger; source event name: (TBD) OnsiteClick_eBayLive_SellerSide_Studio_ButtonTitle",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": <pageId> (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"sid\": \"p<pageid>.m<moduleid>.l<linkid>\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Onsite Click e Bay Live Seller Side Studio Review",
+    "eventKey": "onsite_click_e_bay_live_seller_side_studio_review",
+    "trigger": "Not specified as a trigger; source event name: (TBD) OnsiteClick_eBayLive_SellerSide_Studio_Review",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": <pageId> (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"sid\": \"p<pageid>.m<moduleid>.l<linkid>\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Event clicked on Studio Create",
+    "eventKey": "event_clicked_on_studio_create",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Studio_CreateEvent",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205488\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  },"
+  },
+  {
+    "name": "Tutorial clicked on Studio Watch",
+    "eventKey": "tutorial_clicked_on_studio_watch",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Studio_WatchTutorial",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205489\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  },"
+  },
+  {
+    "name": "Policies clicked on Studio Set Up Business",
+    "eventKey": "policies_clicked_on_studio_set_up_business",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Studio_SetUpBusinessPolicies",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205490\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  },"
+  },
+  {
+    "name": "Listings clicked on Studio Add",
+    "eventKey": "listings_clicked_on_studio_add",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Studio_AddListings",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205491\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  },"
+  },
+  {
+    "name": "Template clicked on Studio Create Listing",
+    "eventKey": "template_clicked_on_studio_create_listing",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Studio_CreateListingTemplate",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205492\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  },"
+  },
+  {
+    "name": "Rules clicked on Studio Set Up Shipping",
+    "eventKey": "rules_clicked_on_studio_set_up_shipping",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Studio_SetUpShippingRules",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205493\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  },"
+  },
+  {
+    "name": "Studio page viewed — step 27",
+    "eventKey": "studio_page_view_3",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_Studio",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": <pageId> (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Hub clicked on Studio Seller",
+    "eventKey": "hub_clicked_on_studio_seller",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Studio_SellerHub",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": <pageId> (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l<linkid>\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  },"
+  },
+  {
+    "name": "Academy clicked on Studio Live",
+    "eventKey": "academy_clicked_on_studio_live",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Studio_LiveAcademy",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205494\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  },"
+  },
+  {
+    "name": "FAQs clicked on Studio",
+    "eventKey": "faqs_clicked_on_studio",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Studio_FAQs",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"sid\": \"p4681902.m182219.l205495\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  },"
+  },
+  {
+    "name": "Studio page viewed — step 28",
+    "eventKey": "studio_page_view_4",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_Studio",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Issue Resolution Center page viewed",
+    "eventKey": "issue_resolution_center_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_IssueResolutionCenter",
+    "payload": ""
+  },
+  {
+    "name": "Tracking clicked on Issue Resolution Center Complete Order",
+    "eventKey": "tracking_clicked_on_issue_resolution_center_complete_order",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_IssueResolutionCenter_CompleteOrderTracking",
+    "payload": ""
+  },
+  {
+    "name": "Identity clicked on Issue Resolution Center Verify",
+    "eventKey": "identity_clicked_on_issue_resolution_center_verify",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_IssueResolutionCenter_VerifyIdentity",
+    "payload": ""
+  },
+  {
+    "name": "Issue Resolution Center Verify Your Identity page viewed",
+    "eventKey": "issue_resolution_center_verify_your_identity_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_IssueResolutionCenter_VerifyYourIdentity",
+    "payload": ""
+  },
+  {
+    "name": "Continue clicked on Issue Resolution Center Verify Your Identity",
+    "eventKey": "continue_clicked_on_issue_resolution_center_verify_your_identity",
+    "trigger": "Not specified as a trigger; source event name: ClickOnsite_IssueResolutionCenter_VerifyYourIdentity_Continue",
+    "payload": ""
+  },
+  {
+    "name": "Issue Resolution Center Review Account Details page viewed",
+    "eventKey": "issue_resolution_center_review_account_details_page_view",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_IssueResolutionCenter_ReviewAccountDetails",
+    "payload": ""
+  },
+  {
+    "name": "Back clicked on Issue Resolution Center Review Account Details",
+    "eventKey": "back_clicked_on_issue_resolution_center_review_account_details",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_IssueResolutionCenter_ReviewAccountDetails_Back",
+    "payload": ""
+  },
+  {
+    "name": "Submit clicked on Issue Resolution Center Review Account Details",
+    "eventKey": "submit_clicked_on_issue_resolution_center_review_account_details",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_IssueResolutionCenter_ReviewAccountDetails_Submit",
+    "payload": ""
+  },
+  {
+    "name": "Studio page viewed — step 32",
+    "eventKey": "studio_page_view_5",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_Studio",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": 4680263 (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "More clicked on Studio Learn",
+    "eventKey": "more_clicked_on_studio_learn",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Studio_LearnMore",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": <pageId> (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"sid\": \"p<pageid>.m<moduleid>.l205529\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Hub clicked on Studio Continue To Seller",
+    "eventKey": "hub_clicked_on_studio_continue_to_seller",
+    "trigger": "Not specified as a trigger; source event name: OnsiteClick_eBayLive_SellerSide_Studio_ContinueToSellerHub",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": <pageId> (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"sid\": \"p<pageid>.m<moduleid>.l205530\"\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  },
+  {
+    "name": "Studio page viewed — step 33",
+    "eventKey": "studio_page_view_6",
+    "trigger": "Not specified as a trigger; source event name: PageImpression_eBayLive_SellerSide_Studio",
+    "payload": "  \"eventFamily\": \"LIVECOMM\",\n  \"eventType\": \"CLIENT_PAGE_VIEW\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\": <pageId> (goes as \"cp\" in event tracer),\n  \"eventProperty\": {\n    \"onboardingstatus\":\"BEFORE|PENDING|APPROVED|DENIED\"\n  }"
+  }
+]
