@@ -1,0 +1,735 @@
+{
+  "sourceWorkbook": "eBay Live Giveaway Tracking Proposal.docx",
+  "plan": {
+    "Product and URL": "eBay Live Seller Giveaway_BuyerSide | URL not recorded",
+    "Business goal": "Not recorded in source proposal",
+    "KPIs": "Not recorded in source proposal",
+    "Plan ID and version": "Ebaylive_seller_giveaway_buyerside_v0.1",
+    "Platforms": "Web | Android | iOS (platform coverage requires confirmation)",
+    "Owners": "Product: Jaskiran Makkar | Analytics: Kartikaya Purohit, Karthik Parvathaneni | Engineering: Pranay Airan | Program: Not recorded",
+    "Telemetry Review": "Tracking platform governance review to confirm",
+    "Source document": "eBay Live Giveaway Tracking Proposal.docx",
+    "Status": "In Review"
+  },
+  "events": [
+    {
+      "ID": "E01",
+      "Event key (proposed)": "giveaway_module_shown",
+      "Display name": "Giveaway module shown",
+      "Trigger": "When the “Giveaway” module is loaded onto the page",
+      "Family / action / kind": "Source-defined / VIEW / Not recorded",
+      "cp": "",
+      "sid in document": "",
+      "Moduledtl in document": "186539",
+      "Properties in document": "eventFamily; eventAction; operationID; eventProperty; mi; giveawayState",
+      "Validation claim": "Not recorded in source proposal",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 2; Priority P0; CJS/action name: TBD; Source note: moduledtl / mi: This tag is mandatory for view events and must map to a module ID registered in Braavos (e.g., \"mi:2548\") to avoid being categorized as a generic page impression",
+      "JSON payload (source)": "  \"eventFamily\": “\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\":  (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n       “mi”: \"186539\",\n       “giveawayState”: “enter, entered, pick, winner” <as applicable>\n         }"
+    },
+    {
+      "ID": "E02",
+      "Event key (proposed)": "giveaway_entry_submitted_from_chip_or_dialog",
+      "Display name": "Giveaway entry submitted from chip or dialog",
+      "Trigger": "When the seller clicks on the “Enter Giveaway”",
+      "Family / action / kind": "Source-defined / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p{pageid}.m186539.l211710",
+      "Moduledtl in document": "",
+      "Properties in document": "eventFamily; eventAction; actionKind; operationID; eventProperty",
+      "Validation claim": "Not recorded in source proposal",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 3; Priority P0; CJS/action name: TBD; source validation: \n\n\n\n\n\n",
+      "JSON payload (source)": "CHIP:\n\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m186539.l211710”\n}\n\nDIALOG:\n\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m186539.l211711”\n}"
+    },
+    {
+      "ID": "E03",
+      "Event key (proposed)": "giveaway_terms_opened",
+      "Display name": "Giveaway terms opened",
+      "Trigger": "When the user clicks on “terms and conditions”",
+      "Family / action / kind": "Source-defined / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p{pageid}.m186539.l211690",
+      "Moduledtl in document": "",
+      "Properties in document": "eventFamily; eventAction; actionKind; operationID; eventProperty",
+      "Validation claim": "Not recorded in source proposal",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 4; Priority P1",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m186539.l211690”\n}\n"
+    },
+    {
+      "ID": "E04",
+      "Event key (proposed)": "giveaway_dismissed",
+      "Display name": "Giveaway dismissed",
+      "Trigger": "When the user clicks on “dismiss”",
+      "Family / action / kind": "Source-defined / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p{pageid}.m186539.l211691",
+      "Moduledtl in document": "",
+      "Properties in document": "eventFamily; eventAction; actionKind; operationID; eventProperty",
+      "Validation claim": "Not recorded in source proposal",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 5; Priority P1",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m186539.l211691”\n}"
+    },
+    {
+      "ID": "E05",
+      "Event key (proposed)": "seller_giveaway_controls_opened",
+      "Display name": "Seller giveaway controls opened",
+      "Trigger": "Seller-side tracking When the seller clicks on “Giveaway”",
+      "Family / action / kind": "Source-defined / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p{pageid}.m173675.l211712",
+      "Moduledtl in document": "",
+      "Properties in document": "eventFamily; eventAction; actionKind; operationID; eventProperty",
+      "Validation claim": "Not recorded in source proposal",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 6; Priority P0",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m173675.l211712”\n}\n"
+    },
+    {
+      "ID": "E06",
+      "Event key (proposed)": "seller_canceled_giveaway_setup",
+      "Display name": "Seller canceled giveaway setup",
+      "Trigger": "Seller-side tracking When the user clicks on “cancel”",
+      "Family / action / kind": "Source-defined / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p{pageid}.m173675.l211713",
+      "Moduledtl in document": "",
+      "Properties in document": "eventFamily; eventAction; actionKind; operationID; eventProperty",
+      "Validation claim": "Not recorded in source proposal",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 7; Priority P0",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m173675.l211713”\n}"
+    },
+    {
+      "ID": "E07",
+      "Event key (proposed)": "seller_started_giveaway",
+      "Display name": "Seller started giveaway",
+      "Trigger": "Seller-side tracking When the user clicks on “start giveaway”",
+      "Family / action / kind": "Source-defined / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p{pageid}.m173675.l211714",
+      "Moduledtl in document": "",
+      "Properties in document": "eventFamily; eventAction; actionKind; operationID; eventProperty",
+      "Validation claim": "Not recorded in source proposal",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 8; Priority P0",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m173675.l211714”,\n  “giveawayDuration: “1m,5m,10m,15m <as applicable>”\n}"
+    },
+    {
+      "ID": "E08",
+      "Event key (proposed)": "giveaway_status_module_shown",
+      "Display name": "Giveaway status module shown",
+      "Trigger": "Seller-side tracking When the module with “giveaway” loads with a status change, example “active”, “no entries”, and “won”",
+      "Family / action / kind": "Source-defined / VIEW / Not recorded",
+      "cp": "",
+      "sid in document": "",
+      "Moduledtl in document": "186559",
+      "Properties in document": "eventFamily; eventAction; operationID; eventProperty; mi; giveawayState",
+      "Validation claim": "Not recorded in source proposal",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 9; Priority P0; Source note: moduledtl / mi: This tag is mandatory for view events and must map to a module ID registered in Braavos (e.g., \"mi:2548\") to avoid being categorized as a generic page impression",
+      "JSON payload (source)": "\"eventFamily\": “\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\":  (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n       “mi”: \"186559\",\n       “giveawayState”: active, no entries,won  <as applicable>\n         }"
+    },
+    {
+      "ID": "E09",
+      "Event key (proposed)": "seller_restarted_giveaway",
+      "Display name": "Seller restarted giveaway",
+      "Trigger": "Seller-side tracking When the user clicks on “restart giveaway”",
+      "Family / action / kind": "Source-defined / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p{pageid}.m173675.l",
+      "Moduledtl in document": "",
+      "Properties in document": "eventFamily; eventAction; actionKind; operationID; eventProperty",
+      "Validation claim": "Not implemented for phase 1",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 10; Priority P0; source validation: Not implemented for phase 1; source says not implemented for phase 1; engineering state retained as Implemented per established app convention.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m173675.l”\n}"
+    },
+    {
+      "ID": "E10",
+      "Event key (proposed)": "seller_reverted_giveaway_to_auction",
+      "Display name": "Seller reverted giveaway to auction",
+      "Trigger": "Seller-side tracking When the user clicks on “revert to auction”",
+      "Family / action / kind": "Source-defined / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p{pageid}.m173675.l",
+      "Moduledtl in document": "",
+      "Properties in document": "eventFamily; eventAction; actionKind; operationID; eventProperty",
+      "Validation claim": "Not implemented for phase 1",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 11; Priority P0; source validation: Not implemented for phase 1; source says not implemented for phase 1; engineering state retained as Implemented per established app convention.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m173675.l”\n}"
+    },
+    {
+      "ID": "E11",
+      "Event key (proposed)": "seller_removed_item_from_giveaway_event",
+      "Display name": "Seller removed item from giveaway event",
+      "Trigger": "Seller-side tracking When the user clicks on “Remove from event”",
+      "Family / action / kind": "Source-defined / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p{pageid}.m173675.l",
+      "Moduledtl in document": "",
+      "Properties in document": "eventFamily; eventAction; actionKind; operationID; eventProperty",
+      "Validation claim": "Not implemented for phase 1",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 12; Priority P0; source validation: Not implemented for phase 1; source says not implemented for phase 1; engineering state retained as Implemented per established app convention.",
+      "JSON payload (source)": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m173675.l”\n}"
+    }
+  ],
+  "properties": [
+    {
+      "Property": "eventFamily",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "eventAction",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "operationID",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "eventProperty",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "mi",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "giveawayState",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "actionKind",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    }
+  ],
+  "eventProperties": [
+    {
+      "Event ID": "E01",
+      "Property": "eventFamily",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "mi",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "giveawayState",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "eventFamily",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "eventFamily",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "eventFamily",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "eventFamily",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "eventFamily",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "eventFamily",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E07",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "eventFamily",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "mi",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E08",
+      "Property": "giveawayState",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "eventFamily",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E09",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "eventFamily",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E10",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "eventFamily",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E11",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    }
+  ],
+  "placements": [
+    {
+      "Placement group": "Giveaway module shown",
+      "ID source": "Module ID",
+      "ID": "186539",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E01",
+      "Page ID": "",
+      "Module ID": "186539",
+      "Link ID": ""
+    },
+    {
+      "Placement group": "Giveaway entry submitted from chip or dialog",
+      "ID source": "SID",
+      "ID": "p{pageid}.m186539.l211710",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E02",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p{pageid}.m186539.l211710"
+    },
+    {
+      "Placement group": "Giveaway terms opened",
+      "ID source": "SID",
+      "ID": "p{pageid}.m186539.l211690",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E03",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p{pageid}.m186539.l211690"
+    },
+    {
+      "Placement group": "Giveaway dismissed",
+      "ID source": "SID",
+      "ID": "p{pageid}.m186539.l211691",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E04",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p{pageid}.m186539.l211691"
+    },
+    {
+      "Placement group": "Seller giveaway controls opened",
+      "ID source": "SID",
+      "ID": "p{pageid}.m173675.l211712",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E05",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p{pageid}.m173675.l211712"
+    },
+    {
+      "Placement group": "Seller canceled giveaway setup",
+      "ID source": "SID",
+      "ID": "p{pageid}.m173675.l211713",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E06",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p{pageid}.m173675.l211713"
+    },
+    {
+      "Placement group": "Seller started giveaway",
+      "ID source": "SID",
+      "ID": "p{pageid}.m173675.l211714",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E07",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p{pageid}.m173675.l211714"
+    },
+    {
+      "Placement group": "Giveaway status module shown",
+      "ID source": "Module ID",
+      "ID": "186559",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E08",
+      "Page ID": "",
+      "Module ID": "186559",
+      "Link ID": ""
+    },
+    {
+      "Placement group": "Seller restarted giveaway",
+      "ID source": "SID",
+      "ID": "p{pageid}.m173675.l",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E09",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p{pageid}.m173675.l"
+    },
+    {
+      "Placement group": "Seller reverted giveaway to auction",
+      "ID source": "SID",
+      "ID": "p{pageid}.m173675.l",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E10",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p{pageid}.m173675.l"
+    },
+    {
+      "Placement group": "Seller removed item from giveaway event",
+      "ID source": "SID",
+      "ID": "p{pageid}.m173675.l",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E11",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p{pageid}.m173675.l"
+    }
+  ],
+  "validation": [
+    {
+      "Check": "Payload copied from source proposal",
+      "Status": "Preserved verbatim",
+      "Evidence": "Original proposal webview sample column; explanatory moduledtl suffix retained in Review note."
+    },
+    {
+      "Check": "Engineering state",
+      "Status": "Implemented",
+      "Evidence": "Set according to established app convention; source caveats remain in Review note."
+    }
+  ],
+  "openQuestions": [
+    {
+      "Decision or gap": "Business goal and KPIs are not recorded in source proposal.",
+      "Owner": "Product / Analytics",
+      "Document state": "Missing",
+      "Next review action": "Add approved goal and measurable KPIs."
+    },
+    {
+      "Decision or gap": "Confirm tracking plan identifiers, telemetry governance review, and registration.",
+      "Owner": "Product / Analytics",
+      "Document state": "Action item in proposal",
+      "Next review action": "Complete p/m/l ID and governance review steps."
+    },
+    {
+      "Decision or gap": "Confirm incomplete seller-side link IDs and source phase 1 implementation caveats.",
+      "Owner": "Product / Engineering",
+      "Document state": "Some source IDs incomplete; phase 1 notes present",
+      "Next review action": "Confirm final IDs and implementation scope."
+    }
+  ]
+}

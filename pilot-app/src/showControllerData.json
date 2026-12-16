@@ -1,0 +1,528 @@
+{
+  "sourceWorkbook": "Show Controller Pilot_Tracking Proposal.docx",
+  "plan": {
+    "Product and URL": "eBay Live Show Controller | URL not recorded",
+    "Business goal": "Not recorded in source proposal",
+    "KPIs": "Not recorded in source proposal",
+    "Plan ID and version": "Ebaylive_show_controller_v0.1",
+    "Platforms": "dWeb | mWeb | Android | iOS",
+    "Owners": "Product: Akash Miharia, Pranjal Boghara | Analytics: Namita Sharma, Vivek Samuel | Engineering: Sagar Vikani, Gem Gemici, Akshay Verma | Program: Not recorded",
+    "Telemetry Review": "Tracking platform governance review to confirm",
+    "Source document": "Show Controller Pilot_Tracking Proposal.docx",
+    "Status": "In Review"
+  },
+  "events": [
+    {
+      "ID": "E01",
+      "Event key (proposed)": "show_controller_toggled",
+      "Display name": "Show controller toggled",
+      "Trigger": "When the user clicks on “Show controller” toggle button",
+      "Family / action / kind": "LIVECOMM / ACTN / SELECT/UNSELECT",
+      "cp": "",
+      "sid in document": "p4613028.m187459.l212968",
+      "Moduledtl in document": "",
+      "Properties in document": "eventAction; actionKind; operationID; eventProperty; eventId; itm; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 3; Priority p0; Validated as on 12/15; source validation: Validated",
+      "JSON payload (source)": "eventFamily\": LIVECOMM,\n  \"eventAction\": \"ACTN”,\n  \"actionKind\": “SELECT/UNSELECT”,\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n  “eventId”: “”,\n  “itm”: “”,\n  “sid”: “p4613028.m187459.l212968”,    \n}"
+    },
+    {
+      "ID": "E02",
+      "Event key (proposed)": "duration_timer_selected",
+      "Display name": "Duration timer selected",
+      "Trigger": "When the user clicks on “Duration Timer” when the show controlled is toggled “ON”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4613028.m187459.l212969",
+      "Moduledtl in document": "",
+      "Properties in document": "eventAction; actionKind; operationID; eventProperty; eventId; itm; durationSec; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 4; Priority p0; Validated as on 12/15; source validation: Validated",
+      "JSON payload (source)": "eventFamily\": LIVECOMM,\n  \"eventAction\": \"ACTN”,\n  \"actionKind\": “CLICK”,\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n  “eventId”: “”,\n  “itm”: “”,\n  “durationSec”: “5/10/15/30” \n  “sid”: “p4613028.m187459.l212969”,    \n}"
+    },
+    {
+      "ID": "E03",
+      "Event key (proposed)": "extension_timer_selected",
+      "Display name": "Extension timer selected",
+      "Trigger": "When the user clicks on “Extension Timer” when the show controlled is toggled “ON”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4613028.m187459.l212970",
+      "Moduledtl in document": "",
+      "Properties in document": "eventAction; actionKind; operationID; eventProperty; eventId; itm; extensionSec; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 5; Priority p0; Validated as on 12/15; source validation: Validated",
+      "JSON payload (source)": "eventFamily\": LIVECOMM,\n  \"eventAction\": \"ACTN”,\n  \"actionKind\": “CLICK”,\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n  “eventId”: “”,\n  “itm”: “”,\n  “extensionSec”: “3/5/7/10” \n  “sid”: “p4613028.m187459.l212970”,    \n}"
+    },
+    {
+      "ID": "E04",
+      "Event key (proposed)": "sudden_death_toggled",
+      "Display name": "Sudden death toggled",
+      "Trigger": "When the user clicks on “Sudden death”",
+      "Family / action / kind": "LIVECOMM / ACTN / SELECT/UNSELECT",
+      "cp": "",
+      "sid in document": "p4613028.m187459.l212971",
+      "Moduledtl in document": "",
+      "Properties in document": "eventAction; actionKind; operationID; eventProperty; eventId; itm; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 6; Priority p0; Validated as on 12/15; source validation: Validated",
+      "JSON payload (source)": "eventFamily\": LIVECOMM,\n  \"eventAction\": \"ACTN”,\n  \"actionKind\": “SELECT/UNSELECT”,\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n  “eventId”: “”,\n  “itm”: “”,\n  “sid”: “p4613028.m187459.l212971”,    \n}"
+    },
+    {
+      "ID": "E05",
+      "Event key (proposed)": "item_added_to_show_controller",
+      "Display name": "Item added to show controller",
+      "Trigger": "When user clicks on the “Add” button",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4613028.m187459.l212972",
+      "Moduledtl in document": "",
+      "Properties in document": "eventAction; actionKind; operationID; eventProperty; eventId; itm; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 7; Priority p0; Validated as on 12/15; source validation: Validated",
+      "JSON payload (source)": "eventFamily\": LIVECOMM,\n  \"eventAction\": \"ACTN”,\n  \"actionKind\": “CLICK”,\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n  “eventId”: “”,\n  “itm”: “”, \n  “sid”: “p4613028.m187459.l212972”,    \n}"
+    },
+    {
+      "ID": "E06",
+      "Event key (proposed)": "item_swapped_into_show",
+      "Display name": "Item swapped into show",
+      "Trigger": "When the user clicks on “Swap in”",
+      "Family / action / kind": "LIVECOMM / ACTN / CLICK",
+      "cp": "",
+      "sid in document": "p4613028.m187459.l212973",
+      "Moduledtl in document": "",
+      "Properties in document": "eventAction; actionKind; operationID; eventProperty; eventId; itm; sid",
+      "Validation claim": "Validated",
+      "Engineering state": "Implemented",
+      "Evidence state": "Evidence pending",
+      "Review note": "Source proposal row 8; Priority p0; Validated as on 12/15; source validation: Validated",
+      "JSON payload (source)": "eventFamily\": LIVECOMM,\n  \"eventAction\": \"ACTN”,\n  \"actionKind\": “CLICK”,\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n  “eventId”: “”,\n  “itm”: “”,\n  “sid”: “p4613028.m187459.l212973”,    \n}"
+    }
+  ],
+  "properties": [
+    {
+      "Property": "eventAction",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "actionKind",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "operationID",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "eventProperty",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "eventId",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "itm",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "sid",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "durationSec",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    },
+    {
+      "Property": "extensionSec",
+      "Type and allowed values": "Source sample; confirm type and allowed values",
+      "Required and decision": "Listed in source snippets; confirm requiredness and platform mapping.",
+      "Review state": "Review required"
+    }
+  ],
+  "eventProperties": [
+    {
+      "Event ID": "E01",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "eventId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "itm",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E01",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "eventId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "itm",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "durationSec",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E02",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "eventId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "itm",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "extensionSec",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E03",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "eventId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "itm",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E04",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "eventId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "itm",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E05",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "eventAction",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "actionKind",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "operationID",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "eventProperty",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "eventId",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "itm",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    },
+    {
+      "Event ID": "E06",
+      "Property": "sid",
+      "Required state": "Listed in source; confirm requiredness",
+      "Review note": "Confirm source value, type, and requiredness."
+    }
+  ],
+  "placements": [
+    {
+      "Placement group": "Show controller toggled",
+      "ID source": "SID",
+      "ID": "p4613028.m187459.l212968",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E01",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p4613028.m187459.l212968"
+    },
+    {
+      "Placement group": "Duration timer selected",
+      "ID source": "SID",
+      "ID": "p4613028.m187459.l212969",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E02",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p4613028.m187459.l212969"
+    },
+    {
+      "Placement group": "Extension timer selected",
+      "ID source": "SID",
+      "ID": "p4613028.m187459.l212970",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E03",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p4613028.m187459.l212970"
+    },
+    {
+      "Placement group": "Sudden death toggled",
+      "ID source": "SID",
+      "ID": "p4613028.m187459.l212971",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E04",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p4613028.m187459.l212971"
+    },
+    {
+      "Placement group": "Item added to show controller",
+      "ID source": "SID",
+      "ID": "p4613028.m187459.l212972",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E05",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p4613028.m187459.l212972"
+    },
+    {
+      "Placement group": "Item swapped into show",
+      "ID source": "SID",
+      "ID": "p4613028.m187459.l212973",
+      "Module name": "",
+      "Audience or source note": "From proposal sample",
+      "Document entry": "E06",
+      "Page ID": "",
+      "Module ID": "",
+      "Link ID": "p4613028.m187459.l212973"
+    }
+  ],
+  "validation": [
+    {
+      "Check": "Payload copied from source proposal",
+      "Status": "Preserved verbatim",
+      "Evidence": "Original proposal webview sample column; explanatory moduledtl suffix retained in Review note."
+    },
+    {
+      "Check": "Engineering state",
+      "Status": "Implemented",
+      "Evidence": "Set according to established app convention; source caveats remain in Review note."
+    }
+  ],
+  "openQuestions": [
+    {
+      "Decision or gap": "Business goal and KPIs are not recorded in source proposal.",
+      "Owner": "Product / Analytics",
+      "Document state": "Missing",
+      "Next review action": "Add approved goal and measurable KPIs."
+    },
+    {
+      "Decision or gap": "Confirm tracking plan identifiers, telemetry governance review, and registration.",
+      "Owner": "Product / Analytics",
+      "Document state": "Action item in proposal",
+      "Next review action": "Complete p/m/l ID and governance review steps."
+    }
+  ]
+}

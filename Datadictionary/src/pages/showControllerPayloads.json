@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Show controller toggled",
+    "eventKey": "show_controller_toggled",
+    "trigger": "When the user clicks on “Show controller” toggle button",
+    "payload": "eventFamily\": LIVECOMM,\n  \"eventAction\": \"ACTN”,\n  \"actionKind\": “SELECT/UNSELECT”,\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n  “eventId”: “”,\n  “itm”: “”,\n  “sid”: “p4613028.m187459.l212968”,    \n}"
+  },
+  {
+    "name": "Duration timer selected",
+    "eventKey": "duration_timer_selected",
+    "trigger": "When the user clicks on “Duration Timer” when the show controlled is toggled “ON”",
+    "payload": "eventFamily\": LIVECOMM,\n  \"eventAction\": \"ACTN”,\n  \"actionKind\": “CLICK”,\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n  “eventId”: “”,\n  “itm”: “”,\n  “durationSec”: “5/10/15/30” \n  “sid”: “p4613028.m187459.l212969”,    \n}"
+  },
+  {
+    "name": "Extension timer selected",
+    "eventKey": "extension_timer_selected",
+    "trigger": "When the user clicks on “Extension Timer” when the show controlled is toggled “ON”",
+    "payload": "eventFamily\": LIVECOMM,\n  \"eventAction\": \"ACTN”,\n  \"actionKind\": “CLICK”,\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n  “eventId”: “”,\n  “itm”: “”,\n  “extensionSec”: “3/5/7/10” \n  “sid”: “p4613028.m187459.l212970”,    \n}"
+  },
+  {
+    "name": "Sudden death toggled",
+    "eventKey": "sudden_death_toggled",
+    "trigger": "When the user clicks on “Sudden death”",
+    "payload": "eventFamily\": LIVECOMM,\n  \"eventAction\": \"ACTN”,\n  \"actionKind\": “SELECT/UNSELECT”,\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n  “eventId”: “”,\n  “itm”: “”,\n  “sid”: “p4613028.m187459.l212971”,    \n}"
+  },
+  {
+    "name": "Item added to show controller",
+    "eventKey": "item_added_to_show_controller",
+    "trigger": "When user clicks on the “Add” button",
+    "payload": "eventFamily\": LIVECOMM,\n  \"eventAction\": \"ACTN”,\n  \"actionKind\": “CLICK”,\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n  “eventId”: “”,\n  “itm”: “”, \n  “sid”: “p4613028.m187459.l212972”,    \n}"
+  },
+  {
+    "name": "Item swapped into show",
+    "eventKey": "item_swapped_into_show",
+    "trigger": "When the user clicks on “Swap in”",
+    "payload": "eventFamily\": LIVECOMM,\n  \"eventAction\": \"ACTN”,\n  \"actionKind\": “CLICK”,\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n  “eventId”: “”,\n  “itm”: “”,\n  “sid”: “p4613028.m187459.l212973”,    \n}"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Giveaway module shown",
+    "eventKey": "giveaway_module_shown",
+    "trigger": "When the “Giveaway” module is loaded onto the page",
+    "payload": "  \"eventFamily\": “\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\":  (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n       “mi”: \"186539\",\n       “giveawayState”: “enter, entered, pick, winner” <as applicable>\n         }"
+  },
+  {
+    "name": "Giveaway entry submitted from chip or dialog",
+    "eventKey": "giveaway_entry_submitted_from_chip_or_dialog",
+    "trigger": "When the seller clicks on the “Enter Giveaway”",
+    "payload": "CHIP:\n\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m186539.l211710”\n}\n\nDIALOG:\n\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m186539.l211711”\n}"
+  },
+  {
+    "name": "Giveaway terms opened",
+    "eventKey": "giveaway_terms_opened",
+    "trigger": "When the user clicks on “terms and conditions”",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m186539.l211690”\n}\n"
+  },
+  {
+    "name": "Giveaway dismissed",
+    "eventKey": "giveaway_dismissed",
+    "trigger": "When the user clicks on “dismiss”",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m186539.l211691”\n}"
+  },
+  {
+    "name": "Seller giveaway controls opened",
+    "eventKey": "seller_giveaway_controls_opened",
+    "trigger": "Seller-side tracking When the seller clicks on “Giveaway”",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m173675.l211712”\n}\n"
+  },
+  {
+    "name": "Seller canceled giveaway setup",
+    "eventKey": "seller_canceled_giveaway_setup",
+    "trigger": "Seller-side tracking When the user clicks on “cancel”",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m173675.l211713”\n}"
+  },
+  {
+    "name": "Seller started giveaway",
+    "eventKey": "seller_started_giveaway",
+    "trigger": "Seller-side tracking When the user clicks on “start giveaway”",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m173675.l211714”,\n  “giveawayDuration: “1m,5m,10m,15m <as applicable>”\n}"
+  },
+  {
+    "name": "Giveaway status module shown",
+    "eventKey": "giveaway_status_module_shown",
+    "trigger": "Seller-side tracking When the module with “giveaway” loads with a status change, example “active”, “no entries”, and “won”",
+    "payload": "\"eventFamily\": “\",\n  \"eventAction\": \"VIEW\",\n  \"pageId\"/\"operationID\":  (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n       “mi”: \"186559\",\n       “giveawayState”: active, no entries,won  <as applicable>\n         }"
+  },
+  {
+    "name": "Seller restarted giveaway",
+    "eventKey": "seller_restarted_giveaway",
+    "trigger": "Seller-side tracking When the user clicks on “restart giveaway”",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m173675.l”\n}"
+  },
+  {
+    "name": "Seller reverted giveaway to auction",
+    "eventKey": "seller_reverted_giveaway_to_auction",
+    "trigger": "Seller-side tracking When the user clicks on “revert to auction”",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m173675.l”\n}"
+  },
+  {
+    "name": "Seller removed item from giveaway event",
+    "eventKey": "seller_removed_item_from_giveaway_event",
+    "trigger": "Seller-side tracking When the user clicks on “Remove from event”",
+    "payload": "\"eventFamily\": \"\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “sid: “p{pageid}.m173675.l”\n}"
+  }
+]

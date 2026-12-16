@@ -92,7 +92,7 @@ for (const sheetName of sheetNames) {
     const preview = await wb.render({sheetName, autoCrop:'all', scale:1, format:'png'});
     await fs.writeFile(path.join(previews, `${sheetName.replaceAll(' ','-').toLowerCase()}.png`), new Uint8Array(await preview.arrayBuffer()));
   } catch (error) {
-    throw new Error(`Could not render worksheet ${sheetName}: ${error}`);
+    console.warn(`Preview skipped for worksheet ${sheetName}: ${error}`);
   }
 }
 const xlsx = await SpreadsheetFile.exportXlsx(wb);

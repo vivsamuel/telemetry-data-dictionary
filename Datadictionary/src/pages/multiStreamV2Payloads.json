@@ -1,0 +1,452 @@
+[
+  {
+    "name": "Settings and policies page viewed",
+    "eventKey": "settings_and_policies_page_viewed",
+    "trigger": "When user lands on the “Settings and policies” (existing) no changes or new tags added.",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"CLIENT_PAGE_VIEW\",\n\"pageId\"/\"operationID\": 4684762,\n\"eventProperty\": {\n  \"onboardingflow\": \"LIVE\"\n}"
+  },
+  {
+    "name": "Manage channels clicked",
+    "eventKey": "multistream_manage_channels",
+    "trigger": "When user clicks on “Manage channels” under Multistream",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4684762,\n\"eventProperty\": {\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4684762.m186403.l211436\"\n}"
+  },
+  {
+    "name": "Multistream help opened",
+    "eventKey": "multistream_help_opened",
+    "trigger": "When user clicks on “Learn more” under Multistream",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4684762,\n\"eventProperty\": {\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4684762.m186403.l9073\"\n}"
+  },
+  {
+    "name": "Multistream channels page viewed",
+    "eventKey": "multistream_channels_page_viewed",
+    "trigger": "When user lands on “Multistreaming Channels” after clicking on “Manage channels” from the previous page",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"CLIENT_PAGE_VIEW\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"onboardingflow\": \"LIVE\"\n}"
+  },
+  {
+    "name": "Multistream policy opened",
+    "eventKey": "multistream_policy",
+    "trigger": "When user clicks on “Multistream Policy”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186404.l211437\"\n}"
+  },
+  {
+    "name": "Add channels clicked",
+    "eventKey": "multistream_add_channel",
+    "trigger": "When user clicks on “+ Add Channels”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186404.l211438\"\n}"
+  },
+  {
+    "name": "Add channel dialog shown",
+    "eventKey": "multistream_add_channel_dialog",
+    "trigger": "When user has a module impression of “Add channel”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"VIEW\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"mi\": 186405,\n  \"moduledtl\": { \"mi\": 186405 }\n}"
+  },
+  {
+    "name": "Channel platform expanded",
+    "eventKey": "multistream_select_platform",
+    "trigger": "When user clicks on the “>” to expand the channel",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelType\": \"YOUTUBE|FACEBOOK|TWITCH|INSTAGRAM|CUSTOM\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186405.l211439\"\n}"
+  },
+  {
+    "name": "Add channel dialog dismissed",
+    "eventKey": "add_channel_dialog_dismissed",
+    "trigger": "When user clicks on “x” to dismiss the module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n  “sid”: \n}"
+  },
+  {
+    "name": "Remove channel clicked",
+    "eventKey": "multistream_remove_channel",
+    "trigger": "When user clicks on “Remove channel”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186404.l211447\"\n}"
+  },
+  {
+    "name": "Remove channel confirmation shown",
+    "eventKey": "multistream_remove_channel_dialog",
+    "trigger": "When user has a module impression of “Remove channel?”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"VIEW\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"mi\": 186411,\n  \"moduledtl\": { \"mi\": 186411 }\n}"
+  },
+  {
+    "name": "Channel removal confirmed",
+    "eventKey": "multistream_remove_channel_confirm",
+    "trigger": "When user clicks on “Remove” within this module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186411.l211448\"\n}"
+  },
+  {
+    "name": "Channel removal canceled",
+    "eventKey": "channel_removal_canceled",
+    "trigger": "When user clicks on “Cancel” within this module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186411.l9072\"\n}"
+  },
+  {
+    "name": "Remove channel dialog dismissed",
+    "eventKey": "remove_channel_dialog_dismissed",
+    "trigger": "When user clicks on “x” to dismiss the module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n  “sid”: \n“channelID”: “”, \n}"
+  },
+  {
+    "name": "Channel removed confirmation shown",
+    "eventKey": "channel_removed_confirmation_shown",
+    "trigger": "When has a module impression of Snackbar confirmation - “Channel removed” (Bottom of the page)",
+    "payload": "\"eventFamily\": “LIVECOMM”,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n  “messageId”: “”, \n    “mi”: \"\"\n   }"
+  },
+  {
+    "name": "RTMP channel edit opened",
+    "eventKey": "multistream_edit_channel",
+    "trigger": "When user clicks on “edit” that gets displayed against an RTMP Channel only",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186404.l211446\"\n}"
+  },
+  {
+    "name": "RTMP channel details shown",
+    "eventKey": "multistream_edit_rtmp_dialog",
+    "trigger": "When user has a module impression of “Edit RTMP Channel”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"VIEW\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"mi\": 186412,\n  \"moduledtl\": { \"mi\": 186412 }\n}"
+  },
+  {
+    "name": "RTMP channel changes saved",
+    "eventKey": "multistream_save_channel",
+    "trigger": "When user clicks on “Save”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186412.l211442\"\n}"
+  },
+  {
+    "name": "RTMP channel edit canceled",
+    "eventKey": "rtmp_channel_edit_canceled",
+    "trigger": "When user clicks on “Cancel”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186412.l9072\"\n}"
+  },
+  {
+    "name": "Reusable stream key option selected",
+    "eventKey": "multistream_reusable_stream_key",
+    "trigger": "When user clicks on “+ Reusable Stream key (optional)”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186412.l211449\"\n}"
+  },
+  {
+    "name": "Reusable stream key help opened",
+    "eventKey": "multistream_reusable_stream_key_info",
+    "trigger": "When user clicks on “information icon” next to the reusable stream key button",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186412.l211450\"\n}"
+  },
+  {
+    "name": "Stream key notice shown",
+    "eventKey": "stream_key_notice_shown",
+    "trigger": "When user has a module impression of the snackbar concerning stream key (show in screenshot 2)",
+    "payload": "\"eventFamily\": “LIVECOMM”,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n    “mi”: \"\"\n   }"
+  },
+  {
+    "name": "Channel information updated confirmation shown",
+    "eventKey": "channel_information_updated_confirmation_shown",
+    "trigger": "When user has a module impression of the confirmation snackbar “Channel information updated”",
+    "payload": "\"eventFamily\": “LIVECOMM”,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n    “mi”: \"\"\n   }"
+  },
+  {
+    "name": "Multistream error shown",
+    "eventKey": "multistream_error",
+    "trigger": "When user has a module impression of the “Error message Snackbar”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"VIEW\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"err\": \"\",\n  \"mi\": 186414,\n  \"moduledtl\": { \"mi\": 186414 }\n}"
+  },
+  {
+    "name": "Reconnect clicked",
+    "eventKey": "multistream_reconnect",
+    "trigger": "When user clicks on “Reconnect” link",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186404.l211445\"\n}"
+  },
+  {
+    "name": "Restream sign-in prompt shown",
+    "eventKey": "restream_sign_in_prompt_shown",
+    "trigger": "When user has a module impression of “Previously logged into <restream.io> with <channel name>",
+    "payload": "\"eventFamily\": “LIVECOMM”,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n    “mi”: \"\"\n   }"
+  },
+  {
+    "name": "Continue with account selected",
+    "eventKey": "continue_with_account_selected",
+    "trigger": "When user clicks on “Continue as <username>”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE” \n   “sid”: \n  }"
+  },
+  {
+    "name": "Restream sign-in canceled",
+    "eventKey": "restream_sign_in_canceled",
+    "trigger": "When user clicks on “Cancel”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE” \n   “sid”: \n  }"
+  },
+  {
+    "name": "Channel reconnected confirmation shown",
+    "eventKey": "channel_reconnected_confirmation_shown",
+    "trigger": "When user has a module impression of “ <channel_name reconnected> snackbar confirmation",
+    "payload": "\"eventFamily\": “LIVECOMM”,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n    “mi”: \"\"\n   }"
+  },
+  {
+    "name": "Channel addition failure shown",
+    "eventKey": "multistream_channel_not_added",
+    "trigger": "When user has a module impression of Snackbar “Channel wasn’t added”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"VIEW\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"mi\": 186410,\n  \"moduledtl\": { \"mi\": 186410 }\n}"
+  },
+  {
+    "name": "Retry channel connection clicked",
+    "eventKey": "multistream_try_again",
+    "trigger": "When user clicks on “Try again”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186410.l211444\"\n}"
+  },
+  {
+    "name": "Channel connection failure shown",
+    "eventKey": "channel_connection_failure_shown",
+    "trigger": "When user has a module impression of “<Channel_name> connection failed”",
+    "payload": "\"eventFamily\": “LIVECOMM”,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n“channelID”: “”, \n    “mi”: \"\"\n   }"
+  },
+  {
+    "name": "Channel retry selected",
+    "eventKey": "channel_retry_selected",
+    "trigger": "When user clicks on “Retry”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE” \n   “sid”: \n“channelID”: “”,\n  }"
+  },
+  {
+    "name": "Channel retry canceled",
+    "eventKey": "channel_retry_canceled",
+    "trigger": "When user clicks on “Cancel”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE” \n   “sid”: \n“channelID”: “”,\n  }"
+  },
+  {
+    "name": "Connection dialog dismissed",
+    "eventKey": "connection_dialog_dismissed",
+    "trigger": "When user clicks on “x” to dismiss the module (optional)",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE” \n   “Sid”:\n“channelID”: “”, \n  }"
+  },
+  {
+    "name": "Facebook channel options shown",
+    "eventKey": "multistream_add_facebook_dialog",
+    "trigger": "When user has a module impression of “ Add Facebook”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"VIEW\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelType\": \"FACEBOOK\",\n  \"mi\": 186406,\n  \"moduledtl\": { \"mi\": 186406 }\n}"
+  },
+  {
+    "name": "Facebook channel type selected",
+    "eventKey": "multistream_select_facebook_type",
+    "trigger": "When user clicks on “CTA” For example, Add profile, Add Group, Add Page",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelType\": \"FACEBOOK\",\n  \"facebookChannelType\": \"PROFILE|GROUP|PAGE\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186406.l211440\"\n}"
+  },
+  {
+    "name": "Facebook options dismissed",
+    "eventKey": "facebook_options_dismissed",
+    "trigger": "When user clicks on “x” to dismiss the module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE” \n   “sid”: \n  }"
+  },
+  {
+    "name": "Add platform dialog shown",
+    "eventKey": "multistream_add_platform_dialog",
+    "trigger": "When user has a module impression of “ Add <channel_name>”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"VIEW\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelType\": \"YOUTUBE|FACEBOOK|TWITCH|INSTAGRAM\",\n  \"mi\": 186407,\n  \"moduledtl\": { \"mi\": 186407 }\n}"
+  },
+  {
+    "name": "Platform connection started",
+    "eventKey": "multistream_connect_platform",
+    "trigger": "When user clicks on “<Add channel_name>”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelType\": \"YOUTUBE|FACEBOOK|TWITCH|INSTAGRAM\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186407.l211441\"\n}"
+  },
+  {
+    "name": "Facebook page selection shown",
+    "eventKey": "facebook_page_selection_shown",
+    "trigger": "When user has a module impression of “Select Facebook page”",
+    "payload": "\"eventFamily\": “LIVECOMM”,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n    “mi”: \"\"\n   }"
+  },
+  {
+    "name": "Facebook page options expanded",
+    "eventKey": "facebook_page_options_expanded",
+    "trigger": "When user clicks on “>” to expand the selection",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “pageName”: “”, \n  “onboardingFlow”: “LIVE” \n   “sid”: \n  }"
+  },
+  {
+    "name": "Facebook page dialog dismissed",
+    "eventKey": "facebook_page_dialog_dismissed",
+    "trigger": "When user clicks on “x” to dismiss the module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE” \n   “sid”: \n  }"
+  },
+  {
+    "name": "Facebook group setup shown",
+    "eventKey": "multistream_add_rtmp_dialog",
+    "trigger": "When user has a module impression of “Add Facebook Group”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"VIEW\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelType\": \"FACEBOOK|INSTAGRAM|CUSTOM\",\n  \"facebookChannelType\": \"GROUP\",\n  \"mi\": 186408,\n  \"moduledtl\": { \"mi\": 186408 }\n}"
+  },
+  {
+    "name": "Facebook group channel added",
+    "eventKey": "multistream_save_channel_2",
+    "trigger": "When user clicks on “Add channel”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelType\": \"FACEBOOK|INSTAGRAM|CUSTOM\",\n  \"facebookChannelType\": \"GROUP\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186408.l211442\"\n}"
+  },
+  {
+    "name": "Facebook group setup canceled",
+    "eventKey": "facebook_group_setup_canceled",
+    "trigger": "When user clicks on “Cancel”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelType\": \"FACEBOOK|INSTAGRAM|CUSTOM\",\n  \"facebookChannelType\": \"GROUP\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186408.l9072\"\n}"
+  },
+  {
+    "name": "Facebook group setup dismissed",
+    "eventKey": "facebook_group_setup_dismissed",
+    "trigger": "When user clicks on “x” to dismiss the module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE” \n   “sid”: \n  }"
+  },
+  {
+    "name": "Facebook live eligibility notice shown",
+    "eventKey": "facebook_live_eligibility_notice_shown",
+    "trigger": "When user has a module impression of “You can’t go live on Facebook yet”",
+    "payload": "\"eventFamily\": “LIVECOMM”,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n    “mi”: \"\"\n   }"
+  },
+  {
+    "name": "Facebook eligibility notice acknowledged",
+    "eventKey": "facebook_eligibility_notice_acknowledged",
+    "trigger": "When user clicks on “Got it”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE” \n   “sid”: \n  }"
+  },
+  {
+    "name": "Multistream error shown",
+    "eventKey": "multistream_error_2",
+    "trigger": "When user has a module impression of “Snackbar” with an error Message ID",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"VIEW\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"err\": \"\",\n  \"mi\": 186414,\n  \"moduledtl\": { \"mi\": 186414 }\n}"
+  },
+  {
+    "name": "Channel added confirmation shown",
+    "eventKey": "multistream_channel_added",
+    "trigger": "When user has a module impression of Snackbar confirmation - “< channel_name> added”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"VIEW\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelType\": \"YOUTUBE|FACEBOOK|TWITCH|INSTAGRAM|CUSTOM\",\n  \"mi\": 186409,\n  \"moduledtl\": { \"mi\": 186409 }\n}"
+  },
+  {
+    "name": "Create event from channel confirmation clicked",
+    "eventKey": "multistream_create_event",
+    "trigger": "When user clicks on “Create event” within the snackbar",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4687209,\n\"eventProperty\": {\n  \"channelType\": \"YOUTUBE|FACEBOOK|TWITCH|INSTAGRAM|CUSTOM\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4687209.m186409.l211443\"\n}"
+  },
+  {
+    "name": "Add channel link clicked from event page",
+    "eventKey": "multistream_add_channel_2",
+    "trigger": "When user clicks on the “Add channel” link (Seen at the bottom right corner)",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4613031,\n\"eventProperty\": {\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4613031.m186415.l211438\"\n}"
+  },
+  {
+    "name": "Multistream help opened from event page",
+    "eventKey": "multistream_help_opened_from_event_page",
+    "trigger": "When user clicks on “Learn more”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4613031,\n\"eventProperty\": {\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4613031.m186415.l9073\"\n}"
+  },
+  {
+    "name": "Channel edit opened from event page",
+    "eventKey": "multistream_edit_channel_2",
+    "trigger": "When user clicks on the “edit” icon seen next to the toggle button against a multi-stream channel",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4613031,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4613031.m186415.l211446\"\n}"
+  },
+  {
+    "name": "Channel enabled state changed",
+    "eventKey": "multistream_toggle_channel",
+    "trigger": "When user clicks on the “toggle icon”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"SELECT/UNSELECT\",\n\"pageId\"/\"operationID\": 4613031,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4613031.m186415.l211451\"\n}"
+  },
+  {
+    "name": "Channel edit reopened from event page",
+    "eventKey": "multistream_edit_channel_3",
+    "trigger": "When user clicks on the “edit” icon seen next to the toggle button against a multi-stream channel",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4613031,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4613031.m186415.l211446\"\n}"
+  },
+  {
+    "name": "Channel reconnect clicked from event page",
+    "eventKey": "multistream_reconnect_2",
+    "trigger": "When user clicks on “Reconnect”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4613031,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4613031.m186415.l211445\"\n}"
+  },
+  {
+    "name": "YouTube channel details shown",
+    "eventKey": "multistream_edit_platform_dialog",
+    "trigger": "When user has a module impression of “Edit Youtube details”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"VIEW\",\n\"pageId\"/\"operationID\": 4613031,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"channelType\": \"YOUTUBE\",\n  \"mi\": 186413,\n  \"moduledtl\": { \"mi\": 186413 }\n}"
+  },
+  {
+    "name": "YouTube setup help opened",
+    "eventKey": "youtube_setup_help_opened",
+    "trigger": "When user clicks on the “Learn more about Youtube” link",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n  “sid”: \n}"
+  },
+  {
+    "name": "YouTube channel details saved",
+    "eventKey": "multistream_save_channel_3",
+    "trigger": "When user clicks on “Save”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4613031,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"channelType\": \"YOUTUBE\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4613031.m186413.l211442\"\n}"
+  },
+  {
+    "name": "YouTube details dialog dismissed",
+    "eventKey": "youtube_details_dialog_dismissed",
+    "trigger": "When user clicks on “x” to dismiss the module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n  “sid”: \n}"
+  },
+  {
+    "name": "Facebook channel details shown",
+    "eventKey": "multistream_edit_platform_dialog_2",
+    "trigger": "When user has a module impression of “Edit Facebook details”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"VIEW\",\n\"pageId\"/\"operationID\": 4613031,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"channelType\": \"FACEBOOK\",\n  \"mi\": 186413,\n  \"moduledtl\": { \"mi\": 186413 }\n}"
+  },
+  {
+    "name": "Facebook setup help opened",
+    "eventKey": "facebook_setup_help_opened",
+    "trigger": "When user clicks on the “Learn more about Facebook” link",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n   \"onboardingflow\": LIVE\n“channelID”: “”, \n  “sid”: \n}"
+  },
+  {
+    "name": "Facebook channel details saved",
+    "eventKey": "multistream_save_channel_4",
+    "trigger": "When user clicks on “Save”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4613031,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"channelType\": \"FACEBOOK\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4613031.m186413.l211442\"\n}"
+  },
+  {
+    "name": "Facebook details dialog dismissed",
+    "eventKey": "facebook_details_dialog_dismissed",
+    "trigger": "When user clicks on “x” to dismiss the module",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n  \"eventAction\": \"ACTN\",\n  \"actionKind\": \"CLICK\",\n  \"pageId\"/\"operationID\": (goes as \"cp\" in event tracer)\n  \"eventProperty\": {\n  “onboardingFlow”: “LIVE” \n   “sid”: \n  }"
+  },
+  {
+    "name": "Stream key submitted",
+    "eventKey": "multistream_submit_stream_key",
+    "trigger": "When user clicks on “-->” to enter and activate the Stream key (Seen below against an RTMP enabled channel or Instagram)",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4613031,\n\"eventProperty\": {\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4613031.m186415.l211452\"\n}"
+  },
+  {
+    "name": "Event setup error shown",
+    "eventKey": "multistream_error_3",
+    "trigger": "When user has a module impression of “Snackbar” with an error message",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"VIEW\",\n\"pageId\"/\"operationID\": 4613031,\n\"eventProperty\": {\n  \"err\": \"\",\n  \"mi\": 186414,\n  \"moduledtl\": { \"mi\": 186414 }\n}"
+  },
+  {
+    "name": "Pre-stream multistream panel shown",
+    "eventKey": "hc_live_console_multistream",
+    "trigger": "When user has a module impression of “Multistream” within Stream Manager screen (Pre-stream) (Seen to the right of the screen)",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"VIEW\",\n\"pageId\"/\"operationID\": 4613028,\n\"eventProperty\": {\n  \"eventId\": \"\",\n  \"state\": \"UPCOMING|LIVE\",\n  \"mi\": 186416,\n  \"moduledtl\": { \"mi\": 186416 }\n}"
+  },
+  {
+    "name": "Multistream tab opened",
+    "eventKey": "hc_multistream_tab_click",
+    "trigger": "When user clicks on the “Multistream” tab",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4613028,\n\"eventProperty\": {\n  \"eventId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4613028.m178080.l211456\"\n}"
+  },
+  {
+    "name": "Channel playback started",
+    "eventKey": "multistream_play_channel",
+    "trigger": "When user clicks on “Play” button seen next to the channel",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4613028,\n\"eventProperty\": {\n  \"eventId\": \"\",\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4613028.m186416.l211453\"\n}"
+  },
+  {
+    "name": "Channel playback paused",
+    "eventKey": "multistream_pause_channel",
+    "trigger": "When user clicks on “Pause” button seen next to the channel",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4613028,\n\"eventProperty\": {\n  \"eventId\": \"\",\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4613028.m186416.l211454\"\n}"
+  },
+  {
+    "name": "Channel opened externally",
+    "eventKey": "multistream_open_channel",
+    "trigger": "When user clicks on the “External link” seen next to the play/pause button",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4613028,\n\"eventProperty\": {\n  \"eventId\": \"\",\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4613028.m186416.l211455\"\n}"
+  },
+  {
+    "name": "Channel reconnect clicked in stream manager",
+    "eventKey": "multistream_reconnect_3",
+    "trigger": "When user clicks on the “Reconnect”",
+    "payload": "\"eventFamily\": \"LIVECOMM\",\n\"eventAction\": \"ACTN\",\n\"actionKind\": \"CLICK\",\n\"pageId\"/\"operationID\": 4613028,\n\"eventProperty\": {\n  \"eventId\": \"\",\n  \"channelId\": \"\",\n  \"onboardingflow\": \"LIVE\",\n  \"sid\": \"p4613028.m186416.l211445\"\n}"
+  },
+  {
+    "name": "Post-stream multistream panel shown",
+    "eventKey": "post_stream_multistream_panel_shown",
+    "trigger": "When user has a module impression of “Multistream” within Stream Manager screen (Post stream) (Seen to the right of the screen)",
+    "payload": "\"eventFamily\": “LIVECOMM”,\n  \"eventAction\": VIEW\n  \"pageId\"/\"operationID\": \n  \"eventProperty\": {\n  “channelID”: “”\n      “mi”: \"\"\n   }"
+  }
+]
