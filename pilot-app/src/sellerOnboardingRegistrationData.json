@@ -6,7 +6,7 @@
     "KPIs": "Account creation rate: Successfully created accounts ÷ registration-flow entrants.\nApplication submission rate: Submitted seller applications ÷ sellers entering the application flow.\nLive approval rate: Sellers granted Live privileges ÷ sellers in the registration funnel.\nRegistration completion time: Median time from flow entry to application submission",
     "Plan ID and version": "Ebaylive_seller_onboarding_registration_v0.1",
     "Platforms": "Web | mWeb | Webview",
-    "Owners": "Product: Sahaj Cheema, Marco Chan | Analytics: Roger Yu, Shuang Wu, Kartikaya Purohit | Engineering: Not recorded | Program: Not recorded",
+    "Owners": "Product: Sahaj Cheema, Marco Chan | Engineering: Derek Dorr, Priyanka Gala, Kunal Kulkarni | Analytics: Anirudha Patil, Kartikaya Purohit, Vivek Samuel | Program: Not recorded",
     "Telemetry Review": "Approved per user direction",
     "Source document": "eBay Live Onboarding & Registration Tracking Proposal_app.docx",
     "Status": "Approved"
