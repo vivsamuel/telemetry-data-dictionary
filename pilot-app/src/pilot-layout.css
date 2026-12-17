@@ -140,3 +140,5 @@
  .pilot-home .browse{grid-template-columns:minmax(0,1fr)}
  .pilot-home .browse>.area-card,.pilot-home .browse>.area-details-card{height:clamp(360px,55vh,460px)!important}
 }
+
+.pilot-home .recent-title .events-sid-note{font-size:13px;font-weight:400;color:#4b5e7b;letter-spacing:0}
