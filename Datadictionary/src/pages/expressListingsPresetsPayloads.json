@@ -1,0 +1,164 @@
+[
+  {
+    "name": "express_listings_presets_has_a_module_impression_of_create_listings",
+    "eventKey": "express_listings_presets_has_a_module_impression_of_create_listings",
+    "trigger": "When user has a module impression of “Create listings”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_preset_within_the_create_listings_module",
+    "eventKey": "express_listings_presets_clicks_on_preset_within_the_create_listings_module",
+    "trigger": "When user clicks on “+ Preset” within the Create Listings module",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_has_a_module_impression_of_new_preset",
+    "eventKey": "express_listings_presets_has_a_module_impression_of_new_preset",
+    "trigger": "When user has a module impression of “New Preset”.",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_save_within_the_new_preset_module",
+    "eventKey": "express_listings_presets_clicks_on_save_within_the_new_preset_module",
+    "trigger": "When user clicks on “Save” within the New Preset module",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_preset_ripnship",
+    "eventKey": "express_listings_presets_clicks_on_preset_ripnship",
+    "trigger": "When user clicks on “Preset:RipnShip”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_has_a_module_of_select_preset",
+    "eventKey": "express_listings_presets_has_a_module_of_select_preset",
+    "trigger": "When user has a module of “Select preset”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_preset_within_this_module_can_use_the_same_sid",
+    "eventKey": "express_listings_presets_clicks_on_preset_within_this_module_can_use_the_same_sid",
+    "trigger": "When user clicks on “+ Preset” within this module (Can use the same SID as mentioned in row 1)",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_one_of_the_presets",
+    "eventKey": "express_listings_presets_clicks_on_one_of_the_presets",
+    "trigger": "When user clicks on one of the presets",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_the_search_bar",
+    "eventKey": "express_listings_presets_clicks_on_the_search_bar",
+    "trigger": "When user clicks on the “search” bar",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_the_star_icon_next_to_the_preset_to_mark_it_as",
+    "eventKey": "express_listings_presets_clicks_on_the_star_icon_next_to_the_preset_to_mark_it_as",
+    "trigger": "When user clicks on the “star icon” next to the preset to mark it as favourite",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_to_go_back_to_the_create_listings_module",
+    "eventKey": "express_listings_presets_clicks_on_to_go_back_to_the_create_listings_module",
+    "trigger": "When user clicks on “<” to go back to the create listings module",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_continue_without_preset",
+    "eventKey": "express_listings_presets_clicks_on_continue_without_preset",
+    "trigger": "When user clicks on “Continue without preset”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_select_preset",
+    "eventKey": "express_listings_presets_clicks_on_select_preset",
+    "trigger": "When user clicks on “Select preset”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_the_edit_icon_to_edit_a_preset",
+    "eventKey": "express_listings_presets_clicks_on_the_edit_icon_to_edit_a_preset",
+    "trigger": "When user clicks on the “edit icon” to edit a preset",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_has_a_module_impression_of_update_preset",
+    "eventKey": "express_listings_presets_has_a_module_impression_of_update_preset",
+    "trigger": "When user has a module impression of “Update preset”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_the_update_preset",
+    "eventKey": "express_listings_presets_clicks_on_the_update_preset",
+    "trigger": "When user clicks on the “Update preset”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_the_duplicate_icon",
+    "eventKey": "express_listings_presets_clicks_on_the_duplicate_icon",
+    "trigger": "When user clicks on the “Duplicate icon”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_has_a_module_impression_of_duplicate_preset",
+    "eventKey": "express_listings_presets_has_a_module_impression_of_duplicate_preset",
+    "trigger": "When user has a module impression of “Duplicate preset”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_the_delete_icon",
+    "eventKey": "express_listings_presets_clicks_on_the_delete_icon",
+    "trigger": "When user clicks on the “Delete icon”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_has_a_module_impression_of_delete_preset",
+    "eventKey": "express_listings_presets_has_a_module_impression_of_delete_preset",
+    "trigger": "When user has a module impression of “Delete preset?”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_delete",
+    "eventKey": "express_listings_presets_clicks_on_delete",
+    "trigger": "When user clicks on “Delete”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_cancel",
+    "eventKey": "express_listings_presets_clicks_on_cancel",
+    "trigger": "When user clicks on “Cancel”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_has_a_module_impression_of_save_as_preset",
+    "eventKey": "express_listings_presets_has_a_module_impression_of_save_as_preset",
+    "trigger": "When user has a module impression of “Save as Preset?”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_save_preset",
+    "eventKey": "express_listings_presets_clicks_on_save_preset",
+    "trigger": "When user clicks on “Save preset”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_no_thanks",
+    "eventKey": "express_listings_presets_clicks_on_no_thanks",
+    "trigger": "When user clicks on “No thanks”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_do_not_ask_me_again",
+    "eventKey": "express_listings_presets_clicks_on_do_not_ask_me_again",
+    "trigger": "When user clicks on “Do not ask me again”",
+    "payload": ""
+  },
+  {
+    "name": "express_listings_presets_clicks_on_x_to_dismiss_the_module",
+    "eventKey": "express_listings_presets_clicks_on_x_to_dismiss_the_module",
+    "trigger": "When user clicks on “x” to dismiss the module",
+    "payload": ""
+  }
+]

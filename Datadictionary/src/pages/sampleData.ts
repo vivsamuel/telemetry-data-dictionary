@@ -3,6 +3,7 @@ import followSellerCardSwapPayloads from './followSellerCardSwapPayloads.json'
 import sellerGiveawayBuyerSidePayloads from './sellerGiveawayBuyerSidePayloads.json'
 import showControllerPayloads from './showControllerPayloads.json'
 import multiStreamV2Payloads from './multiStreamV2Payloads.json'
+import expressListingsPresetsPayloads from './expressListingsPresetsPayloads.json'
 import sellerOnboardingRegistrationPayloads from './sellerOnboardingRegistrationPayloads.json'
 import sellerOnboardingFunnelAnalysisPayloads from './sellerOnboardingFunnelAnalysisPayloads.json'
 export type EventRecord = { name: string; description: string; area: string; type: string; status: string; owner: string; date: string; code: string }
@@ -42,6 +43,7 @@ export const planRecords: PlanRecord[] = [
   { name:'Seller Onboarding', area:'Seller Growth', events:12, owner:'AN', version:'v1.4', date:'Sep 26, 2026', status:'Approved' },
   { name:'Listing Publishing', area:'Listings', events:14, owner:'RM', version:'v3.0', date:'Sep 24, 2026', status:'Draft' },
   { name:'Express Listings', id:'Ebaylive_express_listings_v0.1', area:'Listings', events:9, owner:'KL', version:'v1.2', date:'Sep 20, 2026', status:'Approved' },
+  { name:'Express Listings Presets', id:'Ebaylive_express_listings_presets_v0.1', area:'eBay Live', events:27, owner:'KR', pocs:'Product: Kimaya Rane | Analytics: Namita Sharma, Vivek Samuel | Engineering: Sattar Mohammed', version:'v0.1', date:'Not recorded', status:'Approved', goal:'Enable sellers to create Live listings faster with less repetitive effort through reusable presets', kpis:['Preset adoption rate %','Presets listings share %','Listing efficiency (median time taken to publish | preset vs no preset)','Preset reuse','Median no. of successful listings per preset'], payloads:expressListingsPresetsPayloads },
   { name:'Draft Management', area:'Listings', events:8, owner:'VS', version:'v1.1', date:'Sep 18, 2026', status:'In Review' },
   { name:'Grouping Management', area:'Inventory', events:6, owner:'DP', version:'v1.0', date:'Sep 16, 2026', status:'Draft' },
   { name:'Opening Up', area:'Seller Tools', events:9, owner:'AN', version:'v1.3', date:'Sep 12, 2026', status:'Approved' },
